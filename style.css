@@ -15,10 +15,28 @@ html { -webkit-text-size-adjust: 100%; }
 
 body {
   margin: 0;
-  background: #f3f1e8 url("img/bamboo-bg.jpg") center / cover fixed no-repeat;
+  background-color: #f3f1e8;
   color: var(--ink);
   font-family: "Noto Serif TC", "Songti TC", "STSong", "PMingLiU", "MingLiU", serif;
   line-height: 1.9;
+}
+
+/* 獨立固定背景圖層：兼容所有手機與桌面端，不隨頁面高度拉伸 */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: #f3f1e8 url("img/bamboo-bg.jpg") center / cover no-repeat;
+  pointer-events: none;
+}
+
+/* 豎屏切換為豎版竹圖 */
+@media (orientation: portrait) {
+  body::before {
+    background-image: url("img/bamboo-bg-portrait.jpg");
+    background-position: center top;
+  }
 }
 
 a { color: var(--seal); text-decoration: none; }
@@ -134,18 +152,10 @@ th { color: var(--muted); font-weight: 400; }
 .jiaoji { margin: 1.2rem 0 0; padding-left: 1.6em; font-size: .85rem; color: var(--muted); line-height: 1.8; border-top: 1px dashed var(--line); padding-top: .8rem; }
 .jiaoji li::marker { color: var(--seal); }
 
-/* 依瀏覽器比例切換背景：豎屏用豎版竹圖 */
-@media (orientation: portrait) {
-  body {
-    background: #f3f1e8 url("img/bamboo-bg-portrait.jpg") center top / cover scroll no-repeat;
-  }
-}
-
-/* 手機窄屏適配：解除 fixed、筆畫加粗、字色加深、字號略大 */
+/* 手機窄屏適配：筆畫加粗、字色加深、字號略大 */
 @media (max-width: 560px) {
   :root { font-size: 17px; --ink: #000; --muted: #444; }
   body {
-    background-attachment: scroll;
     font-weight: 500;
     -webkit-font-smoothing: antialiased;
   }
