@@ -171,3 +171,7 @@ th { color: var(--muted); font-weight: 400; }
 .prose-text p { text-indent: 2em; margin: 0 0 .6em !important; }
 .refs ul { padding-left: 1.1em; }
 .refs li { margin: .3rem 0; }
+
+.tag.st-ok { color: #333; border-color: #bbb; }
+.tag.st-warn { color: #000; border-color: #000; font-weight: 600; }
+.tag.st-none { color: #888; border-style: dashed; }

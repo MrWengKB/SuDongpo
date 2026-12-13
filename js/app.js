@@ -287,7 +287,12 @@
     let html = '<div class="tl-year' + (quiet ? ' quiet' : '') + '" id="y' + t.year + '">' +
       '<div class="y"><b><a href="#/year/' + t.year + '">' + t.year + '</a></b><span>' + esc(t.era) + '</span><span>' + esc(t.ganzhi) + ' · ' + t.age + '歲</span></div><div>' +
       '<div class="place">' + dots + (t.office ? ' · ' + esc(t.office) : '') + '</div>';
-    if (t.events.length) html += '<ul>' + t.events.map((e) => '<li>' + esc(e) + '</li>').join('') + '</ul>';
+    if (t.events.length) html += '<ul>' + t.events.map((e) => {
+      const ev = typeof e === 'string' ? { text: e } : e;
+      const cls = ev.status === '已核' ? 'ok' : ev.status === '有出入' ? 'warn' : 'none';
+      return '<li>' + esc(ev.text) + (ev.status ? '<span class="tag st-' + cls + '">' + esc(ev.status) + '</span>' : '') +
+        (full && (ev.note || (ev.sources && ev.sources.length)) ? '<br><span class="muted small">' + esc(ev.note || '') + (ev.sources && ev.sources.length ? '（' + ev.sources.map(esc).join('；') + '）' : '') + '</span>' : '') + '</li>';
+    }).join('') + '</ul>';
     if (works.length) html += '<div class="small">詞作：' + works.map((w) => '<a href="#/ci/' + w.id + '">' + esc(w.title) + '</a>').join('、') + '</div>';
     if (full) {
       ['shi', 'wen'].forEach((k) => {
@@ -305,7 +310,7 @@
   function renderTimeline() {
     setTitle('年表'); setNav('timeline');
     app.innerHTML = '<h1>年表</h1>' +
-      '<p class="muted small">年齡按虛歲計。事件為依通行生平整理的初稿，待與孔凡禮《蘇軾年譜》逐條核對；改元之年按新年號標記。</p>' +
+      '<p class="muted small">年齡按虛歲計；改元之年按新年號標記。每條事件已與《宋史》卷三百三十八〈蘇軾傳〉、維基百科〈蘇軾〉、朱祖謀《東坡樂府》詞序案語逐條核查，標「已核」「有出入」「未見於所據史料」；點入年份可見各家說法與出處。孔凡禮《蘇軾年譜》尚待核對。</p>' +
       DATA.timeline.map((t) => yearBlock(t, false)).join('');
   }
 
@@ -319,7 +324,7 @@
     app.innerHTML = '<h1>' + y + ' · ' + esc(t.era) + '</h1>' +
       '<p class="muted">' + esc(t.emperor) + ' · ' + esc(t.ganzhi) + ' · 蘇軾' + t.age + '歲（虛歲）</p>' +
       yearBlock(t, true) +
-      (t.status ? '<p class="muted small">' + esc(t.status) + '；依據：' + esc(t.source) + '</p>' : '') +
+      (t.status ? '<p class="muted small">' + esc(t.status) + '</p>' : '') +
       '<nav class="pager"><span>' + (prev ? '<a href="#/year/' + prev.year + '">← ' + prev.year + '</a>' : '') + '</span>' +
       '<span><a href="#/timeline">全部年表</a></span>' +
       '<span>' + (next ? '<a href="#/year/' + next.year + '">' + next.year + ' →</a>' : '') + '</span></nav>';
