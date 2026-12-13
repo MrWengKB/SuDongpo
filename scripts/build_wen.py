@@ -120,6 +120,9 @@ def main():
                 cat = '帖子詞'  # 卷一百十五卷首的春帖子詞、端午帖子詞：五言、七言絕句，貼於宮中門帳；其後賀詞語、教坊詞為樂語
             n += 1
             head = w['title'] + ''.join(w['paras'])[:80]
+            # 四庫本年號用字的異體（熈寧、熙寜、元豊、慶厯、嘉佑）先統一再推年
+            for a, b in (('熈', '熙'), ('寜', '寧'), ('豊', '豐'), ('厯', '曆'), ('嘉佑', '嘉祐'), ('元佑', '元祐')):
+                head = head.replace(a, b)
             year, note = year_from_text(T2S.convert(head))
             page = f'東坡全集_(四庫全書本)/卷{vol:03d}'
             out.append({

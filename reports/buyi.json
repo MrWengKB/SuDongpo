@@ -367,7 +367,7 @@
   "title": "天聖二僧皆蜀人不見留二絕",
   "kind": "shi",
   "status": "重出",
-  "match": "shi-2552",
+  "match": "shi-2551",
   "overlap_best": 0.48,
   "overlap_union": 0.96
  },
@@ -430,7 +430,7 @@
   "title": "北山廣智大師回自都下過期而歸時率開祖無悔同訪之因留淥凈堂竹鶴二絕",
   "kind": "shi",
   "status": "重出",
-  "match": "shi-2560",
+  "match": "shi-2559",
   "overlap_best": 0.5,
   "overlap_union": 0.94
  },
@@ -481,7 +481,7 @@
   "title": "晚遊城西開善院泛舟暮歸二首",
   "kind": "shi",
   "status": "重出",
-  "match": "shi-2569",
+  "match": "shi-2570",
   "overlap_best": 0.49,
   "overlap_union": 0.97
  },
@@ -553,7 +553,7 @@
   "title": "憶黃州梅花五絕",
   "kind": "shi",
   "status": "重出",
-  "match": "shi-2582",
+  "match": "shi-2580",
   "overlap_best": 0.19,
   "overlap_union": 0.95
  },
@@ -730,7 +730,7 @@
   "title": "夢中賦裙帶",
   "kind": "shi",
   "status": "重出",
-  "match": "wen-2015",
+  "match": "wen-1841",
   "overlap_best": 0.65,
   "overlap_union": 0.78
  },
@@ -958,7 +958,7 @@
   "title": "失題三首（或謂為蘇過作）",
   "kind": "shi",
   "status": "重出",
-  "match": "shi-2643",
+  "match": "shi-2641",
   "overlap_best": 0.31,
   "overlap_union": 0.96
  },
@@ -1321,7 +1321,7 @@
   "title": "陽關曲（中秋作。本名《小秦王》，入腔即《陽關曲》）",
   "kind": "ci",
   "status": "重出",
-  "match": "ci-0204",
+  "match": "shi-0774",
   "overlap_best": 1.0,
   "overlap_union": 1.0
  },
@@ -1330,9 +1330,9 @@
   "title": "陽關曲（軍中）",
   "kind": "ci",
   "status": "重出",
-  "match": "ci-0205",
-  "overlap_best": 0.4,
-  "overlap_union": 0.82
+  "match": "ci-0206",
+  "overlap_best": 0.42,
+  "overlap_union": 0.84
  },
  {
   "n": 259,
@@ -1349,8 +1349,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0201",
-  "overlap_best": 0.9,
-  "overlap_union": 0.9
+  "overlap_best": 0.81,
+  "overlap_union": 0.84
  },
  {
   "n": 261,
@@ -1358,8 +1358,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0202",
-  "overlap_best": 0.67,
-  "overlap_union": 0.67
+  "overlap_best": 0.61,
+  "overlap_union": 0.61
  },
  {
   "n": 262,
@@ -1367,8 +1367,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0203",
-  "overlap_best": 0.67,
-  "overlap_union": 0.67
+  "overlap_best": 0.61,
+  "overlap_union": 0.65
  },
  {
   "n": 263,
@@ -1376,15 +1376,15 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0291",
-  "overlap_best": 0.67,
-  "overlap_union": 0.67
+  "overlap_best": 0.59,
+  "overlap_union": 0.59
  },
  {
   "n": 264,
   "title": "生查子·訴別（此詞卷二十六作詩收，題：古別離送蘇伯固）",
   "kind": "ci",
   "status": "重出",
-  "match": "ci-0169",
+  "match": "shi-1858",
   "overlap_best": 0.92,
   "overlap_union": 0.92
  },
@@ -1403,8 +1403,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0179",
-  "overlap_best": 0.85,
-  "overlap_union": 0.85
+  "overlap_best": 0.82,
+  "overlap_union": 0.82
  },
  {
   "n": 267,
@@ -1412,8 +1412,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0180",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.9,
+  "overlap_union": 0.9
  },
  {
   "n": 268,
@@ -1421,8 +1421,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0181",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.97,
+  "overlap_union": 0.97
  },
  {
   "n": 269,
@@ -1430,8 +1430,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0296",
-  "overlap_best": 0.92,
-  "overlap_union": 0.92
+  "overlap_best": 0.77,
+  "overlap_union": 0.79
  },
  {
   "n": 270,
@@ -1439,8 +1439,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0297",
-  "overlap_best": 0.82,
-  "overlap_union": 0.82
+  "overlap_best": 0.92,
+  "overlap_union": 0.92
  },
  {
   "n": 271,
@@ -1457,8 +1457,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0183",
-  "overlap_best": 0.85,
-  "overlap_union": 0.85
+  "overlap_best": 1.0,
+  "overlap_union": 1.0
  },
  {
   "n": 273,
@@ -1466,16 +1466,16 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0223",
-  "overlap_best": 0.95,
-  "overlap_union": 0.95
+  "overlap_best": 0.87,
+  "overlap_union": 0.87
  },
  {
   "n": 274,
   "title": "浣溪沙（遊蘄水清泉寺，寺臨蘭溪，溪水西流）",
   "kind": "ci",
   "status": "重出",
-  "match": "ci-0224",
-  "overlap_best": 1.0,
+  "match": "wen-2011",
+  "overlap_best": 0.9,
   "overlap_union": 1.0
  },
  {
@@ -1484,8 +1484,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0225",
-  "overlap_best": 0.53,
-  "overlap_union": 0.53
+  "overlap_best": 0.47,
+  "overlap_union": 0.47
  },
  {
   "n": 276,
@@ -1493,8 +1493,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0226",
-  "overlap_best": 0.78,
-  "overlap_union": 0.78
+  "overlap_best": 0.68,
+  "overlap_union": 0.7
  },
  {
   "n": 277,
@@ -1502,8 +1502,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0227",
-  "overlap_best": 0.85,
-  "overlap_union": 0.85
+  "overlap_best": 0.7,
+  "overlap_union": 0.7
  },
  {
   "n": 278,
@@ -1511,8 +1511,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0228",
-  "overlap_best": 0.93,
-  "overlap_union": 0.93
+  "overlap_best": 0.78,
+  "overlap_union": 0.78
  },
  {
   "n": 279,
@@ -1529,8 +1529,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0230",
-  "overlap_best": 0.93,
-  "overlap_union": 0.95
+  "overlap_best": 1.0,
+  "overlap_union": 1.0
  },
  {
   "n": 281,
@@ -1538,8 +1538,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0231",
-  "overlap_best": 0.93,
-  "overlap_union": 0.93
+  "overlap_best": 0.78,
+  "overlap_union": 0.78
  },
  {
   "n": 282,
@@ -1547,8 +1547,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0232",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.93,
+  "overlap_union": 0.93
  },
  {
   "n": 283,
@@ -1556,8 +1556,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0233",
-  "overlap_best": 0.93,
-  "overlap_union": 0.93
+  "overlap_best": 0.85,
+  "overlap_union": 0.85
  },
  {
   "n": 284,
@@ -1565,8 +1565,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0234",
-  "overlap_best": 0.93,
-  "overlap_union": 0.95
+  "overlap_best": 0.75,
+  "overlap_union": 0.82
  },
  {
   "n": 285,
@@ -1574,8 +1574,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0235",
-  "overlap_best": 0.93,
-  "overlap_union": 0.93
+  "overlap_best": 0.78,
+  "overlap_union": 0.78
  },
  {
   "n": 286,
@@ -1583,8 +1583,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0236",
-  "overlap_best": 0.78,
-  "overlap_union": 0.78
+  "overlap_best": 0.7,
+  "overlap_union": 0.7
  },
  {
   "n": 287,
@@ -1592,8 +1592,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0237",
-  "overlap_best": 0.93,
-  "overlap_union": 0.93
+  "overlap_best": 0.85,
+  "overlap_union": 0.85
  },
  {
   "n": 288,
@@ -1601,8 +1601,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0238",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.8,
+  "overlap_union": 0.8
  },
  {
   "n": 289,
@@ -1610,8 +1610,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0239",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.6,
+  "overlap_union": 0.6
  },
  {
   "n": 290,
@@ -1619,8 +1619,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0240",
-  "overlap_best": 0.78,
-  "overlap_union": 0.78
+  "overlap_best": 0.88,
+  "overlap_union": 0.88
  },
  {
   "n": 291,
@@ -1628,8 +1628,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0241",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.97,
+  "overlap_union": 0.97
  },
  {
   "n": 292,
@@ -1637,8 +1637,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0242",
-  "overlap_best": 0.93,
-  "overlap_union": 0.93
+  "overlap_best": 0.88,
+  "overlap_union": 0.88
  },
  {
   "n": 293,
@@ -1646,8 +1646,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0243",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.93,
+  "overlap_union": 0.95
  },
  {
   "n": 294,
@@ -1655,8 +1655,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0242",
-  "overlap_best": 0.93,
-  "overlap_union": 0.93
+  "overlap_best": 0.88,
+  "overlap_union": 0.88
  },
  {
   "n": 295,
@@ -1673,7 +1673,7 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0246",
-  "overlap_best": 0.93,
+  "overlap_best": 0.9,
   "overlap_union": 0.93
  },
  {
@@ -1682,8 +1682,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0247",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.9,
+  "overlap_union": 0.9
  },
  {
   "n": 298,
@@ -1709,8 +1709,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0251",
-  "overlap_best": 0.93,
-  "overlap_union": 0.93
+  "overlap_best": 0.85,
+  "overlap_union": 0.85
  },
  {
   "n": 301,
@@ -1718,8 +1718,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0252",
-  "overlap_best": 0.93,
-  "overlap_union": 0.93
+  "overlap_best": 0.57,
+  "overlap_union": 0.6
  },
  {
   "n": 302,
@@ -1727,8 +1727,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0253",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.93,
+  "overlap_union": 0.93
  },
  {
   "n": 303,
@@ -1736,8 +1736,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0254",
-  "overlap_best": 0.85,
-  "overlap_union": 0.9
+  "overlap_best": 0.75,
+  "overlap_union": 0.8
  },
  {
   "n": 304,
@@ -1745,8 +1745,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0255",
-  "overlap_best": 0.93,
-  "overlap_union": 0.93
+  "overlap_best": 0.85,
+  "overlap_union": 0.85
  },
  {
   "n": 305,
@@ -1763,8 +1763,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0232",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.93,
+  "overlap_union": 0.93
  },
  {
   "n": 307,
@@ -1781,8 +1781,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0259",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.7,
+  "overlap_union": 0.72
  },
  {
   "n": 309,
@@ -1790,8 +1790,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0260",
-  "overlap_best": 0.85,
-  "overlap_union": 0.93
+  "overlap_best": 0.82,
+  "overlap_union": 0.9
  },
  {
   "n": 310,
@@ -1799,8 +1799,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0261",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.93,
+  "overlap_union": 0.93
  },
  {
   "n": 311,
@@ -1808,8 +1808,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0262",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.78,
+  "overlap_union": 0.8
  },
  {
   "n": 312,
@@ -1826,8 +1826,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0280",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.93,
+  "overlap_union": 0.93
  },
  {
   "n": 314,
@@ -1835,8 +1835,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0281",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.93,
+  "overlap_union": 0.93
  },
  {
   "n": 315,
@@ -1845,7 +1845,7 @@
   "status": "新增",
   "match": "shi-2554",
   "overlap_best": 0.03,
-  "overlap_union": 0.05
+  "overlap_union": 0.03
  },
  {
   "n": 316,
@@ -1853,8 +1853,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0242",
-  "overlap_best": 0.93,
-  "overlap_union": 0.93
+  "overlap_best": 0.88,
+  "overlap_union": 0.88
  },
  {
   "n": 317,
@@ -1880,8 +1880,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0207",
-  "overlap_best": 0.38,
-  "overlap_union": 0.45
+  "overlap_best": 0.35,
+  "overlap_union": 0.43
  },
  {
   "n": 320,
@@ -1925,8 +1925,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0212",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.86,
+  "overlap_union": 0.86
  },
  {
   "n": 325,
@@ -1934,8 +1934,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0213",
-  "overlap_best": 0.79,
-  "overlap_union": 0.79
+  "overlap_best": 0.71,
+  "overlap_union": 0.71
  },
  {
   "n": 326,
@@ -1943,8 +1943,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0214",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.71,
+  "overlap_union": 0.71
  },
  {
   "n": 327,
@@ -1961,8 +1961,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0217",
-  "overlap_best": 0.86,
-  "overlap_union": 0.86
+  "overlap_best": 0.71,
+  "overlap_union": 0.74
  },
  {
   "n": 329,
@@ -1997,8 +1997,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0221",
-  "overlap_best": 0.93,
-  "overlap_union": 0.93
+  "overlap_best": 0.86,
+  "overlap_union": 0.88
  },
  {
   "n": 333,
@@ -2006,8 +2006,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0222",
-  "overlap_best": 0.86,
-  "overlap_union": 0.86
+  "overlap_best": 1.0,
+  "overlap_union": 1.0
  },
  {
   "n": 334,
@@ -2042,8 +2042,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0285",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.83,
+  "overlap_union": 0.83
  },
  {
   "n": 338,
@@ -2060,8 +2060,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0287",
-  "overlap_best": 0.8,
-  "overlap_union": 0.8
+  "overlap_best": 0.73,
+  "overlap_union": 0.73
  },
  {
   "n": 340,
@@ -2069,8 +2069,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0288",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.93,
+  "overlap_union": 0.93
  },
  {
   "n": 341,
@@ -2096,8 +2096,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0305",
-  "overlap_best": 0.55,
-  "overlap_union": 0.64
+  "overlap_best": 0.45,
+  "overlap_union": 0.55
  },
  {
   "n": 344,
@@ -2105,8 +2105,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0306",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.93,
+  "overlap_union": 0.95
  },
  {
   "n": 345,
@@ -2123,8 +2123,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0187",
-  "overlap_best": 0.93,
-  "overlap_union": 0.93
+  "overlap_best": 0.86,
+  "overlap_union": 0.86
  },
  {
   "n": 347,
@@ -2132,8 +2132,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0188",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.86,
+  "overlap_union": 0.86
  },
  {
   "n": 348,
@@ -2141,8 +2141,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0189",
-  "overlap_best": 0.93,
-  "overlap_union": 0.93
+  "overlap_best": 0.86,
+  "overlap_union": 0.86
  },
  {
   "n": 349,
@@ -2150,8 +2150,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0151",
-  "overlap_best": 0.93,
-  "overlap_union": 0.93
+  "overlap_best": 0.64,
+  "overlap_union": 0.64
  },
  {
   "n": 350,
@@ -2159,8 +2159,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0152",
-  "overlap_best": 0.79,
-  "overlap_union": 0.79
+  "overlap_best": 0.81,
+  "overlap_union": 0.81
  },
  {
   "n": 351,
@@ -2177,8 +2177,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0154",
-  "overlap_best": 0.93,
-  "overlap_union": 0.93
+  "overlap_best": 0.79,
+  "overlap_union": 0.79
  },
  {
   "n": 353,
@@ -2186,8 +2186,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0155",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.83,
+  "overlap_union": 0.83
  },
  {
   "n": 354,
@@ -2213,8 +2213,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0158",
-  "overlap_best": 0.81,
-  "overlap_union": 0.81
+  "overlap_best": 0.86,
+  "overlap_union": 0.86
  },
  {
   "n": 357,
@@ -2222,8 +2222,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0159",
-  "overlap_best": 0.79,
-  "overlap_union": 0.79
+  "overlap_best": 0.67,
+  "overlap_union": 0.67
  },
  {
   "n": 358,
@@ -2240,8 +2240,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0161",
-  "overlap_best": 0.83,
-  "overlap_union": 0.83
+  "overlap_best": 0.67,
+  "overlap_union": 0.69
  },
  {
   "n": 360,
@@ -2249,8 +2249,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0162",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.85,
+  "overlap_union": 0.85
  },
  {
   "n": 361,
@@ -2258,8 +2258,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0163",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.86,
+  "overlap_union": 0.86
  },
  {
   "n": 362,
@@ -2267,8 +2267,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0162",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.85,
+  "overlap_union": 0.85
  },
  {
   "n": 363,
@@ -2276,8 +2276,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0165",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.78,
+  "overlap_union": 0.78
  },
  {
   "n": 364,
@@ -2285,8 +2285,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0166",
-  "overlap_best": 0.86,
-  "overlap_union": 0.86
+  "overlap_best": 0.76,
+  "overlap_union": 0.76
  },
  {
   "n": 365,
@@ -2312,8 +2312,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0274",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.93,
+  "overlap_union": 0.93
  },
  {
   "n": 368,
@@ -2321,8 +2321,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0275",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.93,
+  "overlap_union": 0.93
  },
  {
   "n": 369,
@@ -2330,8 +2330,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0276",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.86,
+  "overlap_union": 0.86
  },
  {
   "n": 370,
@@ -2348,8 +2348,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0140",
-  "overlap_best": 0.93,
-  "overlap_union": 0.95
+  "overlap_best": 0.86,
+  "overlap_union": 0.9
  },
  {
   "n": 372,
@@ -2357,8 +2357,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0107",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.93,
+  "overlap_union": 0.93
  },
  {
   "n": 373,
@@ -2366,8 +2366,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0108",
-  "overlap_best": 0.93,
-  "overlap_union": 0.95
+  "overlap_best": 0.86,
+  "overlap_union": 0.88
  },
  {
   "n": 374,
@@ -2399,8 +2399,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0191",
-  "overlap_best": 0.79,
-  "overlap_union": 0.79
+  "overlap_best": 0.72,
+  "overlap_union": 0.77
  },
  {
   "n": 378,
@@ -2408,8 +2408,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0197",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.93,
+  "overlap_union": 0.93
  },
  {
   "n": 379,
@@ -2426,8 +2426,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0199",
-  "overlap_best": 0.93,
-  "overlap_union": 0.93
+  "overlap_best": 0.77,
+  "overlap_union": 0.79
  },
  {
   "n": 381,
@@ -2435,8 +2435,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0111",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.86,
+  "overlap_union": 0.86
  },
  {
   "n": 382,
@@ -2444,8 +2444,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0263",
-  "overlap_best": 0.93,
-  "overlap_union": 0.93
+  "overlap_best": 0.78,
+  "overlap_union": 0.78
  },
  {
   "n": 383,
@@ -2453,8 +2453,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0190",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.93,
+  "overlap_union": 0.93
  },
  {
   "n": 384,
@@ -2462,8 +2462,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0311",
-  "overlap_best": 0.76,
-  "overlap_union": 0.76
+  "overlap_best": 0.71,
+  "overlap_union": 0.72
  },
  {
   "n": 385,
@@ -2480,8 +2480,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0120",
-  "overlap_best": 0.96,
-  "overlap_union": 0.96
+  "overlap_best": 0.89,
+  "overlap_union": 0.89
  },
  {
   "n": 387,
@@ -2489,8 +2489,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0121",
-  "overlap_best": 0.91,
-  "overlap_union": 0.91
+  "overlap_best": 0.84,
+  "overlap_union": 0.84
  },
  {
   "n": 388,
@@ -2498,8 +2498,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0122",
-  "overlap_best": 0.91,
-  "overlap_union": 0.91
+  "overlap_best": 0.71,
+  "overlap_union": 0.71
  },
  {
   "n": 389,
@@ -2516,8 +2516,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0192",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.93,
+  "overlap_union": 0.93
  },
  {
   "n": 391,
@@ -2525,8 +2525,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0028",
-  "overlap_best": 0.89,
-  "overlap_union": 0.89
+  "overlap_best": 0.83,
+  "overlap_union": 0.85
  },
  {
   "n": 392,
@@ -2534,8 +2534,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0029",
-  "overlap_best": 0.88,
-  "overlap_union": 0.88
+  "overlap_best": 0.81,
+  "overlap_union": 0.81
  },
  {
   "n": 393,
@@ -2549,8 +2549,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0031",
-  "overlap_best": 0.62,
-  "overlap_union": 0.65
+  "overlap_best": 0.65,
+  "overlap_union": 0.67
  },
  {
   "n": 395,
@@ -2558,8 +2558,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0032",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.94,
+  "overlap_union": 0.98
  },
  {
   "n": 396,
@@ -2567,8 +2567,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0033",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.75,
+  "overlap_union": 0.75
  },
  {
   "n": 397,
@@ -2576,8 +2576,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0034",
-  "overlap_best": 0.89,
-  "overlap_union": 0.89
+  "overlap_best": 0.83,
+  "overlap_union": 0.83
  },
  {
   "n": 398,
@@ -2585,8 +2585,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0035",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.88,
+  "overlap_union": 0.88
  },
  {
   "n": 399,
@@ -2594,8 +2594,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0036",
-  "overlap_best": 0.96,
-  "overlap_union": 0.96
+  "overlap_best": 0.89,
+  "overlap_union": 0.91
  },
  {
   "n": 400,
@@ -2603,17 +2603,17 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0037",
-  "overlap_best": 0.88,
-  "overlap_union": 0.9
+  "overlap_best": 0.75,
+  "overlap_union": 0.77
  },
  {
   "n": 401,
   "title": "西江月（題蘄水溪橋柱）",
   "kind": "ci",
-  "status": "重出",
+  "status": "新增",
   "match": "ci-0038",
-  "overlap_best": 0.4,
-  "overlap_union": 0.4
+  "overlap_best": 0.33,
+  "overlap_union": 0.33
  },
  {
   "n": 402,
@@ -2621,8 +2621,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0039",
-  "overlap_best": 0.98,
-  "overlap_union": 0.98
+  "overlap_best": 0.96,
+  "overlap_union": 0.96
  },
  {
   "n": 403,
@@ -2639,8 +2639,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0349",
-  "overlap_best": 0.94,
-  "overlap_union": 0.94
+  "overlap_best": 1.0,
+  "overlap_union": 1.0
  },
  {
   "n": 405,
@@ -2657,8 +2657,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0059",
-  "overlap_best": 0.94,
-  "overlap_union": 0.94
+  "overlap_best": 0.8,
+  "overlap_union": 0.8
  },
  {
   "n": 407,
@@ -2666,8 +2666,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0294",
-  "overlap_best": 0.51,
-  "overlap_union": 0.64
+  "overlap_best": 0.45,
+  "overlap_union": 0.58
  },
  {
   "n": 408,
@@ -2684,8 +2684,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0340",
-  "overlap_best": 0.94,
-  "overlap_union": 0.94
+  "overlap_best": 1.0,
+  "overlap_union": 1.0
  },
  {
   "n": 410,
@@ -2702,8 +2702,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0085",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.94,
+  "overlap_union": 0.94
  },
  {
   "n": 412,
@@ -2711,8 +2711,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0086",
-  "overlap_best": 0.94,
-  "overlap_union": 0.94
+  "overlap_best": 0.8,
+  "overlap_union": 0.8
  },
  {
   "n": 413,
@@ -2720,8 +2720,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0087",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.88,
+  "overlap_union": 0.9
  },
  {
   "n": 414,
@@ -2729,8 +2729,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0088",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.94,
+  "overlap_union": 0.94
  },
  {
   "n": 415,
@@ -2738,8 +2738,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0089",
-  "overlap_best": 0.94,
-  "overlap_union": 0.94
+  "overlap_best": 0.82,
+  "overlap_union": 0.84
  },
  {
   "n": 416,
@@ -2765,8 +2765,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0092",
-  "overlap_best": 0.55,
-  "overlap_union": 0.64
+  "overlap_best": 0.49,
+  "overlap_union": 0.58
  },
  {
   "n": 419,
@@ -2783,8 +2783,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0094",
-  "overlap_best": 0.86,
-  "overlap_union": 0.88
+  "overlap_best": 0.72,
+  "overlap_union": 0.74
  },
  {
   "n": 421,
@@ -2792,8 +2792,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0095",
-  "overlap_best": 0.94,
-  "overlap_union": 0.94
+  "overlap_best": 0.82,
+  "overlap_union": 0.86
  },
  {
   "n": 422,
@@ -2801,8 +2801,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0096",
-  "overlap_best": 0.82,
-  "overlap_union": 0.84
+  "overlap_best": 0.86,
+  "overlap_union": 0.88
  },
  {
   "n": 423,
@@ -2819,8 +2819,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0098",
-  "overlap_best": 0.94,
-  "overlap_union": 0.94
+  "overlap_best": 0.88,
+  "overlap_union": 0.9
  },
  {
   "n": 425,
@@ -2828,8 +2828,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0099",
-  "overlap_best": 0.88,
-  "overlap_union": 0.88
+  "overlap_best": 0.74,
+  "overlap_union": 0.74
  },
  {
   "n": 426,
@@ -2837,8 +2837,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0100",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.94,
+  "overlap_union": 0.94
  },
  {
   "n": 427,
@@ -2846,8 +2846,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0312",
-  "overlap_best": 0.94,
-  "overlap_union": 0.94
+  "overlap_best": 0.76,
+  "overlap_union": 0.76
  },
  {
   "n": 428,
@@ -2855,8 +2855,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0290",
-  "overlap_best": 0.88,
-  "overlap_union": 0.88
+  "overlap_best": 0.74,
+  "overlap_union": 0.74
  },
  {
   "n": 429,
@@ -2873,8 +2873,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0105",
-  "overlap_best": 0.88,
-  "overlap_union": 0.88
+  "overlap_best": 0.87,
+  "overlap_union": 0.87
  },
  {
   "n": 431,
@@ -2882,8 +2882,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0313",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.94,
+  "overlap_union": 0.94
  },
  {
   "n": 432,
@@ -2900,8 +2900,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0058",
-  "overlap_best": 0.88,
-  "overlap_union": 0.88
+  "overlap_best": 0.83,
+  "overlap_union": 0.83
  },
  {
   "n": 434,
@@ -2909,8 +2909,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0360",
-  "overlap_best": 0.96,
-  "overlap_union": 0.96
+  "overlap_best": 1.0,
+  "overlap_union": 1.0
  },
  {
   "n": 435,
@@ -2918,8 +2918,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0025",
-  "overlap_best": 0.89,
-  "overlap_union": 0.91
+  "overlap_best": 0.87,
+  "overlap_union": 0.89
  },
  {
   "n": 436,
@@ -2927,8 +2927,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0026",
-  "overlap_best": 0.94,
-  "overlap_union": 0.94
+  "overlap_best": 0.81,
+  "overlap_union": 0.81
  },
  {
   "n": 437,
@@ -2972,8 +2972,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0070",
-  "overlap_best": 0.75,
-  "overlap_union": 0.75
+  "overlap_best": 0.7,
+  "overlap_union": 0.7
  },
  {
   "n": 443,
@@ -2981,8 +2981,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0071",
-  "overlap_best": 0.89,
-  "overlap_union": 0.89
+  "overlap_best": 0.78,
+  "overlap_union": 0.78
  },
  {
   "n": 444,
@@ -2990,8 +2990,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0072",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.83,
+  "overlap_union": 0.89
  },
  {
   "n": 445,
@@ -2999,8 +2999,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0073",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.89,
+  "overlap_union": 0.91
  },
  {
   "n": 446,
@@ -3008,8 +3008,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0074",
-  "overlap_best": 0.94,
-  "overlap_union": 0.94
+  "overlap_best": 0.81,
+  "overlap_union": 0.81
  },
  {
   "n": 447,
@@ -3017,8 +3017,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0075",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.98,
+  "overlap_union": 0.98
  },
  {
   "n": 448,
@@ -3026,8 +3026,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0076",
-  "overlap_best": 0.94,
-  "overlap_union": 0.94
+  "overlap_best": 0.78,
+  "overlap_union": 0.81
  },
  {
   "n": 449,
@@ -3035,8 +3035,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0077",
-  "overlap_best": 0.83,
-  "overlap_union": 0.85
+  "overlap_best": 0.67,
+  "overlap_union": 0.74
  },
  {
   "n": 450,
@@ -3059,8 +3059,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0080",
-  "overlap_best": 0.94,
-  "overlap_union": 0.94
+  "overlap_best": 0.89,
+  "overlap_union": 0.89
  },
  {
   "n": 453,
@@ -3068,8 +3068,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0081",
-  "overlap_best": 0.91,
-  "overlap_union": 0.91
+  "overlap_best": 0.63,
+  "overlap_union": 0.63
  },
  {
   "n": 454,
@@ -3077,8 +3077,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0081",
-  "overlap_best": 0.91,
-  "overlap_union": 0.91
+  "overlap_best": 0.63,
+  "overlap_union": 0.63
  },
  {
   "n": 455,
@@ -3086,8 +3086,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0081",
-  "overlap_best": 0.91,
-  "overlap_union": 0.91
+  "overlap_best": 0.63,
+  "overlap_union": 0.63
  },
  {
   "n": 456,
@@ -3095,8 +3095,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0272",
-  "overlap_best": 0.89,
-  "overlap_union": 0.89
+  "overlap_best": 0.69,
+  "overlap_union": 0.69
  },
  {
   "n": 457,
@@ -3104,8 +3104,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0273",
-  "overlap_best": 0.94,
-  "overlap_union": 0.94
+  "overlap_best": 0.78,
+  "overlap_union": 0.78
  },
  {
   "n": 458,
@@ -3113,8 +3113,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0301",
-  "overlap_best": 0.94,
-  "overlap_union": 0.94
+  "overlap_best": 0.89,
+  "overlap_union": 0.91
  },
  {
   "n": 459,
@@ -3122,8 +3122,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0103",
-  "overlap_best": 0.89,
-  "overlap_union": 0.89
+  "overlap_best": 0.85,
+  "overlap_union": 0.85
  },
  {
   "n": 460,
@@ -3149,8 +3149,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0292",
-  "overlap_best": 0.94,
-  "overlap_union": 0.94
+  "overlap_best": 0.78,
+  "overlap_union": 0.91
  },
  {
   "n": 463,
@@ -3158,8 +3158,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0170",
-  "overlap_best": 0.89,
-  "overlap_union": 0.89
+  "overlap_best": 0.91,
+  "overlap_union": 0.91
  },
  {
   "n": 464,
@@ -3167,8 +3167,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0172",
-  "overlap_best": 0.94,
-  "overlap_union": 0.94
+  "overlap_best": 0.89,
+  "overlap_union": 0.89
  },
  {
   "n": 465,
@@ -3176,8 +3176,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0173",
-  "overlap_best": 0.94,
-  "overlap_union": 0.94
+  "overlap_best": 0.89,
+  "overlap_union": 0.89
  },
  {
   "n": 466,
@@ -3221,8 +3221,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0295",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.95,
+  "overlap_union": 0.95
  },
  {
   "n": 473,
@@ -3239,8 +3239,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0195",
-  "overlap_best": 0.96,
-  "overlap_union": 0.96
+  "overlap_best": 0.85,
+  "overlap_union": 0.85
  },
  {
   "n": 475,
@@ -3248,8 +3248,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0196",
-  "overlap_best": 0.89,
-  "overlap_union": 0.91
+  "overlap_best": 0.78,
+  "overlap_union": 0.8
  },
  {
   "n": 476,
@@ -3257,8 +3257,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0193",
-  "overlap_best": 0.89,
-  "overlap_union": 0.89
+  "overlap_best": 1.0,
+  "overlap_union": 1.0
  },
  {
   "n": 477,
@@ -3266,8 +3266,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0041",
-  "overlap_best": 0.51,
-  "overlap_union": 0.61
+  "overlap_best": 0.43,
+  "overlap_union": 0.52
  },
  {
   "n": 478,
@@ -3275,8 +3275,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0042",
-  "overlap_best": 0.9,
-  "overlap_union": 0.9
+  "overlap_best": 0.78,
+  "overlap_union": 0.78
  },
  {
   "n": 479,
@@ -3284,8 +3284,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0043",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.9,
+  "overlap_union": 0.9
  },
  {
   "n": 480,
@@ -3302,8 +3302,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0045",
-  "overlap_best": 0.9,
-  "overlap_union": 0.9
+  "overlap_best": 0.84,
+  "overlap_union": 0.86
  },
  {
   "n": 482,
@@ -3320,8 +3320,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0047",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.95,
+  "overlap_union": 0.95
  },
  {
   "n": 484,
@@ -3329,8 +3329,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0048",
-  "overlap_best": 0.95,
-  "overlap_union": 0.95
+  "overlap_best": 0.79,
+  "overlap_union": 0.81
  },
  {
   "n": 485,
@@ -3347,8 +3347,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0050",
-  "overlap_best": 0.95,
-  "overlap_union": 0.95
+  "overlap_best": 0.88,
+  "overlap_union": 0.91
  },
  {
   "n": 487,
@@ -3356,8 +3356,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0051",
-  "overlap_best": 0.9,
-  "overlap_union": 0.9
+  "overlap_best": 0.87,
+  "overlap_union": 0.88
  },
  {
   "n": 488,
@@ -3365,8 +3365,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0052",
-  "overlap_best": 0.78,
-  "overlap_union": 0.78
+  "overlap_best": 0.71,
+  "overlap_union": 0.71
  },
  {
   "n": 489,
@@ -3374,8 +3374,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0293",
-  "overlap_best": 0.9,
-  "overlap_union": 0.9
+  "overlap_best": 0.84,
+  "overlap_union": 0.84
  },
  {
   "n": 490,
@@ -3383,8 +3383,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0319",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.95,
+  "overlap_union": 0.95
  },
  {
   "n": 491,
@@ -3392,8 +3392,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0132",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.95,
+  "overlap_union": 0.95
  },
  {
   "n": 492,
@@ -3401,8 +3401,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0133",
-  "overlap_best": 0.95,
-  "overlap_union": 0.95
+  "overlap_best": 0.72,
+  "overlap_union": 0.72
  },
  {
   "n": 493,
@@ -3410,8 +3410,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0134",
-  "overlap_best": 0.86,
-  "overlap_union": 0.9
+  "overlap_best": 0.71,
+  "overlap_union": 0.76
  },
  {
   "n": 494,
@@ -3419,8 +3419,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0135",
-  "overlap_best": 0.82,
-  "overlap_union": 0.82
+  "overlap_best": 0.61,
+  "overlap_union": 0.61
  },
  {
   "n": 495,
@@ -3428,8 +3428,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0136",
-  "overlap_best": 0.71,
-  "overlap_union": 0.71
+  "overlap_best": 0.67,
+  "overlap_union": 0.69
  },
  {
   "n": 496,
@@ -3437,8 +3437,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0137",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.69,
+  "overlap_union": 0.69
  },
  {
   "n": 497,
@@ -3446,8 +3446,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0138",
-  "overlap_best": 0.95,
-  "overlap_union": 0.95
+  "overlap_best": 0.9,
+  "overlap_union": 0.93
  },
  {
   "n": 498,
@@ -3455,8 +3455,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0139",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.84,
+  "overlap_union": 0.84
  },
  {
   "n": 499,
@@ -3464,8 +3464,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0320",
-  "overlap_best": 0.91,
-  "overlap_union": 0.91
+  "overlap_best": 0.86,
+  "overlap_union": 0.88
  },
  {
   "n": 500,
@@ -3473,8 +3473,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0277",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.72,
+  "overlap_union": 0.72
  },
  {
   "n": 501,
@@ -3482,8 +3482,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0278",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.9,
+  "overlap_union": 0.9
  },
  {
   "n": 502,
@@ -3524,8 +3524,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0267",
-  "overlap_best": 0.84,
-  "overlap_union": 0.84
+  "overlap_best": 0.64,
+  "overlap_union": 0.66
  },
  {
   "n": 508,
@@ -3533,8 +3533,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0053",
-  "overlap_best": 0.95,
-  "overlap_union": 0.95
+  "overlap_best": 0.8,
+  "overlap_union": 0.8
  },
  {
   "n": 509,
@@ -3542,8 +3542,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0054",
-  "overlap_best": 0.93,
-  "overlap_union": 0.93
+  "overlap_best": 0.88,
+  "overlap_union": 0.92
  },
  {
   "n": 510,
@@ -3557,8 +3557,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0056",
-  "overlap_best": 0.95,
-  "overlap_union": 0.95
+  "overlap_best": 0.85,
+  "overlap_union": 0.85
  },
  {
   "n": 512,
@@ -3566,8 +3566,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0269",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.95,
+  "overlap_union": 0.95
  },
  {
   "n": 513,
@@ -3593,8 +3593,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0063",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.92,
+  "overlap_union": 0.92
  },
  {
   "n": 517,
@@ -3602,8 +3602,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0064",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.93,
+  "overlap_union": 0.93
  },
  {
   "n": 518,
@@ -3611,8 +3611,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0066",
-  "overlap_best": 0.46,
-  "overlap_union": 0.8
+  "overlap_best": 0.41,
+  "overlap_union": 0.73
  },
  {
   "n": 519,
@@ -3620,8 +3620,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0067",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.92,
+  "overlap_union": 0.97
  },
  {
   "n": 520,
@@ -3641,8 +3641,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0110",
-  "overlap_best": 0.95,
-  "overlap_union": 0.95
+  "overlap_best": 0.85,
+  "overlap_union": 0.85
  },
  {
   "n": 523,
@@ -3650,17 +3650,17 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0142",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.9,
+  "overlap_union": 0.9
  },
  {
   "n": 524,
   "title": "調笑令（通常分上下闕為二首詞）",
   "kind": "ci",
   "status": "重出",
-  "match": "ci-0266",
-  "overlap_best": 0.44,
-  "overlap_union": 0.84
+  "match": "ci-0265",
+  "overlap_best": 0.39,
+  "overlap_union": 0.73
  },
  {
   "n": 525,
@@ -3683,8 +3683,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0147",
-  "overlap_best": 0.95,
-  "overlap_union": 0.95
+  "overlap_best": 0.94,
+  "overlap_union": 0.94
  },
  {
   "n": 528,
@@ -3692,8 +3692,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0148",
-  "overlap_best": 0.84,
-  "overlap_union": 0.84
+  "overlap_best": 0.62,
+  "overlap_union": 0.62
  },
  {
   "n": 529,
@@ -3710,8 +3710,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0150",
-  "overlap_best": 0.81,
-  "overlap_union": 0.83
+  "overlap_best": 0.73,
+  "overlap_union": 0.75
  },
  {
   "n": 531,
@@ -3719,8 +3719,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0307",
-  "overlap_best": 0.86,
-  "overlap_union": 0.86
+  "overlap_best": 0.72,
+  "overlap_union": 0.73
  },
  {
   "n": 532,
@@ -3728,8 +3728,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0268",
-  "overlap_best": 0.95,
-  "overlap_union": 0.95
+  "overlap_best": 0.91,
+  "overlap_union": 0.91
  },
  {
   "n": 533,
@@ -3737,8 +3737,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0184",
-  "overlap_best": 0.91,
-  "overlap_union": 0.92
+  "overlap_best": 0.77,
+  "overlap_union": 0.82
  },
  {
   "n": 534,
@@ -3746,8 +3746,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0185",
-  "overlap_best": 0.92,
-  "overlap_union": 0.92
+  "overlap_best": 0.88,
+  "overlap_union": 0.88
  },
  {
   "n": 535,
@@ -3755,8 +3755,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0186",
-  "overlap_best": 0.86,
-  "overlap_union": 0.86
+  "overlap_best": 0.73,
+  "overlap_union": 0.74
  },
  {
   "n": 536,
@@ -3770,8 +3770,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0124",
-  "overlap_best": 0.7,
-  "overlap_union": 0.7
+  "overlap_best": 0.67,
+  "overlap_union": 0.68
  },
  {
   "n": 538,
@@ -3785,8 +3785,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0126",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.91,
+  "overlap_union": 0.91
  },
  {
   "n": 540,
@@ -3794,8 +3794,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0127",
-  "overlap_best": 0.78,
-  "overlap_union": 0.79
+  "overlap_best": 0.64,
+  "overlap_union": 0.65
  },
  {
   "n": 541,
@@ -3803,8 +3803,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0128",
-  "overlap_best": 0.74,
-  "overlap_union": 0.76
+  "overlap_best": 0.68,
+  "overlap_union": 0.71
  },
  {
   "n": 542,
@@ -3851,8 +3851,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0141",
-  "overlap_best": 0.86,
-  "overlap_union": 0.86
+  "overlap_best": 0.81,
+  "overlap_union": 0.81
  },
  {
   "n": 549,
@@ -3869,8 +3869,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0176",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.92,
+  "overlap_union": 0.92
  },
  {
   "n": 551,
@@ -3878,8 +3878,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0327",
-  "overlap_best": 0.92,
-  "overlap_union": 0.92
+  "overlap_best": 0.84,
+  "overlap_union": 0.84
  },
  {
   "n": 552,
@@ -3887,8 +3887,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0024",
-  "overlap_best": 0.92,
-  "overlap_union": 0.92
+  "overlap_best": 0.88,
+  "overlap_union": 0.88
  },
  {
   "n": 553,
@@ -3896,8 +3896,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0264",
-  "overlap_best": 0.96,
-  "overlap_union": 0.96
+  "overlap_best": 0.91,
+  "overlap_union": 0.91
  },
  {
   "n": 554,
@@ -3905,8 +3905,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0116",
-  "overlap_best": 0.93,
-  "overlap_union": 0.93
+  "overlap_best": 0.85,
+  "overlap_union": 0.85
  },
  {
   "n": 555,
@@ -3914,8 +3914,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0117",
-  "overlap_best": 0.44,
-  "overlap_union": 0.51
+  "overlap_best": 0.4,
+  "overlap_union": 0.48
  },
  {
   "n": 556,
@@ -3924,14 +3924,14 @@
   "status": "重出",
   "match": "ci-0023",
   "overlap_best": 0.78,
-  "overlap_union": 0.78
+  "overlap_union": 0.79
  },
  {
   "n": 557,
   "title": "意難忘（妓館）",
   "kind": "ci",
   "status": "新增",
-  "match": "ci-0093",
+  "match": "ci-0126",
   "overlap_best": 0.01,
   "overlap_union": 0.03
  },
@@ -3941,8 +3941,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0014",
-  "overlap_best": 0.97,
-  "overlap_union": 0.97
+  "overlap_best": 0.85,
+  "overlap_union": 0.85
  },
  {
   "n": 559,
@@ -3950,8 +3950,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0015",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.87,
+  "overlap_union": 0.89
  },
  {
   "n": 560,
@@ -3959,8 +3959,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0016",
-  "overlap_best": 0.9,
-  "overlap_union": 0.9
+  "overlap_best": 0.78,
+  "overlap_union": 0.78
  },
  {
   "n": 561,
@@ -3968,8 +3968,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0017",
-  "overlap_best": 0.93,
-  "overlap_union": 0.95
+  "overlap_best": 0.62,
+  "overlap_union": 0.67
  },
  {
   "n": 562,
@@ -3977,8 +3977,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0018",
-  "overlap_best": 0.97,
-  "overlap_union": 0.97
+  "overlap_best": 0.74,
+  "overlap_union": 0.74
  },
  {
   "n": 563,
@@ -3986,8 +3986,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0005",
-  "overlap_best": 0.9,
-  "overlap_union": 0.9
+  "overlap_best": 0.84,
+  "overlap_union": 0.84
  },
  {
   "n": 564,
@@ -3995,8 +3995,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0300",
-  "overlap_best": 0.61,
-  "overlap_union": 0.68
+  "overlap_best": 0.52,
+  "overlap_union": 0.59
  },
  {
   "n": 565,
@@ -4004,8 +4004,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0006",
-  "overlap_best": 0.91,
-  "overlap_union": 0.91
+  "overlap_best": 0.81,
+  "overlap_union": 0.83
  },
  {
   "n": 566,
@@ -4013,8 +4013,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0007",
-  "overlap_best": 0.97,
-  "overlap_union": 0.97
+  "overlap_best": 0.94,
+  "overlap_union": 0.94
  },
  {
   "n": 567,
@@ -4022,8 +4022,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0008",
-  "overlap_best": 0.75,
-  "overlap_union": 0.79
+  "overlap_best": 0.61,
+  "overlap_union": 0.64
  },
  {
   "n": 568,
@@ -4040,8 +4040,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0010",
-  "overlap_best": 0.92,
-  "overlap_union": 0.94
+  "overlap_best": 0.87,
+  "overlap_union": 0.88
  },
  {
   "n": 570,
@@ -4058,15 +4058,15 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0013",
-  "overlap_best": 0.95,
-  "overlap_union": 0.95
+  "overlap_best": 0.78,
+  "overlap_union": 0.81
  },
  {
   "n": 572,
   "title": "水調歌頭（子由徐州中秋作）",
   "kind": "ci",
   "status": "新增",
-  "match": "shi-1612",
+  "match": "shi-2578",
   "overlap_best": 0.01,
   "overlap_union": 0.08
  },
@@ -4076,8 +4076,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0021",
-  "overlap_best": 0.67,
-  "overlap_union": 0.7
+  "overlap_best": 0.65,
+  "overlap_union": 0.68
  },
  {
   "n": 574,
@@ -4085,8 +4085,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0328",
-  "overlap_best": 0.97,
-  "overlap_union": 0.97
+  "overlap_best": 0.94,
+  "overlap_union": 0.94
  },
  {
   "n": 575,
@@ -4094,8 +4094,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0329",
-  "overlap_best": 0.85,
-  "overlap_union": 0.85
+  "overlap_best": 0.81,
+  "overlap_union": 0.81
  },
  {
   "n": 576,
@@ -4103,8 +4103,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0118",
-  "overlap_best": 0.97,
-  "overlap_union": 0.97
+  "overlap_best": 0.94,
+  "overlap_union": 0.95
  },
  {
   "n": 577,
@@ -4112,8 +4112,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0114",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.87,
+  "overlap_union": 0.87
  },
  {
   "n": 578,
@@ -4121,8 +4121,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0119",
-  "overlap_best": 0.96,
-  "overlap_union": 0.97
+  "overlap_best": 0.9,
+  "overlap_union": 0.91
  },
  {
   "n": 579,
@@ -4130,8 +4130,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0020",
-  "overlap_best": 0.9,
-  "overlap_union": 0.9
+  "overlap_best": 0.86,
+  "overlap_union": 0.86
  },
  {
   "n": 580,
@@ -4139,8 +4139,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0330",
-  "overlap_best": 1.0,
-  "overlap_union": 1.0
+  "overlap_best": 0.97,
+  "overlap_union": 0.97
  },
  {
   "n": 581,
@@ -4148,8 +4148,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0001",
-  "overlap_best": 0.97,
-  "overlap_union": 0.97
+  "overlap_best": 0.91,
+  "overlap_union": 0.94
  },
  {
   "n": 582,
@@ -4157,8 +4157,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0002",
-  "overlap_best": 0.54,
-  "overlap_union": 0.6
+  "overlap_best": 0.49,
+  "overlap_union": 0.56
  },
  {
   "n": 583,
@@ -4166,8 +4166,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0003",
-  "overlap_best": 0.97,
-  "overlap_union": 0.97
+  "overlap_best": 0.94,
+  "overlap_union": 0.94
  },
  {
   "n": 584,
@@ -4175,8 +4175,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0004",
-  "overlap_best": 0.94,
-  "overlap_union": 0.94
+  "overlap_best": 0.87,
+  "overlap_union": 0.87
  },
  {
   "n": 585,
@@ -4184,8 +4184,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0331",
-  "overlap_best": 0.97,
-  "overlap_union": 0.97
+  "overlap_best": 0.83,
+  "overlap_union": 0.84
  },
  {
   "n": 586,
@@ -4193,8 +4193,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0332",
-  "overlap_best": 0.9,
-  "overlap_union": 0.91
+  "overlap_best": 0.87,
+  "overlap_union": 0.88
  },
  {
   "n": 587,
@@ -4202,8 +4202,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0019",
-  "overlap_best": 0.97,
-  "overlap_union": 0.97
+  "overlap_best": 0.91,
+  "overlap_union": 0.91
  },
  {
   "n": 588,
@@ -4211,8 +4211,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0143",
-  "overlap_best": 0.94,
-  "overlap_union": 0.94
+  "overlap_best": 0.79,
+  "overlap_union": 0.79
  },
  {
   "n": 589,
@@ -4220,15 +4220,15 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0144",
-  "overlap_best": 0.7,
-  "overlap_union": 0.71
+  "overlap_best": 0.65,
+  "overlap_union": 0.68
  },
  {
   "n": 590,
   "title": "永遇樂（眺望）",
   "kind": "ci",
   "status": "新增",
-  "match": "shi-1570",
+  "match": "shi-0035",
   "overlap_best": 0.01,
   "overlap_union": 0.09
  },
@@ -4237,7 +4237,7 @@
   "title": "無愁可解",
   "kind": "ci",
   "status": "新增",
-  "match": "ci-0110",
+  "match": "shi-0642",
   "overlap_best": 0.01,
   "overlap_union": 0.1
  },
@@ -4247,8 +4247,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0022",
-  "overlap_best": 0.96,
-  "overlap_union": 0.96
+  "overlap_best": 0.88,
+  "overlap_union": 0.88
  },
  {
   "n": 593,
@@ -4256,8 +4256,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0362",
-  "overlap_best": 0.95,
-  "overlap_union": 0.95
+  "overlap_best": 1.0,
+  "overlap_union": 1.0
  },
  {
   "n": 594,
@@ -4265,8 +4265,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0115",
-  "overlap_best": 0.39,
-  "overlap_union": 0.43
+  "overlap_best": 0.36,
+  "overlap_union": 0.4
  },
  {
   "n": 595,
@@ -4274,8 +4274,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0177",
-  "overlap_best": 0.68,
-  "overlap_union": 0.77
+  "overlap_best": 0.67,
+  "overlap_union": 0.76
  },
  {
   "n": 596,
@@ -4283,8 +4283,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0178",
-  "overlap_best": 0.93,
-  "overlap_union": 0.93
+  "overlap_best": 0.86,
+  "overlap_union": 0.86
  },
  {
   "n": 597,
@@ -4292,8 +4292,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0113",
-  "overlap_best": 0.89,
-  "overlap_union": 0.89
+  "overlap_best": 0.81,
+  "overlap_union": 0.81
  },
  {
   "n": 598,
@@ -4301,8 +4301,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0299",
-  "overlap_best": 0.95,
-  "overlap_union": 0.95
+  "overlap_best": 0.79,
+  "overlap_union": 0.79
  },
  {
   "n": 599,
@@ -4310,8 +4310,8 @@
   "kind": "ci",
   "status": "重出",
   "match": "ci-0347",
-  "overlap_best": 0.95,
-  "overlap_union": 0.95
+  "overlap_best": 0.99,
+  "overlap_union": 0.99
  },
  {
   "n": 600,
@@ -4372,7 +4372,7 @@
   "title": "古樂制度",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0214",
+  "match": "wen-0272",
   "overlap_best": 0.02,
   "overlap_union": 0.13
  },
@@ -4435,7 +4435,7 @@
   "title": "徐州賀改元表",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2039",
+  "match": "wen-0479",
   "overlap_best": 0.03,
   "overlap_union": 0.09
  },
@@ -4444,7 +4444,7 @@
   "title": "登州謝宣召赴闕表",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2537",
+  "match": "wen-0243",
   "overlap_best": 0.01,
   "overlap_union": 0.09
  },
@@ -4480,7 +4480,7 @@
   "title": "賀冬表",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0530",
+  "match": "wen-2487",
   "overlap_best": 0.11,
   "overlap_union": 0.35
  },
@@ -4498,7 +4498,7 @@
   "title": "論高強戶應色役疏",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0313",
+  "match": "wen-0250",
   "overlap_best": 0.03,
   "overlap_union": 0.19
  },
@@ -4552,7 +4552,7 @@
   "title": "啟八首·回蘇州黃龍圖啟",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0591",
+  "match": "wen-0615",
   "overlap_best": 0.03,
   "overlap_union": 0.08
  },
@@ -4588,7 +4588,7 @@
   "title": "啟八首·洛尹到任謝宰相啟",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0606",
+  "match": "wen-0610",
   "overlap_best": 0.01,
   "overlap_union": 0.06
  },
@@ -4597,7 +4597,7 @@
   "title": "與司馬溫公二首（之一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1150",
+  "match": "wen-0387",
   "overlap_best": 0.04,
   "overlap_union": 0.26
  },
@@ -4669,7 +4669,7 @@
   "title": "與蘇子容六首（之三）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0662",
+  "match": "wen-0759",
   "overlap_best": 0.05,
   "overlap_union": 0.32
  },
@@ -4705,7 +4705,7 @@
   "title": "與劉貢父四首（之一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0871",
+  "match": "wen-0662",
   "overlap_best": 0.04,
   "overlap_union": 0.27
  },
@@ -4716,7 +4716,7 @@
   "status": "新增",
   "match": "wen-0706",
   "overlap_best": 0.03,
-  "overlap_union": 0.21
+  "overlap_union": 0.2
  },
  {
   "n": 645,
@@ -4786,7 +4786,7 @@
   "title": "與曾子宣十首（之六）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0839",
+  "match": "wen-0836",
   "overlap_best": 0.05,
   "overlap_union": 0.21
  },
@@ -4813,7 +4813,7 @@
   "title": "與曾子宣十首（之九）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0661",
+  "match": "wen-0347",
   "overlap_best": 0.05,
   "overlap_union": 0.26
  },
@@ -4822,7 +4822,7 @@
   "title": "與曾子宣十首（之十）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0663",
+  "match": "wen-1004",
   "overlap_best": 0.05,
   "overlap_union": 0.36
  },
@@ -4840,7 +4840,7 @@
   "title": "與劉仲馮六首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0295",
+  "match": "wen-1288",
   "overlap_best": 0.04,
   "overlap_union": 0.26
  },
@@ -4876,7 +4876,7 @@
   "title": "與劉仲馮六首（之六）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0392",
+  "match": "wen-0356",
   "overlap_best": 0.01,
   "overlap_union": 0.13
  },
@@ -4885,7 +4885,7 @@
   "title": "與滕達道四十五首（之一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1407",
+  "match": "wen-0930",
   "overlap_best": 0.09,
   "overlap_union": 0.31
  },
@@ -4930,7 +4930,7 @@
   "title": "與滕達道四十五首（之六）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0386",
+  "match": "wen-2039",
   "overlap_best": 0.02,
   "overlap_union": 0.17
  },
@@ -4939,7 +4939,7 @@
   "title": "與滕達道四十五首（之七）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0777",
+  "match": "wen-0739",
   "overlap_best": 0.11,
   "overlap_union": 0.38
  },
@@ -4957,7 +4957,7 @@
   "title": "與滕達道四十五首（之九）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2583",
+  "match": "wen-2027",
   "overlap_best": 0.03,
   "overlap_union": 0.22
  },
@@ -4993,7 +4993,7 @@
   "title": "與滕達道四十五首（之十三）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1011",
+  "match": "wen-0720",
   "overlap_best": 0.04,
   "overlap_union": 0.2
  },
@@ -5047,7 +5047,7 @@
   "title": "與滕達道四十五首（之十九）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1330",
+  "match": "wen-0390",
   "overlap_best": 0.02,
   "overlap_union": 0.06
  },
@@ -5056,7 +5056,7 @@
   "title": "與滕達道四十五首（之二十）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0662",
+  "match": "wen-1272",
   "overlap_best": 0.04,
   "overlap_union": 0.33
  },
@@ -5164,7 +5164,7 @@
   "title": "與滕達道四十五首（之三十二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1350",
+  "match": "wen-1221",
   "overlap_best": 0.03,
   "overlap_union": 0.29
  },
@@ -5173,7 +5173,7 @@
   "title": "與滕達道四十五首（之三十三）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0862",
+  "match": "wen-1264",
   "overlap_best": 0.04,
   "overlap_union": 0.31
  },
@@ -5182,7 +5182,7 @@
   "title": "與滕達道四十五首（之三十四）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1137",
+  "match": "wen-0680",
   "overlap_best": 0.06,
   "overlap_union": 0.31
  },
@@ -5211,14 +5211,14 @@
   "status": "新增",
   "match": "wen-1131",
   "overlap_best": 0.03,
-  "overlap_union": 0.22
+  "overlap_union": 0.2
  },
  {
   "n": 700,
   "title": "與滕達道四十五首（之三十八）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0988",
+  "match": "wen-1015",
   "overlap_best": 0.02,
   "overlap_union": 0.23
  },
@@ -5236,7 +5236,7 @@
   "title": "與滕達道四十五首（之四十）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2375",
+  "match": "wen-1220",
   "overlap_best": 0.02,
   "overlap_union": 0.06
  },
@@ -5245,7 +5245,7 @@
   "title": "與滕達道四十五首（之四十一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1146",
+  "match": "wen-1527",
   "overlap_best": 0.04,
   "overlap_union": 0.25
  },
@@ -5254,7 +5254,7 @@
   "title": "與滕達道四十五首（之四十二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1177",
+  "match": "wen-1180",
   "overlap_best": 0.05,
   "overlap_union": 0.39
  },
@@ -5308,7 +5308,7 @@
   "title": "與李公擇十一首（之三）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1443",
+  "match": "wen-2011",
   "overlap_best": 0.01,
   "overlap_union": 0.13
  },
@@ -5317,7 +5317,7 @@
   "title": "與李公擇十一首（之四）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1313",
+  "match": "wen-0657",
   "overlap_best": 0.03,
   "overlap_union": 0.17
  },
@@ -5326,7 +5326,7 @@
   "title": "與李公擇十一首（之五）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0772",
+  "match": "wen-1475",
   "overlap_best": 0.04,
   "overlap_union": 0.22
  },
@@ -5371,7 +5371,7 @@
   "title": "與李公擇十一首（之十）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1471",
+  "match": "wen-1475",
   "overlap_best": 0.08,
   "overlap_union": 0.14
  },
@@ -5434,7 +5434,7 @@
   "title": "與錢穆父五十七首（之六）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0823",
+  "match": "wen-0720",
   "overlap_best": 0.06,
   "overlap_union": 0.26
  },
@@ -5443,7 +5443,7 @@
   "title": "與錢穆父五十七首（之七）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2378",
+  "match": "wen-0278",
   "overlap_best": 0.05,
   "overlap_union": 0.22
  },
@@ -5461,7 +5461,7 @@
   "title": "與錢穆父五十七首（之九）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1127",
+  "match": "wen-1229",
   "overlap_best": 0.07,
   "overlap_union": 0.25
  },
@@ -5605,7 +5605,7 @@
   "title": "與錢穆父五十七首（之二十五）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0773",
+  "match": "wen-0932",
   "overlap_best": 0.02,
   "overlap_union": 0.05
  },
@@ -5623,7 +5623,7 @@
   "title": "與錢穆父五十七首（之二十七）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1039",
+  "match": "wen-1137",
   "overlap_best": 0.07,
   "overlap_union": 0.24
  },
@@ -5641,7 +5641,7 @@
   "title": "與錢穆父五十七首（之二十九）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1182",
+  "match": "wen-1486",
   "overlap_best": 0.06,
   "overlap_union": 0.21
  },
@@ -5668,7 +5668,7 @@
   "title": "與錢穆父五十七首（之三十二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0661",
+  "match": "wen-0117",
   "overlap_best": 0.06,
   "overlap_union": 0.12
  },
@@ -5677,7 +5677,7 @@
   "title": "與錢穆父五十七首（之三十三）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0659",
+  "match": "wen-1158",
   "overlap_best": 0.03,
   "overlap_union": 0.19
  },
@@ -5704,7 +5704,7 @@
   "title": "與錢穆父五十七首（之三十六）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1272",
+  "match": "wen-0712",
   "overlap_best": 0.09,
   "overlap_union": 0.21
  },
@@ -5731,7 +5731,7 @@
   "title": "與錢穆父五十七首（之三十九）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0954",
+  "match": "wen-0763",
   "overlap_best": 0.06,
   "overlap_union": 0.11
  },
@@ -5767,7 +5767,7 @@
   "title": "與錢穆父五十七首（之四十三）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0852",
+  "match": "wen-1516",
   "overlap_best": 0.05,
   "overlap_union": 0.11
  },
@@ -5794,7 +5794,7 @@
   "title": "與錢穆父五十七首（之四十六）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0857",
+  "match": "wen-1248",
   "overlap_best": 0.04,
   "overlap_union": 0.26
  },
@@ -5848,7 +5848,7 @@
   "title": "與錢穆父五十七首（之五十二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1349",
+  "match": "wen-1131",
   "overlap_best": 0.03,
   "overlap_union": 0.08
  },
@@ -5866,7 +5866,7 @@
   "title": "與錢穆父五十七首（之五十四）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0048",
+  "match": "wen-0289",
   "overlap_best": 0.01,
   "overlap_union": 0.07
  },
@@ -5884,7 +5884,7 @@
   "title": "與錢穆父五十七首（之五十六）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0839",
+  "match": "wen-0931",
   "overlap_best": 0.03,
   "overlap_union": 0.09
  },
@@ -5893,7 +5893,7 @@
   "title": "與錢穆父五十七首（之五十七）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0839",
+  "match": "wen-0711",
   "overlap_best": 0.02,
   "overlap_union": 0.23
  },
@@ -5902,7 +5902,7 @@
   "title": "與王定國三十五首（之一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0126",
+  "match": "wen-0107",
   "overlap_best": 0.01,
   "overlap_union": 0.22
  },
@@ -5911,7 +5911,7 @@
   "title": "與王定國三十五首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1417",
+  "match": "wen-1527",
   "overlap_best": 0.02,
   "overlap_union": 0.19
  },
@@ -5947,7 +5947,7 @@
   "title": "與王定國三十五首（之六）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0684",
+  "match": "wen-0689",
   "overlap_best": 0.03,
   "overlap_union": 0.13
  },
@@ -6002,8 +6002,8 @@
   "kind": "wen",
   "status": "新增",
   "match": "ci-0073",
-  "overlap_best": 0.16,
-  "overlap_union": 0.34
+  "overlap_best": 0.15,
+  "overlap_union": 0.33
  },
  {
   "n": 788,
@@ -6028,7 +6028,7 @@
   "title": "與王定國三十五首（之十五）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0994",
+  "match": "wen-1430",
   "overlap_best": 0.03,
   "overlap_union": 0.23
  },
@@ -6037,7 +6037,7 @@
   "title": "與王定國三十五首（之十六）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0953",
+  "match": "wen-0736",
   "overlap_best": 0.02,
   "overlap_union": 0.12
  },
@@ -6127,7 +6127,7 @@
   "title": "與王定國三十五首（之二十六）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1527",
+  "match": "wen-0108",
   "overlap_best": 0.03,
   "overlap_union": 0.21
  },
@@ -6136,7 +6136,7 @@
   "title": "與王定國三十五首（之二十七）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1389",
+  "match": "wen-2011",
   "overlap_best": 0.01,
   "overlap_union": 0.2
  },
@@ -6145,7 +6145,7 @@
   "title": "與王定國三十五首（之二十八）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2039",
+  "match": "wen-1477",
   "overlap_best": 0.01,
   "overlap_union": 0.14
  },
@@ -6163,7 +6163,7 @@
   "title": "與王定國三十五首（之三十）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1082",
+  "match": "wen-0902",
   "overlap_best": 0.08,
   "overlap_union": 0.22
  },
@@ -6217,7 +6217,7 @@
   "title": "答黃魯直",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1051",
+  "match": "wen-1113",
   "overlap_best": 0.02,
   "overlap_union": 0.16
  },
@@ -6262,7 +6262,7 @@
   "title": "答秦太虛五首（之五）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0695",
+  "match": "wen-0666",
   "overlap_best": 0.02,
   "overlap_union": 0.12
  },
@@ -6289,7 +6289,7 @@
   "title": "答張文潛四首（之三）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0861",
+  "match": "wen-0797",
   "overlap_best": 0.11,
   "overlap_union": 0.11
  },
@@ -6316,7 +6316,7 @@
   "title": "答李端叔二首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0669",
+  "match": "wen-0698",
   "overlap_best": 0.08,
   "overlap_union": 0.37
  },
@@ -6343,7 +6343,7 @@
   "title": "與趙德麟八首（之三）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1134",
+  "match": "wen-1041",
   "overlap_best": 0.04,
   "overlap_union": 0.21
  },
@@ -6370,7 +6370,7 @@
   "title": "與趙德麟八首（之六）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0390",
+  "match": "wen-0368",
   "overlap_best": 0.01,
   "overlap_union": 0.16
  },
@@ -6388,7 +6388,7 @@
   "title": "與趙德麟八首（之八）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1155",
+  "match": "wen-1435",
   "overlap_best": 0.09,
   "overlap_union": 0.28
  },
@@ -6406,7 +6406,7 @@
   "title": "與陳伯修五首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0173",
+  "match": "wen-0154",
   "overlap_best": 0.03,
   "overlap_union": 0.03
  },
@@ -6442,7 +6442,7 @@
   "title": "與張嘉父六首（之一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0749",
+  "match": "wen-1186",
   "overlap_best": 0.12,
   "overlap_union": 0.43
  },
@@ -6469,7 +6469,7 @@
   "title": "與張嘉父六首（之四）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1562",
+  "match": "wen-0198",
   "overlap_best": 0.06,
   "overlap_union": 0.32
  },
@@ -6505,7 +6505,7 @@
   "title": "與陳季常二首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "shi-0633",
+  "match": "wen-1722",
   "overlap_best": 0.04,
   "overlap_union": 0.08
  },
@@ -6532,7 +6532,7 @@
   "title": "答李方叔三首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0883",
+  "match": "wen-0802",
   "overlap_best": 0.02,
   "overlap_union": 0.24
  },
@@ -6550,7 +6550,7 @@
   "title": "與劉壯輿六首（之一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1455",
+  "match": "wen-1326",
   "overlap_best": 0.11,
   "overlap_union": 0.26
  },
@@ -6559,7 +6559,7 @@
   "title": "與劉壯輿六首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0722",
+  "match": "wen-0698",
   "overlap_best": 0.01,
   "overlap_union": 0.07
  },
@@ -6577,7 +6577,7 @@
   "title": "與劉壯輿六首（之四）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0851",
+  "match": "wen-0860",
   "overlap_best": 0.06,
   "overlap_union": 0.15
  },
@@ -6586,7 +6586,7 @@
   "title": "與劉壯輿六首（之五）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1047",
+  "match": "wen-0704",
   "overlap_best": 0.05,
   "overlap_union": 0.05
  },
@@ -6658,7 +6658,7 @@
   "title": "與程正輔四十七首（之七）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1114",
+  "match": "wen-0676",
   "overlap_best": 0.04,
   "overlap_union": 0.24
  },
@@ -6667,7 +6667,7 @@
   "title": "與程正輔四十七首（之八）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0171",
+  "match": "wen-1087",
   "overlap_best": 0.03,
   "overlap_union": 0.14
  },
@@ -6721,7 +6721,7 @@
   "title": "與程正輔四十七首（之十四）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0661",
+  "match": "wen-0798",
   "overlap_best": 0.05,
   "overlap_union": 0.08
  },
@@ -6739,7 +6739,7 @@
   "title": "與程正輔四十七首（之十六）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0360",
+  "match": "wen-0944",
   "overlap_best": 0.01,
   "overlap_union": 0.12
  },
@@ -6784,7 +6784,7 @@
   "title": "與程正輔四十七首（之二十一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1091",
+  "match": "wen-1540",
   "overlap_best": 0.02,
   "overlap_union": 0.07
  },
@@ -6820,7 +6820,7 @@
   "title": "與程正輔四十七首（之二十五）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1358",
+  "match": "wen-1087",
   "overlap_best": 0.03,
   "overlap_union": 0.12
  },
@@ -6874,7 +6874,7 @@
   "title": "與程正輔四十七首（之三十一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1404",
+  "match": "wen-1661",
   "overlap_best": 0.04,
   "overlap_union": 0.11
  },
@@ -6910,7 +6910,7 @@
   "title": "與程正輔四十七首（之三十五）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1087",
+  "match": "wen-1401",
   "overlap_best": 0.04,
   "overlap_union": 0.22
  },
@@ -6937,7 +6937,7 @@
   "title": "與程正輔四十七首（之三十八）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0923",
+  "match": "wen-0698",
   "overlap_best": 0.01,
   "overlap_union": 0.08
  },
@@ -6982,7 +6982,7 @@
   "title": "與程正輔四十七首（之四十三）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1137",
+  "match": "wen-1102",
   "overlap_best": 0.06,
   "overlap_union": 0.28
  },
@@ -6991,7 +6991,7 @@
   "title": "與程正輔四十七首（之四十四）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0745",
+  "match": "wen-2039",
   "overlap_best": 0.03,
   "overlap_union": 0.15
  },
@@ -7000,7 +7000,7 @@
   "title": "與程正輔四十七首（之四十五）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0310",
+  "match": "wen-0276",
   "overlap_best": 0.08,
   "overlap_union": 0.16
  },
@@ -7018,7 +7018,7 @@
   "title": "與程正輔四十七首（之四十七）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1334",
+  "match": "wen-0825",
   "overlap_best": 0.04,
   "overlap_union": 0.32
  },
@@ -7117,7 +7117,7 @@
   "title": "與章子平十五首（之三）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0844",
+  "match": "wen-1225",
   "overlap_best": 0.04,
   "overlap_union": 0.16
  },
@@ -7135,7 +7135,7 @@
   "title": "與章子平十五首（之五）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0753",
+  "match": "wen-0950",
   "overlap_best": 0.02,
   "overlap_union": 0.21
  },
@@ -7153,7 +7153,7 @@
   "title": "與章子平十五首（之七）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2010",
+  "match": "wen-0989",
   "overlap_best": 0.03,
   "overlap_union": 0.29
  },
@@ -7171,7 +7171,7 @@
   "title": "與章子平十五首（之九）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1195",
+  "match": "wen-1678",
   "overlap_best": 0.02,
   "overlap_union": 0.2
  },
@@ -7180,7 +7180,7 @@
   "title": "與章子平十五首（之十）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0998",
+  "match": "wen-0944",
   "overlap_best": 0.03,
   "overlap_union": 0.17
  },
@@ -7189,7 +7189,7 @@
   "title": "與章子平十五首（之十一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1082",
+  "match": "wen-1098",
   "overlap_best": 0.09,
   "overlap_union": 0.28
  },
@@ -7243,7 +7243,7 @@
   "title": "與蹇授之二首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0662",
+  "match": "wen-1044",
   "overlap_best": 0.04,
   "overlap_union": 0.22
  },
@@ -7261,7 +7261,7 @@
   "title": "與張君子五首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0453",
+  "match": "wen-1540",
   "overlap_best": 0.02,
   "overlap_union": 0.29
  },
@@ -7288,7 +7288,7 @@
   "title": "與張君子五首（之五）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1331",
+  "match": "wen-0348",
   "overlap_best": 0.01,
   "overlap_union": 0.17
  },
@@ -7306,7 +7306,7 @@
   "title": "與林子中五首（之一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0863",
+  "match": "wen-1275",
   "overlap_best": 0.11,
   "overlap_union": 0.43
  },
@@ -7315,7 +7315,7 @@
   "title": "與林子中五首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1125",
+  "match": "wen-1183",
   "overlap_best": 0.08,
   "overlap_union": 0.34
  },
@@ -7378,7 +7378,7 @@
   "title": "與杜子師四首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0690",
+  "match": "wen-1475",
   "overlap_best": 0.06,
   "overlap_union": 0.22
  },
@@ -7396,7 +7396,7 @@
   "title": "與杜子師四首（之四）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1465",
+  "match": "wen-0683",
   "overlap_best": 0.05,
   "overlap_union": 0.38
  },
@@ -7477,7 +7477,7 @@
   "title": "與王敏仲五首（之五）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1358",
+  "match": "wen-1087",
   "overlap_best": 0.02,
   "overlap_union": 0.2
  },
@@ -7486,7 +7486,7 @@
   "title": "與陳大夫八首（之一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1288",
+  "match": "wen-0986",
   "overlap_best": 0.03,
   "overlap_union": 0.21
  },
@@ -7504,7 +7504,7 @@
   "title": "與陳大夫八首（之三）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0962",
+  "match": "wen-1034",
   "overlap_best": 0.05,
   "overlap_union": 0.3
  },
@@ -7513,7 +7513,7 @@
   "title": "與陳大夫八首（之四）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1480",
+  "match": "wen-1676",
   "overlap_best": 0.02,
   "overlap_union": 0.16
  },
@@ -7585,7 +7585,7 @@
   "title": "與石幼安",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0862",
+  "match": "wen-0778",
   "overlap_best": 0.05,
   "overlap_union": 0.23
  },
@@ -7603,7 +7603,7 @@
   "title": "與袁真州四首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0765",
+  "match": "wen-0838",
   "overlap_best": 0.05,
   "overlap_union": 0.18
  },
@@ -7630,7 +7630,7 @@
   "title": "與上官彜",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1066",
+  "match": "wen-0664",
   "overlap_best": 0.05,
   "overlap_union": 0.34
  },
@@ -7657,7 +7657,7 @@
   "title": "與王子高三首（之三）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1872",
+  "match": "wen-0650",
   "overlap_best": 0.03,
   "overlap_union": 0.07
  },
@@ -7675,7 +7675,7 @@
   "title": "與王佐才二首（之一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0822",
+  "match": "wen-0901",
   "overlap_best": 0.03,
   "overlap_union": 0.26
  },
@@ -7684,7 +7684,7 @@
   "title": "與王佐才二首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0974",
+  "match": "wen-1115",
   "overlap_best": 0.05,
   "overlap_union": 0.18
  },
@@ -7720,7 +7720,7 @@
   "title": "與毅父宣德二首（之一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0661",
+  "match": "wen-0706",
   "overlap_best": 0.07,
   "overlap_union": 0.32
  },
@@ -7774,7 +7774,7 @@
   "title": "與徐得之三首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1524",
+  "match": "wen-0644",
   "overlap_best": 0.01,
   "overlap_union": 0.15
  },
@@ -7783,7 +7783,7 @@
   "title": "與徐得之三首（之三）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2378",
+  "match": "wen-0334",
   "overlap_best": 0.06,
   "overlap_union": 0.21
  },
@@ -7837,7 +7837,7 @@
   "title": "與文叔先輩二首（之一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0825",
+  "match": "wen-0741",
   "overlap_best": 0.04,
   "overlap_union": 0.16
  },
@@ -7855,7 +7855,7 @@
   "title": "與李先輩",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2039",
+  "match": "wen-0704",
   "overlap_best": 0.02,
   "overlap_union": 0.15
  },
@@ -7900,7 +7900,7 @@
   "title": "與翟東玉",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0136",
+  "match": "wen-1087",
   "overlap_best": 0.02,
   "overlap_union": 0.18
  },
@@ -7909,7 +7909,7 @@
   "title": "與杭守",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0034",
+  "match": "wen-1522",
   "overlap_best": 0.02,
   "overlap_union": 0.12
  },
@@ -7927,7 +7927,7 @@
   "title": "與吳君采二首（之一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0345",
+  "match": "ci-0079",
   "overlap_best": 0.05,
   "overlap_union": 0.26
  },
@@ -7990,7 +7990,7 @@
   "title": "與歐陽元老",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0661",
+  "match": "wen-0655",
   "overlap_best": 0.02,
   "overlap_union": 0.26
  },
@@ -8017,7 +8017,7 @@
   "title": "與杜孟堅三首（之一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0665",
+  "match": "wen-0823",
   "overlap_best": 0.04,
   "overlap_union": 0.34
  },
@@ -8026,7 +8026,7 @@
   "title": "與杜孟堅三首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0804",
+  "match": "wen-0945",
   "overlap_best": 0.04,
   "overlap_union": 0.34
  },
@@ -8035,7 +8035,7 @@
   "title": "與杜孟堅三首（之三）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0277",
+  "match": "wen-0922",
   "overlap_best": 0.03,
   "overlap_union": 0.09
  },
@@ -8098,7 +8098,7 @@
   "title": "與李亮工六首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1425",
+  "match": "wen-1228",
   "overlap_best": 0.08,
   "overlap_union": 0.22
  },
@@ -8107,7 +8107,7 @@
   "title": "與李亮工六首（之三）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0862",
+  "match": "wen-1137",
   "overlap_best": 0.07,
   "overlap_union": 0.23
  },
@@ -8134,7 +8134,7 @@
   "title": "與李亮工六首（之六）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0165",
+  "match": "wen-0662",
   "overlap_best": 0.02,
   "overlap_union": 0.1
  },
@@ -8170,7 +8170,7 @@
   "title": "與張景溫二首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1322",
+  "match": "wen-0659",
   "overlap_best": 0.08,
   "overlap_union": 0.31
  },
@@ -8206,7 +8206,7 @@
   "title": "與莊希仲四首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1421",
+  "match": "wen-0703",
   "overlap_best": 0.03,
   "overlap_union": 0.13
  },
@@ -8242,7 +8242,7 @@
   "title": "與米元章十九首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0695",
+  "match": "wen-0667",
   "overlap_best": 0.03,
   "overlap_union": 0.25
  },
@@ -8251,7 +8251,7 @@
   "title": "與米元章十九首（之三）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0241",
+  "match": "wen-0700",
   "overlap_best": 0.04,
   "overlap_union": 0.19
  },
@@ -8260,7 +8260,7 @@
   "title": "與米元章十九首（之四）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0723",
+  "match": "wen-1283",
   "overlap_best": 0.04,
   "overlap_union": 0.24
  },
@@ -8278,7 +8278,7 @@
   "title": "與米元章十九首（之六）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0669",
+  "match": "wen-1408",
   "overlap_best": 0.05,
   "overlap_union": 0.16
  },
@@ -8287,7 +8287,7 @@
   "title": "與米元章十九首（之七）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1367",
+  "match": "wen-0905",
   "overlap_best": 0.03,
   "overlap_union": 0.12
  },
@@ -8332,7 +8332,7 @@
   "title": "與米元章十九首（之十二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0661",
+  "match": "wen-0798",
   "overlap_best": 0.1,
   "overlap_union": 0.1
  },
@@ -8368,7 +8368,7 @@
   "title": "與米元章十九首（之十六）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1417",
+  "match": "wen-0833",
   "overlap_best": 0.05,
   "overlap_union": 0.2
  },
@@ -8377,7 +8377,7 @@
   "title": "與米元章十九首（之十七）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1425",
+  "match": "wen-1228",
   "overlap_best": 0.14,
   "overlap_union": 0.33
  },
@@ -8386,7 +8386,7 @@
   "title": "與米元章十九首（之十八）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1272",
+  "match": "wen-0819",
   "overlap_best": 0.13,
   "overlap_union": 0.39
  },
@@ -8395,7 +8395,7 @@
   "title": "與米元章十九首（之十九）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1475",
+  "match": "wen-0037",
   "overlap_best": 0.05,
   "overlap_union": 0.05
  },
@@ -8413,7 +8413,7 @@
   "title": "與王庠二首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1428",
+  "match": "wen-0685",
   "overlap_best": 0.03,
   "overlap_union": 0.13
  },
@@ -8422,7 +8422,7 @@
   "title": "與子由弟四首（之一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0337",
+  "match": "wen-1198",
   "overlap_best": 0.02,
   "overlap_union": 0.14
  },
@@ -8431,7 +8431,7 @@
   "title": "與子由弟四首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0644",
+  "match": "wen-0037",
   "overlap_best": 0.04,
   "overlap_union": 0.23
  },
@@ -8449,7 +8449,7 @@
   "title": "與子由弟四首（之四）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0243",
+  "match": "wen-0163",
   "overlap_best": 0.02,
   "overlap_union": 0.1
  },
@@ -8458,7 +8458,7 @@
   "title": "徐州與人",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2184",
+  "match": "shi-0921",
   "overlap_best": 0.04,
   "overlap_union": 0.16
  },
@@ -8476,7 +8476,7 @@
   "title": "與鄧安道四首（之一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0822",
+  "match": "wen-0901",
   "overlap_best": 0.1,
   "overlap_union": 0.33
  },
@@ -8521,7 +8521,7 @@
   "title": "與何德順二首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1307",
+  "match": "wen-1111",
   "overlap_best": 0.05,
   "overlap_union": 0.05
  },
@@ -8539,7 +8539,7 @@
   "title": "與辯才禪師二首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1069",
+  "match": "wen-0661",
   "overlap_best": 0.04,
   "overlap_union": 0.19
  },
@@ -8548,7 +8548,7 @@
   "title": "與參寥子十一首（之一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1396",
+  "match": "wen-1132",
   "overlap_best": 0.04,
   "overlap_union": 0.15
  },
@@ -8584,7 +8584,7 @@
   "title": "與參寥子十一首（之五）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0738",
+  "match": "wen-1663",
   "overlap_best": 0.02,
   "overlap_union": 0.09
  },
@@ -8602,7 +8602,7 @@
   "title": "與參寥子十一首（之七）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0360",
+  "match": "wen-1491",
   "overlap_best": 0.02,
   "overlap_union": 0.17
  },
@@ -8629,7 +8629,7 @@
   "title": "與參寥子十一首（之十）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0319",
+  "match": "wen-0697",
   "overlap_best": 0.04,
   "overlap_union": 0.19
  },
@@ -8638,7 +8638,7 @@
   "title": "與參寥子十一首（之十一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0665",
+  "match": "wen-1508",
   "overlap_best": 0.03,
   "overlap_union": 0.19
  },
@@ -8656,7 +8656,7 @@
   "title": "與南華辯老九首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1008",
+  "match": "wen-1251",
   "overlap_best": 0.08,
   "overlap_union": 0.46
  },
@@ -8674,7 +8674,7 @@
   "title": "與南華辯老九首（之四）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0984",
+  "match": "wen-1412",
   "overlap_best": 0.05,
   "overlap_union": 0.29
  },
@@ -8683,7 +8683,7 @@
   "title": "與南華辯老九首（之五）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1372",
+  "match": "wen-1426",
   "overlap_best": 0.11,
   "overlap_union": 0.59
  },
@@ -8701,7 +8701,7 @@
   "title": "與南華辯老九首（之七）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0723",
+  "match": "wen-1262",
   "overlap_best": 0.09,
   "overlap_union": 0.47
  },
@@ -8710,7 +8710,7 @@
   "title": "與南華辯老九首（之八）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2348",
+  "match": "wen-1530",
   "overlap_best": 0.06,
   "overlap_union": 0.2
  },
@@ -8728,7 +8728,7 @@
   "title": "與水陸通長老四首（之一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0921",
+  "match": "wen-1482",
   "overlap_best": 0.04,
   "overlap_union": 0.33
  },
@@ -8737,7 +8737,7 @@
   "title": "與水陸通長老四首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0961",
+  "match": "wen-1222",
   "overlap_best": 0.02,
   "overlap_union": 0.23
  },
@@ -8755,7 +8755,7 @@
   "title": "與水陸通長老四首（之四）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1363",
+  "match": "wen-0600",
   "overlap_best": 0.01,
   "overlap_union": 0.06
  },
@@ -8764,7 +8764,7 @@
   "title": "與寶覺禪老二首（之一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0661",
+  "match": "wen-1380",
   "overlap_best": 0.03,
   "overlap_union": 0.25
  },
@@ -8791,7 +8791,7 @@
   "title": "與圓通禪師二首（之一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0360",
+  "match": "wen-1527",
   "overlap_best": 0.07,
   "overlap_union": 0.37
  },
@@ -8890,7 +8890,7 @@
   "title": "與文玉十二帖（之三）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0871",
+  "match": "wen-0971",
   "overlap_best": 0.05,
   "overlap_union": 0.28
  },
@@ -8908,7 +8908,7 @@
   "title": "與文玉十二帖（之五）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1131",
+  "match": "wen-1042",
   "overlap_best": 0.06,
   "overlap_union": 0.09
  },
@@ -8926,7 +8926,7 @@
   "title": "與文玉十二帖（之七）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1170",
+  "match": "wen-0716",
   "overlap_best": 0.03,
   "overlap_union": 0.12
  },
@@ -8953,7 +8953,7 @@
   "title": "與文玉十二帖（之十）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1327",
+  "match": "wen-0110",
   "overlap_best": 0.04,
   "overlap_union": 0.11
  },
@@ -8971,7 +8971,7 @@
   "title": "與文玉十二帖（之十二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1328",
+  "match": "wen-1443",
   "overlap_best": 0.01,
   "overlap_union": 0.07
  },
@@ -8980,7 +8980,7 @@
   "title": "與滕興公三首（之一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1487",
+  "match": "wen-0992",
   "overlap_best": 0.02,
   "overlap_union": 0.19
  },
@@ -9007,7 +9007,7 @@
   "title": "與徐安中",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0868",
+  "match": "wen-1288",
   "overlap_best": 0.05,
   "overlap_union": 0.23
  },
@@ -9016,7 +9016,7 @@
   "title": "與曾子開",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1356",
+  "match": "wen-0838",
   "overlap_best": 0.08,
   "overlap_union": 0.21
  },
@@ -9036,7 +9036,7 @@
   "status": "新增",
   "match": "wen-0176",
   "overlap_best": 0.01,
-  "overlap_union": 0.11
+  "overlap_union": 0.1
  },
  {
   "n": 1125,
@@ -9070,7 +9070,7 @@
   "title": "祭伯父提刑文治平元年",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1564",
+  "match": "shi-0731",
   "overlap_best": 0.02,
   "overlap_union": 0.15
  },
@@ -9088,7 +9088,7 @@
   "title": "祭古冢文",
   "kind": "wen",
   "status": "新增",
-  "match": "shi-2628",
+  "match": "wen-0360",
   "overlap_best": 0.01,
   "overlap_union": 0.08
  },
@@ -9198,7 +9198,7 @@
   "status": "新增",
   "match": "wen-2039",
   "overlap_best": 0.05,
-  "overlap_union": 0.31
+  "overlap_union": 0.32
  },
  {
   "n": 1143,
@@ -9223,7 +9223,7 @@
   "title": "蓋將有以示化去世形解入土之意也歟？",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0243",
+  "match": "wen-2039",
   "overlap_best": 0.03,
   "overlap_union": 0.22
  },
@@ -9232,7 +9232,7 @@
   "title": "書鮑靜傳",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2351",
+  "match": "wen-2013",
   "overlap_best": 0.02,
   "overlap_union": 0.08
  },
@@ -9277,9 +9277,9 @@
   "title": "書劉昌事（昌事見杜牧宋州寧陵縣記）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0663",
+  "match": "wen-1528",
   "overlap_best": 0.01,
-  "overlap_union": 0.09
+  "overlap_union": 0.1
  },
  {
   "n": 1152,
@@ -9331,7 +9331,7 @@
   "title": "跋退之送李願序",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2016",
+  "match": "wen-2026",
   "overlap_best": 0.06,
   "overlap_union": 0.27
  },
@@ -9421,7 +9421,7 @@
   "title": "書拉雜變",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1850",
+  "match": "wen-1528",
   "overlap_best": 0.04,
   "overlap_union": 0.22
  },
@@ -9466,7 +9466,7 @@
   "title": "跋司馬溫公布衾銘後",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0202",
+  "match": "wen-0072",
   "overlap_best": 0.04,
   "overlap_union": 0.24
  },
@@ -9538,7 +9538,7 @@
   "title": "書李志中文後",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0202",
+  "match": "wen-1984",
   "overlap_best": 0.03,
   "overlap_union": 0.14
  },
@@ -9565,7 +9565,7 @@
   "title": "跋魯直李氏傳",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0668",
+  "match": "wen-1644",
   "overlap_best": 0.02,
   "overlap_union": 0.1
  },
@@ -9583,7 +9583,7 @@
   "title": "跋邢敦夫南征賦",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0305",
+  "match": "wen-0321",
   "overlap_best": 0.05,
   "overlap_union": 0.31
  },
@@ -9610,7 +9610,7 @@
   "title": "跋劉咸臨墓誌",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2039",
+  "match": "wen-2027",
   "overlap_best": 0.02,
   "overlap_union": 0.21
  },
@@ -9619,7 +9619,7 @@
   "title": "書松醪賦後",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2022",
+  "match": "wen-2004",
   "overlap_best": 0.02,
   "overlap_union": 0.14
  },
@@ -9655,7 +9655,7 @@
   "title": "跋張廣州書",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2378",
+  "match": "wen-2348",
   "overlap_best": 0.03,
   "overlap_union": 0.11
  },
@@ -9736,9 +9736,9 @@
   "title": "記陽關第四聲",
   "kind": "wen",
   "status": "新增",
-  "match": "ci-0215",
+  "match": "wen-0353",
   "overlap_best": 0.02,
-  "overlap_union": 0.15
+  "overlap_union": 0.13
  },
  {
   "n": 1203,
@@ -9763,7 +9763,7 @@
   "title": "書淵明飲酒詩後",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2028",
+  "match": "wen-0334",
   "overlap_best": 0.04,
   "overlap_union": 0.19
  },
@@ -9772,7 +9772,7 @@
   "title": "書淵明羲農去我久詩",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0667",
+  "match": "wen-1399",
   "overlap_best": 0.04,
   "overlap_union": 0.21
  },
@@ -9799,7 +9799,7 @@
   "title": "題淵明詠二疏詩",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0305",
+  "match": "wen-0057",
   "overlap_best": 0.02,
   "overlap_union": 0.09
  },
@@ -9853,7 +9853,7 @@
   "title": "記太白詩二首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2025",
+  "match": "wen-1135",
   "overlap_best": 0.0,
   "overlap_union": 0.06
  },
@@ -9862,7 +9862,7 @@
   "title": "書學太白詩",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1398",
+  "match": "wen-0655",
   "overlap_best": 0.02,
   "overlap_union": 0.22
  },
@@ -9880,7 +9880,7 @@
   "title": "書退之詩",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0381",
+  "match": "wen-2017",
   "overlap_best": 0.02,
   "overlap_union": 0.09
  },
@@ -9907,7 +9907,7 @@
   "title": "記子美八陣圖詩",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2027",
+  "match": "wen-1536",
   "overlap_best": 0.02,
   "overlap_union": 0.2
  },
@@ -9916,7 +9916,7 @@
   "title": "書子美自平詩",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1655",
+  "match": "wen-1992",
   "overlap_best": 0.03,
   "overlap_union": 0.18
  },
@@ -9925,7 +9925,7 @@
   "title": "書子美雲安詩",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2033",
+  "match": "shi-0139",
   "overlap_best": 0.04,
   "overlap_union": 0.19
  },
@@ -9952,7 +9952,7 @@
   "title": "書子美屏跡詩",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0003",
+  "match": "wen-0110",
   "overlap_best": 0.02,
   "overlap_union": 0.13
  },
@@ -9961,7 +9961,7 @@
   "title": "記子美陋句",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0661",
+  "match": "shi-0245",
   "overlap_best": 0.01,
   "overlap_union": 0.06
  },
@@ -9970,7 +9970,7 @@
   "title": "記子美逸詩",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2027",
+  "match": "wen-0330",
   "overlap_best": 0.01,
   "overlap_union": 0.05
  },
@@ -10024,7 +10024,7 @@
   "title": "書李主詩",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1820",
+  "match": "wen-0066",
   "overlap_best": 0.04,
   "overlap_union": 0.06
  },
@@ -10042,7 +10042,7 @@
   "title": "題柳子厚詩二首（之一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2015",
+  "match": "wen-2018",
   "overlap_best": 0.04,
   "overlap_union": 0.15
  },
@@ -10060,7 +10060,7 @@
   "title": "書子厚夢得造語",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0903",
+  "match": "wen-2018",
   "overlap_best": 0.01,
   "overlap_union": 0.07
  },
@@ -10078,7 +10078,7 @@
   "title": "書子厚詩",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2018",
+  "match": "wen-1400",
   "overlap_best": 0.01,
   "overlap_union": 0.06
  },
@@ -10087,7 +10087,7 @@
   "title": "書樂天香山寺詩",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0932",
+  "match": "wen-1637",
   "overlap_best": 0.03,
   "overlap_union": 0.23
  },
@@ -10141,7 +10141,7 @@
   "title": "書淵明飲酒詩後",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2028",
+  "match": "wen-0334",
   "overlap_best": 0.04,
   "overlap_union": 0.19
  },
@@ -10168,7 +10168,7 @@
   "title": "書薛能茶詩",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1689",
+  "match": "wen-0196",
   "overlap_best": 0.02,
   "overlap_union": 0.07
  },
@@ -10195,7 +10195,7 @@
   "title": "書日月蝕詩",
   "kind": "wen",
   "status": "新增",
-  "match": "shi-0797",
+  "match": "wen-1598",
   "overlap_best": 0.02,
   "overlap_union": 0.07
  },
@@ -10222,7 +10222,7 @@
   "title": "書淵明酬劉柴桑詩",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1655",
+  "match": "shi-0090",
   "overlap_best": 0.02,
   "overlap_union": 0.22
  },
@@ -10249,9 +10249,9 @@
   "title": "書李嶠詩",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0173",
+  "match": "wen-0306",
   "overlap_best": 0.02,
-  "overlap_union": 0.18
+  "overlap_union": 0.19
  },
  {
   "n": 1260,
@@ -10267,7 +10267,7 @@
   "title": "書董京詩",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0154",
+  "match": "wen-2039",
   "overlap_best": 0.02,
   "overlap_union": 0.18
  },
@@ -10276,7 +10276,7 @@
   "title": "書杜子美詩",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1655",
+  "match": "wen-0683",
   "overlap_best": 0.02,
   "overlap_union": 0.06
  },
@@ -10303,7 +10303,7 @@
   "title": "書杜子美詩後",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2013",
+  "match": "wen-0330",
   "overlap_best": 0.02,
   "overlap_union": 0.15
  },
@@ -10312,7 +10312,7 @@
   "title": "書司空圖詩",
   "kind": "wen",
   "status": "新增",
-  "match": "shi-2079",
+  "match": "wen-1664",
   "overlap_best": 0.03,
   "overlap_union": 0.12
  },
@@ -10321,7 +10321,7 @@
   "title": "書鄭谷詩",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0049",
+  "match": "wen-1668",
   "overlap_best": 0.03,
   "overlap_union": 0.11
  },
@@ -10330,7 +10330,7 @@
   "title": "書王梵志詩",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0202",
+  "match": "wen-0123",
   "overlap_best": 0.02,
   "overlap_union": 0.1
  },
@@ -10366,7 +10366,7 @@
   "title": "書黃魯直詩後二首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0667",
+  "match": "wen-0259",
   "overlap_best": 0.04,
   "overlap_union": 0.14
  },
@@ -10411,7 +10411,7 @@
   "title": "書諸公送鳧繹先生詩後",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2038",
+  "match": "wen-0031",
   "overlap_best": 0.05,
   "overlap_union": 0.36
  },
@@ -10456,7 +10456,7 @@
   "title": "記郭震詩",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0108",
+  "match": "wen-1535",
   "overlap_best": 0.02,
   "overlap_union": 0.2
  },
@@ -10474,7 +10474,7 @@
   "title": "書狄遵度詩",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0301",
+  "match": "wen-2015",
   "overlap_best": 0.02,
   "overlap_union": 0.12
  },
@@ -10483,7 +10483,7 @@
   "title": "題子明詩後（並魯直跋）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2037",
+  "match": "wen-0108",
   "overlap_best": 0.02,
   "overlap_union": 0.19
  },
@@ -10510,7 +10510,7 @@
   "title": "書贈陳季常詩",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0109",
+  "match": "wen-2033",
   "overlap_best": 0.03,
   "overlap_union": 0.29
  },
@@ -10555,7 +10555,7 @@
   "title": "跋翰林錢公詩後",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0360",
+  "match": "wen-2015",
   "overlap_best": 0.2,
   "overlap_union": 0.4
  },
@@ -10591,7 +10591,7 @@
   "title": "記董傳論詩",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0183",
+  "match": "wen-2009",
   "overlap_best": 0.03,
   "overlap_union": 0.1
  },
@@ -10600,7 +10600,7 @@
   "title": "書參寥論杜詩",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2011",
+  "match": "wen-2037",
   "overlap_best": 0.02,
   "overlap_union": 0.02
  },
@@ -10674,7 +10674,7 @@
   "status": "新增",
   "match": "wen-1540",
   "overlap_best": 0.03,
-  "overlap_union": 0.07
+  "overlap_union": 0.06
  },
  {
   "n": 1307,
@@ -10699,9 +10699,9 @@
   "title": "記白鶴觀詩",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1550",
+  "match": "wen-0243",
   "overlap_best": 0.04,
-  "overlap_union": 0.18
+  "overlap_union": 0.16
  },
  {
   "n": 1310,
@@ -10762,7 +10762,7 @@
   "title": "書辯才次韻參寥詩",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1422",
+  "match": "wen-1526",
   "overlap_best": 0.02,
   "overlap_union": 0.12
  },
@@ -10825,7 +10825,7 @@
   "title": "題鳳山詩後",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0644",
+  "match": "wen-0243",
   "overlap_best": 0.09,
   "overlap_union": 0.35
  },
@@ -10861,7 +10861,7 @@
   "title": "題梅聖俞詩後",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0362",
+  "match": "wen-0363",
   "overlap_best": 0.07,
   "overlap_union": 0.17
  },
@@ -10870,7 +10870,7 @@
   "title": "跋再送蔣穎叔詩後",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0499",
+  "match": "wen-2350",
   "overlap_best": 0.03,
   "overlap_union": 0.06
  },
@@ -10906,7 +10906,7 @@
   "title": "書彭城觀月詩",
   "kind": "wen",
   "status": "新增",
-  "match": "ci-0204",
+  "match": "shi-0774",
   "overlap_best": 0.29,
   "overlap_union": 0.43
  },
@@ -10951,7 +10951,7 @@
   "title": "題秧馬歌後四首（之三）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1500",
+  "match": "wen-0768",
   "overlap_best": 0.01,
   "overlap_union": 0.14
  },
@@ -10969,7 +10969,7 @@
   "title": "書陸道士詩",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0024",
+  "match": "wen-0360",
   "overlap_best": 0.03,
   "overlap_union": 0.13
  },
@@ -11149,7 +11149,7 @@
   "title": "書過送曇秀詩後",
   "kind": "wen",
   "status": "新增",
-  "match": "shi-1856",
+  "match": "wen-2018",
   "overlap_best": 0.06,
   "overlap_union": 0.3
  },
@@ -11158,7 +11158,7 @@
   "title": "書摹本蘭亭後",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1602",
+  "match": "wen-0324",
   "overlap_best": 0.03,
   "overlap_union": 0.17
  },
@@ -11185,7 +11185,7 @@
   "title": "題遺教經",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0667",
+  "match": "wen-1517",
   "overlap_best": 0.05,
   "overlap_union": 0.16
  },
@@ -11221,7 +11221,7 @@
   "title": "題蕭子雲帖",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1429",
+  "match": "wen-0183",
   "overlap_best": 0.02,
   "overlap_union": 0.12
  },
@@ -11302,7 +11302,7 @@
   "title": "題衛夫人書",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1619",
+  "match": "wen-0153",
   "overlap_best": 0.04,
   "overlap_union": 0.07
  },
@@ -11338,7 +11338,7 @@
   "title": "題蕭子雲書",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0662",
+  "match": "shi-0366",
   "overlap_best": 0.07,
   "overlap_union": 0.14
  },
@@ -11401,7 +11401,7 @@
   "title": "跋衛夫人書",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1629",
+  "match": "wen-1387",
   "overlap_best": 0.05,
   "overlap_union": 0.11
  },
@@ -11428,7 +11428,7 @@
   "title": "跋王鞏所收藏真書",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0678",
+  "match": "wen-0132",
   "overlap_best": 0.02,
   "overlap_union": 0.15
  },
@@ -11437,7 +11437,7 @@
   "title": "題顏公書畫贊",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0029",
+  "match": "wen-1655",
   "overlap_best": 0.02,
   "overlap_union": 0.17
  },
@@ -11455,7 +11455,7 @@
   "title": "題魯公放生池碑",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2009",
+  "match": "wen-0147",
   "overlap_best": 0.03,
   "overlap_union": 0.29
  },
@@ -11464,7 +11464,7 @@
   "title": "題魯公書草",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2028",
+  "match": "wen-1655",
   "overlap_best": 0.02,
   "overlap_union": 0.14
  },
@@ -11473,7 +11473,7 @@
   "title": "書張少公判狀",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0036",
+  "match": "wen-1524",
   "overlap_best": 0.01,
   "overlap_union": 0.15
  },
@@ -11500,7 +11500,7 @@
   "title": "跋王荊公書",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2018",
+  "match": "wen-0078",
   "overlap_best": 0.03,
   "overlap_union": 0.15
  },
@@ -11518,7 +11518,7 @@
   "title": "跋咸通湖州刺史牒",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0360",
+  "match": "wen-2011",
   "overlap_best": 0.11,
   "overlap_union": 0.33
  },
@@ -11527,7 +11527,7 @@
   "title": "書太宗皇帝急就章",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1521",
+  "match": "wen-1540",
   "overlap_best": 0.02,
   "overlap_union": 0.06
  },
@@ -11545,7 +11545,7 @@
   "title": "書王石草書",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1524",
+  "match": "wen-0271",
   "overlap_best": 0.06,
   "overlap_union": 0.19
  },
@@ -11563,7 +11563,7 @@
   "title": "跋蔡君謨書海會寺記",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1541",
+  "match": "wen-0108",
   "overlap_best": 0.02,
   "overlap_union": 0.16
  },
@@ -11572,7 +11572,7 @@
   "title": "論君謨書",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0667",
+  "match": "wen-0208",
   "overlap_best": 0.04,
   "overlap_union": 0.15
  },
@@ -11590,7 +11590,7 @@
   "title": "跋君謨書賦",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0340",
+  "match": "wen-0190",
   "overlap_best": 0.03,
   "overlap_union": 0.28
  },
@@ -11608,7 +11608,7 @@
   "title": "題李十八凈因雜書",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0184",
+  "match": "wen-1330",
   "overlap_best": 0.03,
   "overlap_union": 0.12
  },
@@ -11653,7 +11653,7 @@
   "title": "論書",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1540",
+  "match": "wen-1635",
   "overlap_best": 0.01,
   "overlap_union": 0.1
  },
@@ -11671,7 +11671,7 @@
   "title": "題七月二十日帖",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0360",
+  "match": "wen-0334",
   "overlap_best": 0.07,
   "overlap_union": 0.17
  },
@@ -11689,7 +11689,7 @@
   "title": "跋杜祁公書",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1289",
+  "match": "wen-2029",
   "overlap_best": 0.03,
   "overlap_union": 0.13
  },
@@ -11707,7 +11707,7 @@
   "title": "跋歐陽文忠公書",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0667",
+  "match": "wen-1517",
   "overlap_best": 0.08,
   "overlap_union": 0.08
  },
@@ -11725,7 +11725,7 @@
   "title": "跋陳氏歐帖",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0762",
+  "match": "wen-0031",
   "overlap_best": 0.02,
   "overlap_union": 0.14
  },
@@ -11743,7 +11743,7 @@
   "title": "書章郇公寫遺教經",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2010",
+  "match": "wen-0566",
   "overlap_best": 0.05,
   "overlap_union": 0.16
  },
@@ -11779,7 +11779,7 @@
   "title": "雜評",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0165",
+  "match": "wen-0392",
   "overlap_best": 0.02,
   "overlap_union": 0.13
  },
@@ -11869,7 +11869,7 @@
   "title": "跋李康年篆心經後",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2015",
+  "match": "wen-0334",
   "overlap_best": 0.04,
   "overlap_union": 0.29
  },
@@ -11923,7 +11923,7 @@
   "title": "記與君謨論書",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1651",
+  "match": "wen-2039",
   "overlap_best": 0.03,
   "overlap_union": 0.11
  },
@@ -11932,7 +11932,7 @@
   "title": "跋范文正公帖",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0377",
+  "match": "wen-0324",
   "overlap_best": 0.09,
   "overlap_union": 0.42
  },
@@ -11995,7 +11995,7 @@
   "title": "書杜介求字",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0353",
+  "match": "wen-0168",
   "overlap_best": 0.02,
   "overlap_union": 0.17
  },
@@ -12013,7 +12013,7 @@
   "title": "戲書赫蹄紙",
   "kind": "wen",
   "status": "新增",
-  "match": "shi-1018",
+  "match": "shi-2072",
   "overlap_best": 0.06,
   "overlap_union": 0.23
  },
@@ -12049,7 +12049,7 @@
   "title": "題劉景文所收歐陽公書",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0321",
+  "match": "wen-0243",
   "overlap_best": 0.07,
   "overlap_union": 0.32
  },
@@ -12112,7 +12112,7 @@
   "title": "跋勾信道郎中集朝賢書夾頌金剛經",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1528",
+  "match": "wen-2348",
   "overlap_best": 0.09,
   "overlap_union": 0.34
  },
@@ -12157,7 +12157,7 @@
   "title": "書天蓬咒",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1112",
+  "match": "wen-1539",
   "overlap_best": 0.04,
   "overlap_union": 0.17
  },
@@ -12184,7 +12184,7 @@
   "title": "題自作字",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0360",
+  "match": "wen-2025",
   "overlap_best": 0.11,
   "overlap_union": 0.19
  },
@@ -12202,7 +12202,7 @@
   "title": "書沈遼智靜大師影堂銘",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0267",
+  "match": "wen-0069",
   "overlap_best": 0.04,
   "overlap_union": 0.19
  },
@@ -12229,7 +12229,7 @@
   "title": "題鳳翔東院王畫壁",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0111",
+  "match": "wen-1884",
   "overlap_best": 0.03,
   "overlap_union": 0.13
  },
@@ -12256,7 +12256,7 @@
   "title": "書通叔篆",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0200",
+  "match": "wen-0031",
   "overlap_best": 0.02,
   "overlap_union": 0.13
  },
@@ -12265,7 +12265,7 @@
   "title": "書李將軍三騣馬圖",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0652",
+  "match": "shi-0088",
   "overlap_best": 0.01,
   "overlap_union": 0.04
  },
@@ -12274,7 +12274,7 @@
   "title": "題趙屼屏風與可竹",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2465",
+  "match": "wen-2027",
   "overlap_best": 0.03,
   "overlap_union": 0.22
  },
@@ -12283,7 +12283,7 @@
   "title": "跋蒲傳正燕公山水",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1540",
+  "match": "wen-0689",
   "overlap_best": 0.03,
   "overlap_union": 0.16
  },
@@ -12303,7 +12303,7 @@
   "status": "新增",
   "match": "wen-1657",
   "overlap_best": 0.2,
-  "overlap_union": 0.39
+  "overlap_union": 0.4
  },
  {
   "n": 1488,
@@ -12328,7 +12328,7 @@
   "title": "書戴嵩畫牛",
   "kind": "wen",
   "status": "新增",
-  "match": "shi-2535",
+  "match": "wen-1523",
   "overlap_best": 0.02,
   "overlap_union": 0.11
  },
@@ -12391,7 +12391,7 @@
   "title": "又跋漢傑畫山二首（之一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0650",
+  "match": "wen-2025",
   "overlap_best": 0.05,
   "overlap_union": 0.17
  },
@@ -12400,7 +12400,7 @@
   "title": "又跋漢傑畫山二首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "ci-0139",
+  "match": "wen-1781",
   "overlap_best": 0.02,
   "overlap_union": 0.04
  },
@@ -12409,7 +12409,7 @@
   "title": "跋李伯時卜居圖",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2039",
+  "match": "wen-0243",
   "overlap_best": 0.02,
   "overlap_union": 0.1
  },
@@ -12427,7 +12427,7 @@
   "title": "跋盧鴻學士草堂圖",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2365",
+  "match": "wen-2291",
   "overlap_best": 0.08,
   "overlap_union": 0.14
  },
@@ -12445,7 +12445,7 @@
   "title": "跋摘瓜圖",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0302",
+  "match": "wen-0239",
   "overlap_best": 0.03,
   "overlap_union": 0.08
  },
@@ -12454,7 +12454,7 @@
   "title": "書唐名臣像",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0154",
+  "match": "wen-1690",
   "overlap_best": 0.05,
   "overlap_union": 0.24
  },
@@ -12463,7 +12463,7 @@
   "title": "書許道寧畫",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0137",
+  "match": "wen-0077",
   "overlap_best": 0.02,
   "overlap_union": 0.04
  },
@@ -12499,7 +12499,7 @@
   "title": "跋醉道士圖（並章子厚跋）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1126",
+  "match": "ci-0355",
   "overlap_best": 0.02,
   "overlap_union": 0.04
  },
@@ -12508,7 +12508,7 @@
   "title": "再跋",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2361",
+  "match": "wen-2015",
   "overlap_best": 0.04,
   "overlap_union": 0.17
  },
@@ -12517,7 +12517,7 @@
   "title": "書墨",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0193",
+  "match": "wen-0363",
   "overlap_best": 0.03,
   "overlap_union": 0.11
  },
@@ -12526,7 +12526,7 @@
   "title": "試墨",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0194",
+  "match": "wen-0196",
   "overlap_best": 0.02,
   "overlap_union": 0.02
  },
@@ -12535,7 +12535,7 @@
   "title": "書徂徠煤墨",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0108",
+  "match": "wen-0107",
   "overlap_best": 0.01,
   "overlap_union": 0.1
  },
@@ -12562,7 +12562,7 @@
   "title": "書清悟墨",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0663",
+  "match": "wen-2039",
   "overlap_best": 0.03,
   "overlap_union": 0.18
  },
@@ -12580,7 +12580,7 @@
   "title": "書龐安時見遺廷珪墨",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2039",
+  "match": "wen-2028",
   "overlap_best": 0.02,
   "overlap_union": 0.14
  },
@@ -12589,7 +12589,7 @@
   "title": "書呂行甫墨顛",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0085",
+  "match": "wen-2025",
   "overlap_best": 0.04,
   "overlap_union": 0.24
  },
@@ -12607,7 +12607,7 @@
   "title": "書李憲臣藏墨",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0698",
+  "match": "shi-2014",
   "overlap_best": 0.02,
   "overlap_union": 0.11
  },
@@ -12616,7 +12616,7 @@
   "title": "書石昌言愛墨",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2023",
+  "match": "wen-2029",
   "overlap_best": 0.05,
   "overlap_union": 0.2
  },
@@ -12634,7 +12634,7 @@
   "title": "書所造油煙墨",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0992",
+  "match": "wen-0807",
   "overlap_best": 0.02,
   "overlap_union": 0.06
  },
@@ -12679,7 +12679,7 @@
   "title": "書雪堂義墨",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2361",
+  "match": "wen-2363",
   "overlap_best": 0.09,
   "overlap_union": 0.24
  },
@@ -12688,7 +12688,7 @@
   "title": "書北虜墨",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0280",
+  "match": "wen-1996",
   "overlap_best": 0.05,
   "overlap_union": 0.1
  },
@@ -12697,7 +12697,7 @@
   "title": "書廷珪墨",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1671",
+  "match": "wen-0030",
   "overlap_best": 0.06,
   "overlap_union": 0.31
  },
@@ -12742,7 +12742,7 @@
   "title": "書李承晏墨",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2022",
+  "match": "wen-0301",
   "overlap_best": 0.06,
   "overlap_union": 0.21
  },
@@ -12760,7 +12760,7 @@
   "title": "試東野暉墨",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1341",
+  "match": "wen-0335",
   "overlap_best": 0.02,
   "overlap_union": 0.04
  },
@@ -12769,7 +12769,7 @@
   "title": "書裴言墨",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0643",
+  "match": "wen-0666",
   "overlap_best": 0.03,
   "overlap_union": 0.03
  },
@@ -12778,7 +12778,7 @@
   "title": "書王君佐所蓄墨",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0125",
+  "match": "wen-0764",
   "overlap_best": 0.04,
   "overlap_union": 0.07
  },
@@ -12814,7 +12814,7 @@
   "title": "書孫叔靜常和墨",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1527",
+  "match": "wen-2026",
   "overlap_best": 0.02,
   "overlap_union": 0.06
  },
@@ -12904,7 +12904,7 @@
   "title": "記都下熟毫",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1595",
+  "match": "wen-0214",
   "overlap_best": 0.02,
   "overlap_union": 0.07
  },
@@ -12922,7 +12922,7 @@
   "title": "記歐公論把筆",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2028",
+  "match": "wen-2038",
   "overlap_best": 0.07,
   "overlap_union": 0.2
  },
@@ -12931,7 +12931,7 @@
   "title": "書諸葛散卓筆",
   "kind": "wen",
   "status": "新增",
-  "match": "shi-1154",
+  "match": "wen-0224",
   "overlap_best": 0.06,
   "overlap_union": 0.28
  },
@@ -12958,7 +12958,7 @@
   "title": "書黃魯直惠郎奇筆",
   "kind": "wen",
   "status": "新增",
-  "match": "shi-1718",
+  "match": "shi-0923",
   "overlap_best": 0.02,
   "overlap_union": 0.18
  },
@@ -12985,7 +12985,7 @@
   "title": "試吳說筆",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1992",
+  "match": "shi-0335",
   "overlap_best": 0.04,
   "overlap_union": 0.13
  },
@@ -13003,7 +13003,7 @@
   "title": "書孫叔靜諸葛筆",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0704",
+  "match": "wen-1126",
   "overlap_best": 0.02,
   "overlap_union": 0.06
  },
@@ -13066,7 +13066,7 @@
   "title": "書名僧令休硯",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0317",
+  "match": "wen-0321",
   "overlap_best": 0.04,
   "overlap_union": 0.19
  },
@@ -13075,7 +13075,7 @@
   "title": "書許敬宗硯二首（之一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0655",
+  "match": "wen-1540",
   "overlap_best": 0.02,
   "overlap_union": 0.15
  },
@@ -13093,7 +13093,7 @@
   "title": "書汪少微硯",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2485",
+  "match": "wen-1366",
   "overlap_best": 0.02,
   "overlap_union": 0.06
  },
@@ -13102,7 +13102,7 @@
   "title": "書唐林夫惠硯",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0134",
+  "match": "wen-0427",
   "overlap_best": 0.01,
   "overlap_union": 0.11
  },
@@ -13174,7 +13174,7 @@
   "title": "雜書琴事十首·家藏雷琴（贈陳季常）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1698",
+  "match": "wen-0674",
   "overlap_best": 0.02,
   "overlap_union": 0.1
  },
@@ -13185,7 +13185,7 @@
   "status": "新增",
   "match": "shi-0348",
   "overlap_best": 0.28,
-  "overlap_union": 0.42
+  "overlap_union": 0.43
  },
  {
   "n": 1586,
@@ -13264,7 +13264,7 @@
   "title": "雜書琴曲十二首·子夜歌（贈陳季常）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2096",
+  "match": "wen-1601",
   "overlap_best": 0.03,
   "overlap_union": 0.06
  },
@@ -13300,7 +13300,7 @@
   "title": "雜書琴曲十二首·團扇歌",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1525",
+  "match": "wen-1529",
   "overlap_best": 0.03,
   "overlap_union": 0.09
  },
@@ -13318,7 +13318,7 @@
   "title": "雜書琴曲十二首·長史變",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2027",
+  "match": "wen-1601",
   "overlap_best": 0.04,
   "overlap_union": 0.13
  },
@@ -13336,7 +13336,7 @@
   "title": "雜書琴曲十二首·公莫舞",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0166",
+  "match": "wen-1640",
   "overlap_best": 0.03,
   "overlap_union": 0.07
  },
@@ -13345,7 +13345,7 @@
   "title": "雜書琴曲十二首·公莫渡河",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0663",
+  "match": "wen-2025",
   "overlap_best": 0.06,
   "overlap_union": 0.06
  },
@@ -13364,8 +13364,8 @@
   "kind": "wen",
   "status": "重出",
   "match": "ci-0340",
-  "overlap_best": 0.51,
-  "overlap_union": 0.54
+  "overlap_best": 0.54,
+  "overlap_union": 0.58
  },
  {
   "n": 1606,
@@ -13399,7 +13399,7 @@
   "title": "書林道人論琴棋",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0333",
+  "match": "wen-0360",
   "overlap_best": 0.07,
   "overlap_union": 0.33
  },
@@ -13435,7 +13435,7 @@
   "title": "書古銅鼎",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2027",
+  "match": "wen-1540",
   "overlap_best": 0.03,
   "overlap_union": 0.06
  },
@@ -13444,7 +13444,7 @@
   "title": "書金錞形制",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1524",
+  "match": "wen-0203",
   "overlap_best": 0.03,
   "overlap_union": 0.11
  },
@@ -13453,7 +13453,7 @@
   "title": "論漆",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0169",
+  "match": "wen-0379",
   "overlap_best": 0.04,
   "overlap_union": 0.09
  },
@@ -13462,7 +13462,7 @@
   "title": "題雲安下巖",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0247",
+  "match": "wen-0360",
   "overlap_best": 0.09,
   "overlap_union": 0.23
  },
@@ -13471,7 +13471,7 @@
   "title": "書遊靈化洞",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2038",
+  "match": "wen-1522",
   "overlap_best": 0.03,
   "overlap_union": 0.26
  },
@@ -13525,7 +13525,7 @@
   "title": "書雪",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0354",
+  "match": "wen-1965",
   "overlap_best": 0.03,
   "overlap_union": 0.18
  },
@@ -13534,7 +13534,7 @@
   "title": "再書贈王文甫",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0158",
+  "match": "wen-2009",
   "overlap_best": 0.05,
   "overlap_union": 0.18
  },
@@ -13678,7 +13678,7 @@
   "title": "題壽聖寺",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2011",
+  "match": "wen-2378",
   "overlap_best": 0.08,
   "overlap_union": 0.31
  },
@@ -13705,7 +13705,7 @@
   "title": "記與舟師夜座",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2019",
+  "match": "wen-0359",
   "overlap_best": 0.04,
   "overlap_union": 0.31
  },
@@ -13750,7 +13750,7 @@
   "title": "書海南風土",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0360",
+  "match": "wen-0183",
   "overlap_best": 0.02,
   "overlap_union": 0.25
  },
@@ -13786,7 +13786,7 @@
   "title": "內制批答二首·賜門下侍郎孫固乞致仕不許批答",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2191",
+  "match": "wen-2347",
   "overlap_best": 0.02,
   "overlap_union": 0.2
  },
