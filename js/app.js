@@ -76,7 +76,7 @@
       '<div class="lifebar-axis"><span>1037 眉山</span><span>1080 黃州</span><span>1101 常州</span></div>' +
       '<div class="legend">' + legend + '</div>' +
       '<h2>建設進度</h2><ul class="small">' +
-      '<li>第一版（進行中）：東坡詞 ' + DATA.ci.length + ' 首已導入，異文已審定（從校本），簡繁字形已初步覆核；年表骨架已建立，事件待逐條核對。</li>' +
+      '<li>第一版（進行中）：東坡詞 ' + DATA.ci.length + ' 首已導入，異文已審定（從校本），簡繁字形已初步覆核；' + DATA.ci.filter((w) => w.year).length + ' 首已據朱祖謀編年本繫年；年表骨架已建立，事件待逐條核對。</li>' +
       '<li>第二版：行跡地圖與人物頁。</li><li>第三版：詩。第四版：文。</li></ul>';
   }
 
@@ -94,9 +94,11 @@
       '<select id="cp"><option value="">全部詞牌</option>' + opts + '</select>' +
       '<label><input type="checkbox" id="vo"> 只看有異文</label>' +
       '<label><input type="checkbox" id="yo"> 只看已繫年</label>' +
+      '<select id="so"><option value="">按編號</option><option value="year">按年份</option></select>' +
       '</div><p class="count" id="count"></p><ul class="work-list" id="list"></ul>';
     const q = document.getElementById('q'), cp = document.getElementById('cp');
-    const vo = document.getElementById('vo'), yo = document.getElementById('yo');
+    const vo = document.getElementById('vo'), yo = document.getElementById('yo'), so = document.getElementById('so');
+    so.value = params.get('sort') || '';
     cp.value = params.get('cipai') || '';
     vo.checked = params.get('v') === '1';
     yo.checked = params.get('y') === '1';
@@ -110,6 +112,7 @@
         if (!term) return true;
         return (w.title + (w.preface || '') + w.text.join('')).indexOf(term) >= 0;
       });
+      if (so.value === 'year') items.sort((a, b) => (a.year || 9999) - (b.year || 9999));
       document.getElementById('count').textContent = '共 ' + items.length + ' 首';
       document.getElementById('list').innerHTML = items.map((w) =>
         '<li><span class="wid">' + w.id + '</span><span class="wt"><a href="#/ci/' + w.id + '">' + esc(w.title) + '</a>' + tags(w) +
@@ -120,10 +123,11 @@
       if (cp.value) sp.set('cipai', cp.value);
       if (vo.checked) sp.set('v', '1');
       if (yo.checked) sp.set('y', '1');
+      if (so.value) sp.set('sort', so.value);
       const h = '#/ci' + (sp.toString() ? '?' + sp.toString() : '');
       if (location.hash !== h) history.replaceState(null, '', h);
     }
-    [q, cp, vo, yo].forEach((el) => el.addEventListener('input', update));
+    [q, cp, vo, yo, so].forEach((el) => el.addEventListener('input', update));
     update();
   }
 
@@ -145,9 +149,11 @@
     const w = DATA.ci[idx];
     setTitle(w.title); setNav('ci');
     const prev = DATA.ci[idx - 1], next = DATA.ci[idx + 1];
-    const yearInfo = w.year
-      ? '<a href="#/year/' + w.year + '">' + w.year + '（' + esc(DATA.yearMap[w.year].era) + '）</a> <span class="muted">' + esc(w.year_note || '') + '</span>'
-      : '<span class="muted">待繫年</span>';
+    const yearInfo = (w.year
+      ? '<a href="#/year/' + w.year + '">' + w.year + '（' + esc(DATA.yearMap[w.year].era) + '）</a>' + (w.year_disputed ? '<span class="tag warn">存疑</span>' : '') +
+        '<br><span class="muted small">' + esc(w.year_note || '') + '</span>'
+      : '<span class="muted">待繫年</span>' + (w.year_note ? '<br><span class="muted small">' + esc(w.year_note) + '</span>' : '')) +
+      (w.year_alt && w.year_alt.length ? '<br><span class="muted small">另說：' + w.year_alt.map((a) => '<a href="#/year/' + a.year + '">' + a.year + '</a>（' + esc(a.note) + '）').join('；') + '</span>' : '');
     const placeInfo = w.place
       ? esc(placeName(w.place)) + ' <span class="muted">' + esc(w.place_note || '') + '</span>'
       : '<span class="muted">待考</span>';
@@ -176,6 +182,7 @@
       '<dt>地點</dt><dd>' + placeInfo + '</dd>' +
       '<dt>底本</dt><dd>chinese-poetry · ' + esc(w.source.path) + ' 第 ' + (w.source.index + 1) + ' 條</dd>' +
       '<dt>校本</dt><dd>' + (w.source2 ? 'Werneror/Poetry · ' + esc(w.source2.file) + ' 第 ' + w.source2.row + ' 行 · 題作「' + esc(w.source2.title) + '」' : '<span class="muted">未收</span>') + '</dd>' +
+      (w.zhu && w.zhu.note ? '<dt>朱本案語</dt><dd class="small">' + esc(w.zhu.note) + '<br><span class="muted">朱祖謀《東坡樂府》' + esc(w.zhu.vol) + '，原書無標點</span></dd>' : '') +
       '<dt>字形</dt><dd class="muted">' + esc(w.glyph_note) + '</dd>' +
       '<dt>注釋</dt><dd class="muted">' + (w.notes ? esc(w.notes) + '（' + esc(w.notes_status) + '）' : '暫無') + '</dd>' +
       '</dl></section>' + variants +
@@ -255,7 +262,7 @@
       '<h2>字形</h2><p>兩個數據源皆為簡體。本站以 OpenCC（臺灣通行字形，不轉換詞彙）機械轉為繁體，並對「云／雲」「余／餘」「里／裡」等一字多形者加上下文規則；轉換結果已經主人初步核查（2026-12-13），覆核位置列於 <a href="reports/ci_glyph_review.csv">字形覆核表</a>；每篇可切換查看簡體原字形。</p>' +
       '<h2>定本與校記</h2><p>正文以底本為基礎，異文經主人審定後全部從校本（2026-12-13）。只有替換的，標點、分行從底本；有增刪或移位的 13 首，正文改用校本全文。每篇可切換查看底本。</p>' +
       '<p>各本文字不同處，於正文後出校記，格式為「某字，《某集》作某，此處從某本」。底本 chinese-poetry 宋詞數據錄自唐圭璋編《全宋詞》，校記稱《全宋詞》；校本 Werneror/Poetry 未說明所據版本，暫稱「校本」。僅簡繁字形不同而繁體一致者（如「闲／閒」）不出校記，仍見於異文表。</p>' +
-      '<h2>繫年</h2><p>目前僅對題序中明載年號紀年或干支者推定年份（干支推定者標「待審」），其餘待依孔凡禮《蘇軾年譜》、各家《東坡樂府》箋注逐首繫年。</p>' +
+      '<h2>繫年</h2><p>繫年以朱祖謀《東坡樂府》編年本（彊村叢書本，據 Project Gutenberg 電子本）為主要依據：卷一、卷二編年，卷三不編年。朱本案語只載一個年份者逕採；案語涉及幾個年份者，取與題序或朱本前後編次相合者，標「存疑」並列出另說；無案語者據朱本編次繫年。題序中明載年號、干支者，與朱本互相參證。其餘待依孔凡禮《蘇軾年譜》等補繫。</p>' +
       '<h2>數據來源</h2><ul>' +
       '<li>底本：<a href="https://github.com/chinese-poetry/chinese-poetry">chinese-poetry</a>「宋词」，MIT 許可。</li>' +
       '<li>校本：<a href="https://github.com/Werneror/Poetry">Werneror/Poetry</a>「宋」，MIT 許可；小序亦取自此本題目欄。</li>' +

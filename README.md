@@ -5,6 +5,7 @@
 ## 目前進度（第一版：東坡詞 + 年表骨架）
 
 - 東坡詞 362 首（含殘篇 16 首），由腳本自 chinese-poetry 導入，與 Werneror/Poetry 逐字比對，得異文 313 條（`reports/ci_variants.csv`）；2026-12-13 主人審定全部從校本，已寫入定本；簡繁字形初步核查無誤；正文後附校記（「《全宋詞》作……，此處從校本」）
+- 逐首繫年：以朱祖謀《東坡樂府》編年本（彊村叢書本，Project Gutenberg #24028，公有領域）為依據，已繫年 204 首，其中存疑 23 首；朱本卷三不編年者 129 首暫不繫年
 - 年表 1037–1101 逐年骨架：年號、干支、虛歲、地點、官職、事件（事件為 AI 初稿，待與孔凡禮《蘇軾年譜》逐條核對）
 - 主要地點 16 處（宋代地名／今地名／座標／居留時段），人物 12 位（基本資料）
 - 頁面：首頁、詞作列表（搜尋、詞牌篩選）、單篇頁（可切換底本原字形）、年表、逐年頁、異文表、凡例
@@ -21,6 +22,7 @@
 | 來源 | 版本 | 許可 | 用途 |
 | --- | --- | --- | --- |
 | [chinese-poetry](https://github.com/chinese-poetry/chinese-poetry) `宋词/ci.song.*.json`（author = 苏轼） | commit `b8594f8` | MIT | 詞的底本 |
+| [朱祖謀《東坡樂府》編年本](https://www.gutenberg.org/ebooks/24028) | Gutenberg #24028 | 公有領域 | 繫年依據 |
 | [Werneror/Poetry](https://github.com/Werneror/Poetry) `宋_*.csv`（作者 = 苏轼） | commit `4cfe49c` | MIT | 第二來源；小序取自其「題目」欄 |
 
 兩個來源皆為簡體。繁體由 OpenCC `s2tw`（臺灣通行字形，不轉換詞彙）機械轉換，並以上下文規則處理「云／雲」「余／餘」「里／裡」等一字多形；原字形保存在 `text_original`，含一對多字的位置列於 `reports/ci_glyph_review.csv` 供覆核。
@@ -44,6 +46,7 @@ raw/                 原始數據（不入庫）
 pip install opencc
 ./scripts/fetch_sources.sh
 python3 scripts/build_ci.py
+python3 scripts/build_dating.py
 python3 scripts/build_timeline.py
 ```
 

@@ -1,10 +1,10 @@
 :root {
-  --paper: #f7f3ea;
-  --ink: #2a2622;
-  --muted: #7a7166;
-  --line: #e2d9c8;
-  --seal: #a23b2c;
-  --soft: #efe8da;
+  --paper: #f3f6ef;
+  --ink: #22302a;
+  --muted: #6b7a70;
+  --line: #d5e0d3;
+  --seal: #3e7a52;
+  --soft: #e3eee0;
   --max: 46rem;
   font-size: 17px;
 }
@@ -71,7 +71,7 @@ h2 { font-size: 1.2rem; margin: 2rem 0 .8rem; }
 .toolbar { display: flex; gap: .6rem; flex-wrap: wrap; margin-bottom: 1.2rem; align-items: center; }
 .toolbar input[type=search], .toolbar select {
   font: inherit; font-size: .95rem; padding: .35rem .6rem; border: 1px solid var(--line);
-  background: #fffdf8; color: var(--ink); border-radius: 3px;
+  background: #fbfdf9; color: var(--ink); border-radius: 3px;
 }
 .toolbar input[type=search] { flex: 1 1 12rem; }
 .toolbar label { font-size: .9rem; color: var(--muted); white-space: nowrap; }
@@ -83,7 +83,7 @@ h2 { font-size: 1.2rem; margin: 2rem 0 .8rem; }
 .work-list .wt { flex: 1; }
 .work-list .wp { color: var(--muted); font-size: .85rem; display: block; line-height: 1.6; }
 .tag { display: inline-block; font-size: .7rem; padding: 0 .4em; border: 1px solid var(--line); border-radius: 2px; color: var(--muted); margin-left: .35em; line-height: 1.6; vertical-align: .1em; }
-.tag.warn { color: var(--seal); border-color: #e3b9b1; }
+.tag.warn { color: var(--seal); border-color: #a9cdb3; }
 
 /* 單篇 */
 .poem { margin: 1rem 0 2rem; }
