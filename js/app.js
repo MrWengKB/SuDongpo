@@ -67,7 +67,6 @@
       '' +
       '<h2>一生行跡</h2><p class="muted small">每一格為一年，顏色表示該年所在之地。點擊進入該年。</p>' +
       '<div class="lifebar">' + bar + '</div>' +
-      '<div class="lifebar-axis"><span>1037 眉山</span><span>1080 黃州</span><span>1101 常州</span></div>' +
       '<div class="legend">' + legend + '</div>' +
       '<h2>建設進度</h2><ul class="small">' +
       '<li>第一版（進行中）：東坡詞 ' + DATA.ci.length + ' 首已導入，異文已審定（從校本），簡繁字形已初步覆核；' + DATA.ci.filter((w) => w.year).length + ' 首已據朱祖謀編年本繫年；年表骨架已建立，事件待逐條核對。</li>' +
