@@ -56,6 +56,17 @@ def segments():
             body = re.sub(r'^==[^=\n]*(注|註|參見|参见|外部)[^=\n]*==.*', '', body, flags=re.S | re.M)
             seg = '東坡志林' if os.path.basename(f).startswith('zl') else title
             out.append((title, seg, clean_wiki(body).strip()))
+    # 維基文庫〈東坡全集〉有標點本：按四庫本卷次分頁，文在卷33–115（詩另有全宋詩標點，不取）
+    # 目錄卷一百十五之後另有「補遺」（四庫本以外，詩文混編），抓取時併入 v115 第 108 條以後，此處分開、不限卷次
+    for f in sorted(glob.glob(os.path.join(ROOT, 'raw', 'dpqj_p', 'v*.txt'))):
+        vol, num = int(os.path.basename(f)[1:4]), int(os.path.basename(f)[5:9])
+        if vol < 33:
+            continue
+        raw = open(f, encoding='utf8').read()
+        title = raw.split('\n', 1)[0].replace('#TITLE ', '')
+        body = raw.split('\n', 1)[1] if '\n' in raw else ''
+        coll = '東坡全集·補遺' if vol == 115 and num >= 108 else '東坡全集·卷%d' % vol
+        out.append((title, coll, clean_wiki(body).strip()))
     return out
 
 
@@ -116,6 +127,11 @@ def main():
             for i in gidx.get(g, ()):
                 cnt[i] = cnt.get(i, 0) + 1
         best = None
+        mv = re.match(r'東坡全集·卷(\d+)', seg_title)
+        if mv:  # 同卷優先
+            same = {i: c for i, c in cnt.items() if works[i].get('vol') == '卷' + mv.group(1)}
+            if same:
+                cnt = same
         for i, _ in sorted(cnt.items(), key=lambda x: -x[1])[:5]:
             ins, cov, covered = seg_inserts(wtext[i], src)
             if not best or cov > best[1]:
@@ -140,7 +156,8 @@ def main():
             if k in ins:
                 out.append(ins[k])
         nchars = len([c for c in t if c != '\n'])
-        w['text_punct'] = ''.join(out).split('\n')
+        # 兩段來源或來源有缺字時偶見標點相連（如「。，」），只留第一個
+        w['text_punct'] = re.sub(r'([，。；：？！、])[，。；：？！、]+', r'\1', ''.join(out)).split('\n')
         w['punct'] = {'sources': [{'name': '維基文庫〈' + nm + '〉' + ('（' + st + '）' if st != nm else ''),
                                    'url': 'https://zh.wikisource.org/wiki/' + nm} for nm, st in srcs],
                       'coverage': round(len(covered) / max(1, nchars), 3)}

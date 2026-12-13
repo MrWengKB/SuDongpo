@@ -152,9 +152,9 @@ th { color: var(--muted); font-weight: 400; }
 .jiaoji { margin: 1.2rem 0 0; padding-left: 1.6em; font-size: .85rem; color: var(--muted); line-height: 1.8; border-top: 1px dashed var(--line); padding-top: .8rem; }
 .jiaoji li::marker { color: var(--seal); }
 
-/* 手機窄屏適配：筆畫加粗、字色加深、字號略大 */
-@media (max-width: 560px) {
-  /* 手機字號：主人要求加大 12px（17px → 29px）；標題等按比例收小，避免過大 */
+/* 手機、平板適配：筆畫加粗、字色加深、字號加大。窄屏，或以觸控為主、不能懸停的裝置（平板橫豎屏、手機橫屏）；桌面不受影響 */
+@media (max-width: 560px), (hover: none) and (pointer: coarse) {
+  /* 手機、平板字號：主人要求加大 12px（17px → 29px）；標題等按比例收小，避免過大 */
   :root { font-size: 29px; --ink: #000; --muted: #444; }
   body {
     font-weight: 500;
