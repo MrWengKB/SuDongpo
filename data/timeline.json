@@ -13,7 +13,14 @@
    "正月八日（景祐三年十二月十九日）生於眉州眉山紗縠行，父蘇洵，母程氏"
   ],
   "source": "孔凡禮《蘇軾年譜》（待逐條核對）",
-  "status": "AI 初稿，待審"
+  "status": "AI 初稿，待審",
+  "refs": [
+   {
+    "source": "維基百科〈蘇軾〉（CC BY-SA 4.0）",
+    "text": "宋仁宗景祐三年（1036年）十二月十九日（1037年1月8日）乙卯時，蘇軾生於眉州眉山（今四川省眉山市）。",
+    "url": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%BB%BE"
+   }
+  ]
  },
  {
   "year": 1038,
@@ -27,7 +34,8 @@
   "office": null,
   "events": [],
   "source": null,
-  "status": null
+  "status": null,
+  "refs": []
  },
  {
   "year": 1039,
@@ -43,7 +51,14 @@
    "弟蘇轍生"
   ],
   "source": "孔凡禮《蘇軾年譜》（待逐條核對）",
-  "status": "AI 初稿，待審"
+  "status": "AI 初稿，待審",
+  "refs": [
+   {
+    "source": "維基百科〈蘇軾〉（CC BY-SA 4.0）",
+    "text": "蘇軾有一個弟弟蘇轍，小他兩歲（1039年出生），兩兄弟從小到大一起讀書遊玩，後來也同一年中進士。",
+    "url": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%BB%BE"
+   }
+  ]
  },
  {
   "year": 1040,
@@ -57,7 +72,8 @@
   "office": null,
   "events": [],
   "source": null,
-  "status": null
+  "status": null,
+  "refs": []
  },
  {
   "year": 1041,
@@ -71,7 +87,8 @@
   "office": null,
   "events": [],
   "source": null,
-  "status": null
+  "status": null,
+  "refs": []
  },
  {
   "year": 1042,
@@ -85,7 +102,14 @@
   "office": null,
   "events": [],
   "source": null,
-  "status": null
+  "status": null,
+  "refs": [
+   {
+    "source": "維基百科〈蘇軾〉（CC BY-SA 4.0）",
+    "text": "慶曆二年（1042年），蘇軾入小學，拜道士張易簡為師，當時居住在眉州一處叫紗縠行的地方。",
+    "url": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%BB%BE"
+   }
+  ]
  },
  {
   "year": 1043,
@@ -99,7 +123,8 @@
   "office": null,
   "events": [],
   "source": null,
-  "status": null
+  "status": null,
+  "refs": []
  },
  {
   "year": 1044,
@@ -113,7 +138,8 @@
   "office": null,
   "events": [],
   "source": null,
-  "status": null
+  "status": null,
+  "refs": []
  },
  {
   "year": 1045,
@@ -127,7 +153,14 @@
   "office": null,
   "events": [],
   "source": null,
-  "status": null
+  "status": null,
+  "refs": [
+   {
+    "source": "維基百科〈蘇軾〉（CC BY-SA 4.0）",
+    "text": "慶曆五年，父親蘇洵因公在外，他的教育都由母親程夫人負責。",
+    "url": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%BB%BE"
+   }
+  ]
  },
  {
   "year": 1046,
@@ -141,7 +174,8 @@
   "office": null,
   "events": [],
   "source": null,
-  "status": null
+  "status": null,
+  "refs": []
  },
  {
   "year": 1047,
@@ -155,7 +189,8 @@
   "office": null,
   "events": [],
   "source": null,
-  "status": null
+  "status": null,
+  "refs": []
  },
  {
   "year": 1048,
@@ -169,7 +204,8 @@
   "office": null,
   "events": [],
   "source": null,
-  "status": null
+  "status": null,
+  "refs": []
  },
  {
   "year": 1049,
@@ -183,7 +219,8 @@
   "office": null,
   "events": [],
   "source": null,
-  "status": null
+  "status": null,
+  "refs": []
  },
  {
   "year": 1050,
@@ -197,7 +234,8 @@
   "office": null,
   "events": [],
   "source": null,
-  "status": null
+  "status": null,
+  "refs": []
  },
  {
   "year": 1051,
@@ -211,7 +249,8 @@
   "office": null,
   "events": [],
   "source": null,
-  "status": null
+  "status": null,
+  "refs": []
  },
  {
   "year": 1052,
@@ -225,7 +264,8 @@
   "office": null,
   "events": [],
   "source": null,
-  "status": null
+  "status": null,
+  "refs": []
  },
  {
   "year": 1053,
@@ -239,7 +279,8 @@
   "office": null,
   "events": [],
   "source": null,
-  "status": null
+  "status": null,
+  "refs": []
  },
  {
   "year": 1054,
@@ -255,7 +296,8 @@
    "娶青神王弗"
   ],
   "source": "孔凡禮《蘇軾年譜》（待逐條核對）",
-  "status": "AI 初稿，待審"
+  "status": "AI 初稿，待審",
+  "refs": []
  },
  {
   "year": 1055,
@@ -269,7 +311,8 @@
   "office": null,
   "events": [],
   "source": null,
-  "status": null
+  "status": null,
+  "refs": []
  },
  {
   "year": 1056,
@@ -286,7 +329,14 @@
    "隨父蘇洵、弟蘇轍出蜀赴京應舉，秋試開封府"
   ],
   "source": "孔凡禮《蘇軾年譜》（待逐條核對）",
-  "status": "AI 初稿，待審"
+  "status": "AI 初稿，待審",
+  "refs": [
+   {
+    "source": "維基百科〈蘇軾〉（CC BY-SA 4.0）",
+    "text": "至和元年（1056年），娶妻王氏，為青神人王方之女。",
+    "url": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%BB%BE"
+   }
+  ]
  },
  {
   "year": 1057,
@@ -304,7 +354,19 @@
    "四月母程氏卒於眉山，奔喪返蜀"
   ],
   "source": "孔凡禮《蘇軾年譜》（待逐條核對）",
-  "status": "AI 初稿，待審"
+  "status": "AI 初稿，待審",
+  "refs": [
+   {
+    "source": "《宋史》卷三百三十八〈蘇軾傳〉",
+    "text": "嘉祐二年，試禮部。",
+    "url": "https://zh.wikisource.org/wiki/%E5%AE%8B%E5%8F%B2_%28%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC%29/%E5%8D%B7338"
+   },
+   {
+    "source": "維基百科〈蘇軾〉（CC BY-SA 4.0）",
+    "text": "嘉祐二年（1057年），蘇軾才20歲，與弟弟蘇轍一同進京參加會考，之後兩人皆中進士。",
+    "url": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%BB%BE"
+   }
+  ]
  },
  {
   "year": 1058,
@@ -318,7 +380,8 @@
   "office": null,
   "events": [],
   "source": null,
-  "status": null
+  "status": null,
+  "refs": []
  },
  {
   "year": 1059,
@@ -334,7 +397,14 @@
    "服除，冬與父、弟沿岷江、長江東下赴京"
   ],
   "source": "孔凡禮《蘇軾年譜》（待逐條核對）",
-  "status": "AI 初稿，待審"
+  "status": "AI 初稿，待審",
+  "refs": [
+   {
+    "source": "維基百科〈蘇軾〉（CC BY-SA 4.0）",
+    "text": "嘉佑四年（1059年），服喪完後的蘇軾跟隨父親蘇洵與弟弟蘇轍一起沿著長江下溯，前往荊楚之地。",
+    "url": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%BB%BE"
+   }
+  ]
  },
  {
   "year": 1060,
@@ -350,7 +420,8 @@
    "抵京，授河南府福昌縣主簿，未赴"
   ],
   "source": "孔凡禮《蘇軾年譜》（待逐條核對）",
-  "status": "AI 初稿，待審"
+  "status": "AI 初稿，待審",
+  "refs": []
  },
  {
   "year": 1061,
@@ -369,7 +440,14 @@
    "與蘇轍別於鄭州西門，始有唱和"
   ],
   "source": "孔凡禮《蘇軾年譜》（待逐條核對）",
-  "status": "AI 初稿，待審"
+  "status": "AI 初稿，待審",
+  "refs": [
+   {
+    "source": "維基百科〈蘇軾〉（CC BY-SA 4.0）",
+    "text": "嘉佑六年（1061年），參加制科考試，位列賢良方正、能直言極諫者第三等。",
+    "url": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%BB%BE"
+   }
+  ]
  },
  {
   "year": 1062,
@@ -383,7 +461,8 @@
   "office": "簽書鳳翔府判官",
   "events": [],
   "source": null,
-  "status": null
+  "status": null,
+  "refs": []
  },
  {
   "year": 1063,
@@ -399,7 +478,8 @@
    "仁宗崩，英宗即位"
   ],
   "source": "孔凡禮《蘇軾年譜》（待逐條核對）",
-  "status": "AI 初稿，待審"
+  "status": "AI 初稿，待審",
+  "refs": []
  },
  {
   "year": 1064,
@@ -415,7 +495,8 @@
    "十二月罷任還朝"
   ],
   "source": "孔凡禮《蘇軾年譜》（待逐條核對）",
-  "status": "AI 初稿，待審"
+  "status": "AI 初稿，待審",
+  "refs": []
  },
  {
   "year": 1065,
@@ -431,7 +512,19 @@
    "五月妻王弗卒於京師"
   ],
   "source": "孔凡禮《蘇軾年譜》（待逐條核對）",
-  "status": "AI 初稿，待審"
+  "status": "AI 初稿，待審",
+  "refs": [
+   {
+    "source": "《宋史》卷三百三十八〈蘇軾傳〉",
+    "text": "治平二年，入判登聞鼓院。",
+    "url": "https://zh.wikisource.org/wiki/%E5%AE%8B%E5%8F%B2_%28%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC%29/%E5%8D%B7338"
+   },
+   {
+    "source": "維基百科〈蘇軾〉（CC BY-SA 4.0）",
+    "text": "治平二年（1065年），罷任鳳翔簽判，還朝直史館。",
+    "url": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%BB%BE"
+   }
+  ]
  },
  {
   "year": 1066,
@@ -448,7 +541,14 @@
    "四月父蘇洵卒於京師，與蘇轍扶柩歸蜀"
   ],
   "source": "孔凡禮《蘇軾年譜》（待逐條核對）",
-  "status": "AI 初稿，待審"
+  "status": "AI 初稿，待審",
+  "refs": [
+   {
+    "source": "維基百科〈蘇軾〉（CC BY-SA 4.0）",
+    "text": "治平三年（1066年），父蘇洵過世，蘇軾回蜀守喪，英宗憐之，同意以官船載運蘇軾一家。",
+    "url": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%BB%BE"
+   }
+  ]
  },
  {
   "year": 1067,
@@ -465,7 +565,8 @@
    "英宗崩，神宗即位"
   ],
   "source": "孔凡禮《蘇軾年譜》（待逐條核對）",
-  "status": "AI 初稿，待審"
+  "status": "AI 初稿，待審",
+  "refs": []
  },
  {
   "year": 1068,
@@ -482,7 +583,8 @@
    "冬離蜀還朝，此後未再返鄉"
   ],
   "source": "孔凡禮《蘇軾年譜》（待逐條核對）",
-  "status": "AI 初稿，待審"
+  "status": "AI 初稿，待審",
+  "refs": []
  },
  {
   "year": 1069,
@@ -498,7 +600,19 @@
    "二月抵京，王安石變法開始，上書論新法不便"
   ],
   "source": "孔凡禮《蘇軾年譜》（待逐條核對）",
-  "status": "AI 初稿，待審"
+  "status": "AI 初稿，待審",
+  "refs": [
+   {
+    "source": "《宋史》卷三百三十八〈蘇軾傳〉",
+    "text": "熙寧二年，還朝。",
+    "url": "https://zh.wikisource.org/wiki/%E5%AE%8B%E5%8F%B2_%28%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC%29/%E5%8D%B7338"
+   },
+   {
+    "source": "維基百科〈蘇軾〉（CC BY-SA 4.0）",
+    "text": "熙寧二年（1069年），服闋（守喪完畢）任判官誥院兼祠部員外郎，反對王安石變法中對科舉制度的改動，王安石於是屢次在神宗面前詆毀蘇軾，司馬光、範鎮舉薦蘇軾作諫官，王安石力反之，神宗想讓蘇軾寫起居注，王安石向神宗進言，說蘇軾在回家守喪時，乘機販運蘇木（一種染料），最後神宗放棄這個任命。",
+    "url": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%BB%BE"
+   }
+  ]
  },
  {
   "year": 1070,
@@ -514,7 +628,24 @@
    "上〈再上皇帝書〉"
   ],
   "source": "孔凡禮《蘇軾年譜》（待逐條核對）",
-  "status": "AI 初稿，待審"
+  "status": "AI 初稿，待審",
+  "refs": [
+   {
+    "source": "維基百科〈蘇軾〉（CC BY-SA 4.0）",
+    "text": "熙寧三年，因為蘇軾一直反對王安石，王安石門下的御史謝景溫又誣陷蘇軾販賣私鹽，範鎮極辯蘇軾販鹽之誣，並願意退休負責。",
+    "url": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%BB%BE"
+   },
+   {
+    "source": "維基百科〈蘇軾〉（CC BY-SA 4.0）",
+    "text": "熙寧三年（1070年），蘇軾擔任當年度進士科舉的主考官，蘇軾本欲擬上官均為第一名，但因其策論詆毀王安石變法，而被呂惠卿改為第二。",
+    "url": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%BB%BE"
+   },
+   {
+    "source": "維基百科〈蘇軾〉（CC BY-SA 4.0）",
+    "text": "起先在熙寧三年，王安石的姻親謝景溫彈劾蘇軾居喪往返途中順道做買賣生意，但查無實證。",
+    "url": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%BB%BE"
+   }
+  ]
  },
  {
   "year": 1071,
@@ -531,7 +662,19 @@
    "自請外任，十一月到杭州通判任"
   ],
   "source": "孔凡禮《蘇軾年譜》（待逐條核對）",
-  "status": "AI 初稿，待審"
+  "status": "AI 初稿，待審",
+  "refs": [
+   {
+    "source": "維基百科〈蘇軾〉（CC BY-SA 4.0）",
+    "text": "熙寧四年（1071年），蘇軾遷太常博士攝開封推官，因不堪新黨的迫害，求外職，神宗本欲予以知州，但王安石只願予之潁州通判，神宗最後折衷，讓蘇軾擔任相對較好的杭州通判。",
+    "url": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%BB%BE"
+   },
+   {
+    "source": "維基百科〈蘇軾〉（CC BY-SA 4.0）",
+    "text": "滯留京城至熙寧四年夏末，神宗批示“改通判杭州”，遂經由陳州赴杭，十一月到任。",
+    "url": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%BB%BE"
+   }
+  ]
  },
  {
   "year": 1072,
@@ -545,7 +688,19 @@
   "office": "杭州通判",
   "events": [],
   "source": null,
-  "status": null
+  "status": null,
+  "refs": [
+   {
+    "source": "維基百科〈蘇軾〉（CC BY-SA 4.0）",
+    "text": "熙寧五年，陳堯佐之子陳襄接任杭州刺史。",
+    "url": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%BB%BE"
+   },
+   {
+    "source": "維基百科〈蘇軾〉（CC BY-SA 4.0）",
+    "text": "最早的詞則寫於熙寧五年（1072年）。",
+    "url": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%BB%BE"
+   }
+  ]
  },
  {
   "year": 1073,
@@ -561,7 +716,14 @@
    "巡視屬縣，多遊西湖"
   ],
   "source": "孔凡禮《蘇軾年譜》（待逐條核對）",
-  "status": "AI 初稿，待審"
+  "status": "AI 初稿，待審",
+  "refs": [
+   {
+    "source": "維基百科〈蘇軾〉（CC BY-SA 4.0）",
+    "text": "熙寧六年（1073年）正月二十七日及八月，兩度遊覽雲泉山風水洞，作詩並留下題名，題名今存。",
+    "url": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%BB%BE"
+   }
+  ]
  },
  {
   "year": 1074,
@@ -579,7 +741,14 @@
    "蘇轍時在齊州"
   ],
   "source": "孔凡禮《蘇軾年譜》（待逐條核對）",
-  "status": "AI 初稿，待審"
+  "status": "AI 初稿，待審",
+  "refs": [
+   {
+    "source": "維基百科〈蘇軾〉（CC BY-SA 4.0）",
+    "text": "至熙寧七年夏回到杭州。",
+    "url": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%BB%BE"
+   }
+  ]
  },
  {
   "year": 1075,
@@ -597,7 +766,14 @@
    "修超然臺"
   ],
   "source": "孔凡禮《蘇軾年譜》（待逐條核對）",
-  "status": "AI 初稿，待審"
+  "status": "AI 初稿，待審",
+  "refs": [
+   {
+    "source": "維基百科〈蘇軾〉（CC BY-SA 4.0）",
+    "text": "熙寧八年除夕，蘇軾在潤州度過。",
+    "url": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%BB%BE"
+   }
+  ]
  },
  {
   "year": 1076,
@@ -614,7 +790,8 @@
    "年底移知河中府"
   ],
   "source": "孔凡禮《蘇軾年譜》（待逐條核對）",
-  "status": "AI 初稿，待審"
+  "status": "AI 初稿，待審",
+  "refs": []
  },
  {
   "year": 1077,
@@ -631,7 +808,14 @@
    "秋黃河決於澶州，水圍徐州，率眾築堤抗洪"
   ],
   "source": "孔凡禮《蘇軾年譜》（待逐條核對）",
-  "status": "AI 初稿，待審"
+  "status": "AI 初稿，待審",
+  "refs": [
+   {
+    "source": "維基百科〈蘇軾〉（CC BY-SA 4.0）",
+    "text": "熙寧十年受命知河中府，後改知徐州。",
+    "url": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%BB%BE"
+   }
+  ]
  },
  {
   "year": 1078,
@@ -648,7 +832,14 @@
    "春旱，石潭謝雨"
   ],
   "source": "孔凡禮《蘇軾年譜》（待逐條核對）",
-  "status": "AI 初稿，待審"
+  "status": "AI 初稿，待審",
+  "refs": [
+   {
+    "source": "維基百科〈蘇軾〉（CC BY-SA 4.0）",
+    "text": "元豐元年，改築徐州外小城，立東門黃樓。",
+    "url": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%BB%BE"
+   }
+  ]
  },
  {
   "year": 1079,
@@ -668,7 +859,14 @@
    "十二月結案，責授黃州團練副使、本州安置"
   ],
   "source": "孔凡禮《蘇軾年譜》（待逐條核對）",
-  "status": "AI 初稿，待審"
+  "status": "AI 初稿，待審",
+  "refs": [
+   {
+    "source": "維基百科〈蘇軾〉（CC BY-SA 4.0）",
+    "text": "元豐二年（1079年）三月，移知湖州。",
+    "url": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%BB%BE"
+   }
+  ]
  },
  {
   "year": 1080,
@@ -684,7 +882,8 @@
    "二月一日到黃州，寓定惠院，後遷臨皋亭"
   ],
   "source": "孔凡禮《蘇軾年譜》（待逐條核對）",
-  "status": "AI 初稿，待審"
+  "status": "AI 初稿，待審",
+  "refs": []
  },
  {
   "year": 1081,
@@ -700,7 +899,19 @@
    "得故營地數十畝躬耕，號「東坡居士」"
   ],
   "source": "孔凡禮《蘇軾年譜》（待逐條核對）",
-  "status": "AI 初稿，待審"
+  "status": "AI 初稿，待審",
+  "refs": [
+   {
+    "source": "維基百科〈蘇軾〉（CC BY-SA 4.0）",
+    "text": "元豐四年，朋友馬正卿為蘇軾請到了黃州營地以東一塊地，蘇軾躬耕其中，命名為“東坡”，復於元豐五年營造雪堂，自號東坡居士。",
+    "url": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%BB%BE"
+   },
+   {
+    "source": "維基百科〈蘇軾〉（CC BY-SA 4.0）",
+    "text": "元豐四年暮春三月，東坡寫下〈黃州寒食詩帖〉。",
+    "url": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%BB%BE"
+   }
+  ]
  },
  {
   "year": 1082,
@@ -719,7 +930,19 @@
    "寒食作詩二首"
   ],
   "source": "孔凡禮《蘇軾年譜》（待逐條核對）",
-  "status": "AI 初稿，待審"
+  "status": "AI 初稿，待審",
+  "refs": [
+   {
+    "source": "維基百科〈蘇軾〉（CC BY-SA 4.0）",
+    "text": "元豐五年（1082年），蘇軾先後兩次遊覽了黃州附近的赤壁，《前赤壁賦》寫於首次遊覽黃州赤壁時。",
+    "url": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%BB%BE"
+   },
+   {
+    "source": "維基百科〈蘇軾〉（CC BY-SA 4.0）",
+    "text": "此詩帖系元豐五年（1082年）蘇軾因為烏臺詩案遭貶黃州時所寫詩兩首。",
+    "url": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%BB%BE"
+   }
+  ]
  },
  {
   "year": 1083,
@@ -736,7 +959,8 @@
    "王朝雲生子遯"
   ],
   "source": "孔凡禮《蘇軾年譜》（待逐條核對）",
-  "status": "AI 初稿，待審"
+  "status": "AI 初稿，待審",
+  "refs": []
  },
  {
   "year": 1084,
@@ -758,7 +982,14 @@
    "上表乞居常州"
   ],
   "source": "孔凡禮《蘇軾年譜》（待逐條核對）",
-  "status": "AI 初稿，待審"
+  "status": "AI 初稿，待審",
+  "refs": [
+   {
+    "source": "維基百科〈蘇軾〉（CC BY-SA 4.0）",
+    "text": "元豐七年（1084年）蘇軾由黃州團練副使遷汝州團練副使，四月六日離開黃州，將雪堂留給當地人潘邠老，赴任汝州團練。",
+    "url": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%BB%BE"
+   }
+  ]
  },
  {
   "year": 1085,
@@ -779,7 +1010,14 @@
    "十二月除起居舍人"
   ],
   "source": "孔凡禮《蘇軾年譜》（待逐條核對）",
-  "status": "AI 初稿，待審"
+  "status": "AI 初稿，待審",
+  "refs": [
+   {
+    "source": "維基百科〈蘇軾〉（CC BY-SA 4.0）",
+    "text": "元豐八年（1085年），宋哲宗即位，高太皇太后垂簾聽政，任禮部郎中、中書舍人。",
+    "url": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%BB%BE"
+   }
+  ]
  },
  {
   "year": 1086,
@@ -796,7 +1034,19 @@
    "四月王安石卒"
   ],
   "source": "孔凡禮《蘇軾年譜》（待逐條核對）",
-  "status": "AI 初稿，待審"
+  "status": "AI 初稿，待審",
+  "refs": [
+   {
+    "source": "《宋史》卷三百三十八〈蘇軾傳〉",
+    "text": "元祐元年，軾以七品服入侍延和，卽賜銀緋，遷中書舍人。",
+    "url": "https://zh.wikisource.org/wiki/%E5%AE%8B%E5%8F%B2_%28%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC%29/%E5%8D%B7338"
+   },
+   {
+    "source": "維基百科〈蘇軾〉（CC BY-SA 4.0）",
+    "text": "元祐元年（1086年），司馬光去世，大臣們正舉行明堂祭拜大典，趕不及奠祭，儀式一完成，大臣們希望趕去弔喪，程頤卻攔住大家說：“子於是日，哭則不歌。",
+    "url": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%BB%BE"
+   }
+  ]
  },
  {
   "year": 1087,
@@ -810,7 +1060,14 @@
   "office": "翰林學士兼侍讀",
   "events": [],
   "source": null,
-  "status": null
+  "status": null,
+  "refs": [
+   {
+    "source": "維基百科〈蘇軾〉（CC BY-SA 4.0）",
+    "text": "元祐二年，除翰林侍讀。",
+    "url": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%BB%BE"
+   }
+  ]
  },
  {
   "year": 1088,
@@ -826,7 +1083,8 @@
    "權知禮部貢舉"
   ],
   "source": "孔凡禮《蘇軾年譜》（待逐條核對）",
-  "status": "AI 初稿，待審"
+  "status": "AI 初稿，待審",
+  "refs": []
  },
  {
   "year": 1089,
@@ -843,7 +1101,14 @@
    "三月出知杭州，七月到任"
   ],
   "source": "孔凡禮《蘇軾年譜》（待逐條核對）",
-  "status": "AI 初稿，待審"
+  "status": "AI 初稿，待審",
+  "refs": [
+   {
+    "source": "維基百科〈蘇軾〉（CC BY-SA 4.0）",
+    "text": "元祐四年（1089年），蘇軾出知杭州，與執政恩例（同副相待遇）。",
+    "url": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%BB%BE"
+   }
+  ]
  },
  {
   "year": 1090,
@@ -859,7 +1124,14 @@
    "疏浚西湖，以葑泥築長堤（蘇堤）"
   ],
   "source": "孔凡禮《蘇軾年譜》（待逐條核對）",
-  "status": "AI 初稿，待審"
+  "status": "AI 初稿，待審",
+  "refs": [
+   {
+    "source": "維基百科〈蘇軾〉（CC BY-SA 4.0）",
+    "text": "元祐五年（1090），蘇軾聽取錢塘縣尉許敦仁的建議開拓西湖，取淤泥作堤壩，在其上築橋，是為蘇堤。",
+    "url": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%BB%BE"
+   }
+  ]
  },
  {
   "year": 1091,
@@ -878,7 +1150,14 @@
    "八月出知潁州"
   ],
   "source": "孔凡禮《蘇軾年譜》（待逐條核對）",
-  "status": "AI 初稿，待審"
+  "status": "AI 初稿，待審",
+  "refs": [
+   {
+    "source": "維基百科〈蘇軾〉（CC BY-SA 4.0）",
+    "text": "元祐六年三月九日，罷杭州，召還朝，除翰林承旨，入侍邇英殿。",
+    "url": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%BB%BE"
+   }
+  ]
  },
  {
   "year": 1092,
@@ -897,7 +1176,14 @@
    "八月召為兵部尚書，十一月遷禮部尚書"
   ],
   "source": "孔凡禮《蘇軾年譜》（待逐條核對）",
-  "status": "AI 初稿，待審"
+  "status": "AI 初稿，待審",
+  "refs": [
+   {
+    "source": "維基百科〈蘇軾〉（CC BY-SA 4.0）",
+    "text": "元祐七年正月二十八日，移知揚州。",
+    "url": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%BB%BE"
+   }
+  ]
  },
  {
   "year": 1093,
@@ -916,7 +1202,14 @@
    "出知定州，十月到任"
   ],
   "source": "孔凡禮《蘇軾年譜》（待逐條核對）",
-  "status": "AI 初稿，待審"
+  "status": "AI 初稿，待審",
+  "refs": [
+   {
+    "source": "維基百科〈蘇軾〉（CC BY-SA 4.0）",
+    "text": "元祐八年，言官黃慶基、董敦逸彈劾蘇軾。",
+    "url": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%BB%BE"
+   }
+  ]
  },
  {
   "year": 1094,
@@ -934,7 +1227,14 @@
    "途中再貶，十月二日到惠州"
   ],
   "source": "孔凡禮《蘇軾年譜》（待逐條核對）",
-  "status": "AI 初稿，待審"
+  "status": "AI 初稿，待審",
+  "refs": [
+   {
+    "source": "維基百科〈蘇軾〉（CC BY-SA 4.0）",
+    "text": "紹聖元年（1094年），章惇、安燾執政，蘇軾遭來之邵彈劾，遂被哲宗貶謫至惠州，十月三日，到貶所，住在僧舍中。",
+    "url": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%BB%BE"
+   }
+  ]
  },
  {
   "year": 1095,
@@ -950,7 +1250,14 @@
    "居嘉祐寺、合江樓"
   ],
   "source": "孔凡禮《蘇軾年譜》（待逐條核對）",
-  "status": "AI 初稿，待審"
+  "status": "AI 初稿，待審",
+  "refs": [
+   {
+    "source": "維基百科〈蘇軾〉（CC BY-SA 4.0）",
+    "text": "紹聖二年三月，遷居合江亭。",
+    "url": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%BB%BE"
+   }
+  ]
  },
  {
   "year": 1096,
@@ -967,7 +1274,14 @@
    "築白鶴峰新居"
   ],
   "source": "孔凡禮《蘇軾年譜》（待逐條核對）",
-  "status": "AI 初稿，待審"
+  "status": "AI 初稿，待審",
+  "refs": [
+   {
+    "source": "維基百科〈蘇軾〉（CC BY-SA 4.0）",
+    "text": "紹聖三年，惠州修新橋，蘇軾典賣了自己的腰帶以資助建設。",
+    "url": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%BB%BE"
+   }
+  ]
  },
  {
   "year": 1097,
@@ -985,7 +1299,14 @@
    "七月到儋州"
   ],
   "source": "孔凡禮《蘇軾年譜》（待逐條核對）",
-  "status": "AI 初稿，待審"
+  "status": "AI 初稿，待審",
+  "refs": [
+   {
+    "source": "維基百科〈蘇軾〉（CC BY-SA 4.0）",
+    "text": "紹聖四年（1097年）二月十四日，營建白鶴峰新居。",
+    "url": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%BB%BE"
+   }
+  ]
  },
  {
   "year": 1098,
@@ -1001,7 +1322,14 @@
    "被逐出官舍，築桄榔庵"
   ],
   "source": "孔凡禮《蘇軾年譜》（待逐條核對）",
-  "status": "AI 初稿，待審"
+  "status": "AI 初稿，待審",
+  "refs": [
+   {
+    "source": "維基百科〈蘇軾〉（CC BY-SA 4.0）",
+    "text": "元符元年，蘇軾在儋州，遊天慶觀。",
+    "url": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%BB%BE"
+   }
+  ]
  },
  {
   "year": 1099,
@@ -1017,7 +1345,14 @@
    "在儋州講學"
   ],
   "source": "孔凡禮《蘇軾年譜》（待逐條核對）",
-  "status": "AI 初稿，待審"
+  "status": "AI 初稿，待審",
+  "refs": [
+   {
+    "source": "維基百科〈蘇軾〉（CC BY-SA 4.0）",
+    "text": "元符二年，瓊州進士姜唐佐來到蘇軾處學習。",
+    "url": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%BB%BE"
+   }
+  ]
  },
  {
   "year": 1100,
@@ -1035,7 +1370,19 @@
    "十一月復朝奉郎，任便居住"
   ],
   "source": "孔凡禮《蘇軾年譜》（待逐條核對）",
-  "status": "AI 初稿，待審"
+  "status": "AI 初稿，待審",
+  "refs": [
+   {
+    "source": "維基百科〈蘇軾〉（CC BY-SA 4.0）",
+    "text": "元符三年（1100年），徙貶所於廉州，隨即又任舒州節度副使、永州居住。",
+    "url": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%BB%BE"
+   },
+   {
+    "source": "維基百科〈蘇軾〉（CC BY-SA 4.0）",
+    "text": "其最晚的墨跡當是〈與謝民師論文帖〉（1100年）。",
+    "url": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%BB%BE"
+   }
+  ]
  },
  {
   "year": 1101,
@@ -1052,6 +1399,18 @@
    "七月二十八日卒於常州"
   ],
   "source": "孔凡禮《蘇軾年譜》（待逐條核對）",
-  "status": "AI 初稿，待審"
+  "status": "AI 初稿，待審",
+  "refs": [
+   {
+    "source": "《宋史》卷三百三十八〈蘇軾傳〉",
+    "text": "建中靖國元年，卒于常州，年六十六。",
+    "url": "https://zh.wikisource.org/wiki/%E5%AE%8B%E5%8F%B2_%28%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC%29/%E5%8D%B7338"
+   },
+   {
+    "source": "維基百科〈蘇軾〉（CC BY-SA 4.0）",
+    "text": "建中靖國元年（1101年），蘇軾獲赦北歸行經南安軍。",
+    "url": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%BB%BE"
+   }
+  ]
  }
 ]

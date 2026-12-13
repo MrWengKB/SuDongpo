@@ -10,6 +10,12 @@
 - 主要地點 16 處（宋代地名／今地名／座標／居留時段），人物 12 位（基本資料）
 - 頁面：首頁、詞作列表（搜尋、詞牌篩選）、單篇頁（可切換底本原字形）、年表、逐年頁、異文表、凡例
 
+## 第二批（2026-12-13 晚）
+
+- **東坡詩 2,824 首**：底本 chinese-poetry `全唐诗/poet.song.*.json`（作者「蘇軾」，繁體），校本 Werneror/Poetry（匹配 2,596 首），異文 1,208 條待審（`reports/shi_variants.csv`）
+- **東坡文 2,583 篇**：維基文庫《東坡全集》四庫全書本卷三十三至一百十五，含賦、序、記、論、策、奏議、表狀、啓、書、尺牘、碑、祭文、題跋、贊銘頌、志林、制誥等；照錄原文（無標點），程式推斷的篇題 217 個標「篇題待審」；單源，待校
+- **年表史料摘句**：《宋史》卷三百三十八〈蘇軾傳〉5 句、維基百科〈蘇軾〉46 句，逐條附出處，掛在逐年頁
+
 ## 原則
 
 1. **原文零生成**：所有原文經腳本自數據源導入，不由 AI 手打、補字或修正。疑誤只標記。
@@ -49,9 +55,13 @@ raw/                 原始數據（不入庫）
 ```bash
 pip install opencc
 ./scripts/fetch_sources.sh
+python3 scripts/fetch_dongpo_quanji.py   # 維基文庫《東坡全集》115 卷
 python3 scripts/build_ci.py
 python3 scripts/build_dating.py
+python3 scripts/build_shi.py
+python3 scripts/build_wen.py
 python3 scripts/build_timeline.py
+python3 scripts/build_timeline_refs.py
 ```
 
 作品編號（如 `ci-0001`）按底本順序分配，上線後不再更改。

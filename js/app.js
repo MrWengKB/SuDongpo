@@ -190,6 +190,91 @@
     }));
   }
 
+  /* ---------- 詩、文（按需載入） ---------- */
+  const KINDS = { shi: '詩', wen: '文' };
+  async function need(kind) {
+    if (DATA[kind]) return;
+    DATA[kind] = await fetch('data/' + kind + '.json').then((r) => r.json());
+    DATA[kind + 'ById'] = Object.fromEntries(DATA[kind].map((w, i) => [w.id, i]));
+  }
+
+  async function renderWorkList(kind, params) {
+    setTitle(KINDS[kind]); setNav(kind);
+    app.innerHTML = '<p class="loading">載入中……</p>';
+    await need(kind);
+    const list = DATA[kind];
+    let catSel = '';
+    if (kind === 'wen') {
+      const cats = {};
+      list.forEach((w) => { cats[w.category] = (cats[w.category] || 0) + 1; });
+      catSel = '<select id="cat"><option value="">全部文體</option>' + Object.keys(cats).map((c) => '<option value="' + esc(c) + '">' + esc(c) + '（' + cats[c] + '）</option>').join('') + '</select>';
+    }
+    const note = kind === 'shi'
+      ? '底本 chinese-poetry 全宋詩，校本 Werneror/Poetry；異文待主人審閱。'
+      : '照錄維基文庫《東坡全集》四庫全書本（卷三十三至一百十五，無標點）；單源，待以第二來源校對。';
+    app.innerHTML = '<h1>' + (kind === 'shi' ? '東坡詩' : '東坡文') + '</h1><p class="muted small">' + note + '</p>' +
+      '<div class="toolbar"><input type="search" id="q" placeholder="搜尋題目、正文" value="' + esc(params.get('q') || '') + '">' + catSel +
+      '<label><input type="checkbox" id="yo"> 只看已繫年</label>' +
+      (kind === 'shi' ? '<label><input type="checkbox" id="vo"> 只看有異文</label>' : '') +
+      '</div><p class="count" id="count"></p><ul class="work-list" id="list"></ul><p><button class="link" id="more" hidden>顯示更多</button></p>';
+    const q = document.getElementById('q'), cat = document.getElementById('cat');
+    const yo = document.getElementById('yo'), vo = document.getElementById('vo');
+    if (cat) cat.value = params.get('cat') || '';
+    let limit = 200, items = [];
+    function draw() {
+      document.getElementById('list').innerHTML = items.slice(0, limit).map((w) =>
+        '<li><span class="wid">' + w.id + '</span><span class="wt"><a href="#/' + kind + '/' + w.id + '">' + esc(w.title) + '</a>' +
+        (w.category ? '<span class="tag">' + esc(w.category) + '</span>' : '') +
+        (w.variants && w.variants.length ? '<span class="tag warn">異文 ' + w.variants.length + '</span>' : '') +
+        (w.year ? '<span class="tag">' + w.year + '</span>' : '') + '</span></li>').join('');
+      document.getElementById('more').hidden = items.length <= limit;
+    }
+    function update() {
+      const term = q.value.trim();
+      items = list.filter((w) => {
+        if (cat && cat.value && w.category !== cat.value) return false;
+        if (yo.checked && !w.year) return false;
+        if (vo && vo.checked && !(w.variants && w.variants.length)) return false;
+        return !term || (w.title + w.text.join('')).indexOf(term) >= 0;
+      });
+      limit = 200;
+      document.getElementById('count').textContent = '共 ' + items.length + (kind === 'shi' ? ' 首' : ' 篇');
+      draw();
+    }
+    document.getElementById('more').addEventListener('click', () => { limit += 400; draw(); });
+    [q, cat, yo, vo].filter(Boolean).forEach((el) => el.addEventListener('input', update));
+    update();
+  }
+
+  async function renderWork(kind, id) {
+    app.innerHTML = '<p class="loading">載入中……</p>';
+    await need(kind);
+    const idx = DATA[kind + 'ById'][id];
+    if (idx == null) return renderNotFound();
+    const w = DATA[kind][idx];
+    setTitle(w.title); setNav(kind);
+    const prev = DATA[kind][idx - 1], next = DATA[kind][idx + 1];
+    const yearInfo = w.year ? '<a href="#/year/' + w.year + '">' + w.year + '（' + esc(DATA.yearMap[w.year].era) + '）</a><br><span class="muted small">' + esc(w.year_note || '') + '</span>' : '<span class="muted">待繫年</span>';
+    let variants = '';
+    if (w.variants && w.variants.length) {
+      variants = '<h2>異文 <span class="muted small">（' + esc(w.variants_status) + '）</span></h2><div class="table-wrap"><table><tr><th>底本</th><th>校本</th><th>上下文（底本）</th></tr>' +
+        w.variants.map((v) => '<tr><td>' + (esc(v.base) || '（無）') + '</td><td>' + (esc(v.other) || '（無）') + '</td><td class="var-ctx">' + variantCtx(v) + '</td></tr>').join('') + '</table></div>';
+    }
+    const src = kind === 'shi'
+      ? 'chinese-poetry · ' + esc(w.source.path) + ' 第 ' + (w.source.index + 1) + ' 條'
+      : '<a href="' + esc(w.source.url) + '">' + esc(w.source.dataset) + ' ' + esc(w.source.vol) + '</a>';
+    app.innerHTML = '<article class="poem"><h1>' + esc(w.title) + (w.title_inferred ? '<span class="tag warn">篇題待審</span>' : '') + '</h1>' +
+      (w.subtitle ? '<p class="preface">' + esc(w.subtitle) + '</p>' : '') +
+      '<div class="text' + (kind === 'wen' ? ' prose-text' : '') + '">' + w.text.map((l) => '<p>' + esc(l) + '</p>').join('') + '</div></article>' +
+      '<section class="meta"><dl><dt>編號</dt><dd>' + w.id + '</dd>' +
+      (w.category ? '<dt>文體</dt><dd><a href="#/wen?cat=' + encodeURIComponent(w.category) + '">' + esc(w.category) + '</a></dd>' : '') +
+      '<dt>繫年</dt><dd>' + yearInfo + '</dd><dt>出處</dt><dd>' + src + '</dd>' +
+      '<dt>校本</dt><dd>' + (w.source2 ? 'Werneror/Poetry · ' + esc(w.source2.file) + ' 第 ' + w.source2.row + ' 行' : '<span class="muted">' + esc(w.variants_status) + '</span>') + '</dd>' +
+      '<dt>字形</dt><dd class="muted">' + esc(w.glyph_note) + (w.missing_chars ? '；四庫本缺字 ' + w.missing_chars + ' 處以□標示' : '') + '</dd></dl></section>' + variants +
+      '<nav class="pager"><span>' + (prev ? '<a href="#/' + kind + '/' + prev.id + '">← ' + esc(prev.title) + '</a>' : '') + '</span>' +
+      '<span>' + (next ? '<a href="#/' + kind + '/' + next.id + '">' + esc(next.title) + ' →</a>' : '') + '</span></nav>';
+  }
+
   /* ---------- 年表 ---------- */
   function worksOfYear(y) {
     return DATA.ci.filter((w) => w.year === y);
@@ -204,6 +289,15 @@
       '<div class="place">' + dots + (t.office ? ' · ' + esc(t.office) : '') + '</div>';
     if (t.events.length) html += '<ul>' + t.events.map((e) => '<li>' + esc(e) + '</li>').join('') + '</ul>';
     if (works.length) html += '<div class="small">詞作：' + works.map((w) => '<a href="#/ci/' + w.id + '">' + esc(w.title) + '</a>').join('、') + '</div>';
+    if (full) {
+      ['shi', 'wen'].forEach((k) => {
+        const ws = (DATA[k] || []).filter((w) => w.year === t.year);
+        if (ws.length) html += '<div class="small">' + KINDS[k] + '：' + ws.map((w) => '<a href="#/' + k + '/' + w.id + '">' + esc(w.title) + '</a>').join('、') + '</div>';
+      });
+      if (t.refs && t.refs.length) html += '<div class="refs small"><b>史料摘句</b><ul>' + t.refs.map((r) => '<li>' + esc(r.text) + ' <span class="muted">——<a href="' + esc(r.url) + '">' + esc(r.source) + '</a></span></li>').join('') + '</ul></div>';
+    } else if (t.refs && t.refs.length) {
+      html += '<div class="small muted">史料摘句 ' + t.refs.length + ' 條</div>';
+    }
     html += '</div></div>';
     return html;
   }
@@ -215,9 +309,11 @@
       DATA.timeline.map((t) => yearBlock(t, false)).join('');
   }
 
-  function renderYear(y) {
+  async function renderYear(y) {
     const t = DATA.yearMap[y];
     if (!t) return renderNotFound();
+    app.innerHTML = '<p class="loading">載入中……</p>';
+    await Promise.all([need('shi'), need('wen')]);
     setTitle(y + ' ' + t.era); setNav('timeline');
     const prev = DATA.yearMap[y - 1], next = DATA.yearMap[y + 1];
     app.innerHTML = '<h1>' + y + ' · ' + esc(t.era) + '</h1>' +
@@ -259,6 +355,9 @@
       '<h2>數據來源</h2><ul>' +
       '<li>底本：<a href="https://github.com/chinese-poetry/chinese-poetry">chinese-poetry</a>「宋词」，MIT 許可。</li>' +
       '<li>校本：<a href="https://github.com/Werneror/Poetry">Werneror/Poetry</a>「宋」，MIT 許可；小序亦取自此本題目欄。</li>' +
+      '<li>詩：底本 chinese-poetry「全唐诗」目錄下之宋詩數據（作者「蘇軾」，繁體，MIT）；校本 Werneror/Poetry。異文待主人審閱。</li>' +
+      '<li>文、奏議、書信、題跋等：<a href="https://zh.wikisource.org/wiki/%E6%9D%B1%E5%9D%A1%E5%85%A8%E9%9B%86_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)">維基文庫《東坡全集》四庫全書本</a>卷三十三至一百十五，照錄原文（無標點）；未有原標記的篇題由程式推斷，標「篇題待審」。</li>' +
+      '<li>年表史料摘句：《宋史》卷三百三十八〈蘇軾傳〉（維基文庫點校本）、維基百科〈蘇軾〉（CC BY-SA 4.0），只摘原句，逐條附出處。</li>' +
       '<li>網站圖標「蘇」字：蘇軾手書，取自〈祭黃幾道文〉卷（元祐二年，1087，臺北故宮博物院藏），圖源 <a href="https://commons.wikimedia.org/wiki/File:%E8%8B%8F%E8%BD%BC_%E6%A5%B7%E4%B9%A6%E7%A5%AD%E9%BB%84%E5%B9%BE%E9%81%93%E6%96%87%E5%8D%B7.jpg">Wikimedia Commons</a>，公有領域；經描摹為向量圖。</li>' +
       '<li>校勘與繫年參考：中華書局《蘇軾詩集》《蘇軾文集》、孔凡禮《蘇軾年譜》等。僅引事實與出處，不錄其注釋校記。</li></ul>' +
       '</div>';
@@ -278,6 +377,8 @@
     if (!parts.length) renderHome();
     else if (parts[0] === 'ci' && parts[1]) renderCi(parts[1]);
     else if (parts[0] === 'ci') renderCiList(params);
+    else if (KINDS[parts[0]] && parts[1]) renderWork(parts[0], parts[1]);
+    else if (KINDS[parts[0]]) renderWorkList(parts[0], params);
     else if (parts[0] === 'timeline') renderTimeline();
     else if (parts[0] === 'year') renderYear(parseInt(parts[1], 10));
     else if (parts[0] === 'variants') renderVariants();

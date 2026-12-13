@@ -166,3 +166,8 @@ th { color: var(--muted); font-weight: 400; }
   .meta dl { grid-template-columns: 5em 1fr; }
   .tl-year { grid-template-columns: 4.6rem 1fr; }
 }
+
+.prose-text { font-size: 1.05rem !important; line-height: 2 !important; letter-spacing: .04em; }
+.prose-text p { text-indent: 2em; margin: 0 0 .6em !important; }
+.refs ul { padding-left: 1.1em; }
+.refs li { margin: .3rem 0; }
