@@ -130,3 +130,9 @@ th { color: var(--muted); font-weight: 400; }
 .views button.on { color: var(--ink); font-weight: 600; }
 .jiaoji { margin: 1.2rem 0 0; padding-left: 1.6em; font-size: .85rem; color: var(--muted); line-height: 1.8; border-top: 1px dashed var(--line); padding-top: .8rem; }
 .jiaoji li::marker { color: var(--seal); }
+
+/* 竹子水墨背景：固定鋪滿，正文區加半透明紙色以保可讀 */
+body { background: #f3f1e8 url("img/bamboo-bg.jpg") center / cover fixed no-repeat; }
+main, .site-header, .site-footer { background: rgba(250, 248, 240, .86); }
+main { border-radius: 4px; }
+@media (max-width: 560px) { body { background-attachment: scroll; } main, .site-header, .site-footer { background: rgba(250, 248, 240, .92); } }
