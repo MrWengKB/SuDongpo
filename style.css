@@ -133,7 +133,7 @@ th { color: var(--muted); font-weight: 400; }
 
 /* 竹子水墨背景：固定鋪滿，正文區加半透明紙色以保可讀 */
 body { background: #f3f1e8 url("img/bamboo-bg.jpg") center / cover fixed no-repeat; }
-main, .site-header, .site-footer { background: rgba(250, 248, 240, .86); }
+main, .site-header, .site-footer { background: rgba(250, 248, 240, .50); }
 main { border-radius: 4px; }
 @media (max-width: 560px) { body { background-attachment: scroll; } main, .site-header, .site-footer { background: rgba(250, 248, 240, .92); } }
 
