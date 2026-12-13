@@ -154,7 +154,8 @@ th { color: var(--muted); font-weight: 400; }
 
 /* 手機窄屏適配：筆畫加粗、字色加深、字號略大 */
 @media (max-width: 560px) {
-  :root { font-size: 17px; --ink: #000; --muted: #444; }
+  /* 手機字號：主人要求加大 12px（17px → 29px）；標題等按比例收小，避免過大 */
+  :root { font-size: 29px; --ink: #000; --muted: #444; }
   body {
     font-weight: 500;
     -webkit-font-smoothing: antialiased;
@@ -164,7 +165,24 @@ th { color: var(--muted); font-weight: 400; }
   .poem .text { font-size: 1.18rem; font-weight: 600; }
   .poem .preface, .meta, .small { font-weight: 500; }
   .meta dl { grid-template-columns: 5em 1fr; }
-  .tl-year { grid-template-columns: 4.6rem 1fr; }
+  .tl-year { grid-template-columns: 1fr; gap: .2rem; }
+  .tl-year .y span { display: inline; margin-right: .5em; }
+  body { line-height: 1.7; }
+  h1 { font-size: 1.2rem; } h2 { font-size: 1.05rem; }
+  .brand { font-size: 1.05rem; letter-spacing: .15em; }
+  .hero h1 { font-size: 1.3rem; }
+  .site-header { padding: .8rem .6rem .5rem; gap: .2rem .8rem; }
+  .site-header nav { flex-wrap: wrap; gap: .1rem .7rem; }
+  .site-header nav a { letter-spacing: 0; }
+  main, .site-footer { padding-left: .6rem; padding-right: .6rem; }
+  .poem .text { font-size: 1.05rem; line-height: 1.9; letter-spacing: .02em; }
+  .prose-text { font-size: 1rem !important; line-height: 1.8 !important; }
+  .small, .tag, .legend, .count, .work-list .wp, .tl-year .place, .tl-year .y span, .jiaoji, .meta, table { font-size: .88rem; }
+  .toolbar select, .toolbar input { font-size: .9rem; }
+  .meta dl { grid-template-columns: 3.4em 1fr; }
+  .lifebar { height: 1.6rem; }
+  .people { columns: 1; }
+  .map .pt text { font-size: 34px; stroke-width: 5px; }
 }
 
 .prose-text { font-size: 1.05rem !important; line-height: 2 !important; letter-spacing: .04em; }
@@ -177,3 +195,22 @@ th { color: var(--muted); font-weight: 400; }
 .tag.st-none { color: #888; border-style: dashed; }
 .wang { margin: .8rem 0; }
 .wang p { margin: .4rem 0; line-height: 1.9; letter-spacing: .02em; }
+
+/* 行跡地圖 */
+.map { width: 100%; height: auto; display: block; margin: .6rem 0; border: 1px solid var(--line); border-radius: 4px; }
+.map .sea { fill: #eef0ee; }
+.map .land { fill: #f8f6ef; stroke: #b5b5b5; stroke-width: .8; }
+.map .lake { fill: #eef0ee; stroke: #c4c4c4; stroke-width: .5; }
+.map .river { fill: none; stroke: #c8ccd0; stroke-width: .9; }
+.map .route { fill: none; stroke: #555; stroke-width: 1.2; stroke-dasharray: 4 3; opacity: .7; }
+.map .pt circle { stroke: #fff; stroke-width: 1.2; opacity: .92; }
+.map .pt text { font-size: 13px; fill: #000; paint-order: stroke; stroke: #f8f6ef; stroke-width: 3px; }
+.map .pt.sel circle { stroke: #000; stroke-width: 2.2; }
+.map a:hover circle { stroke: #000; }
+.placetable { border-collapse: collapse; width: 100%; }
+.placetable td, .placetable th { border-bottom: 1px solid var(--line); padding: .25rem .5rem; text-align: left; }
+.people { columns: 2; padding-left: 1.1em; }
+.people li { margin: .3rem 0; }
+.bio { margin: 1rem 0; padding: .6rem 1rem; border-left: 3px solid var(--line); line-height: 1.9; }
+.mentions li { margin: .3rem 0; }
+@media (max-width: 640px) { .people { columns: 1; } .map .pt text { font-size: 16px; } }

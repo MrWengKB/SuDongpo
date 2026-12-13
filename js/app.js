@@ -74,7 +74,7 @@
       '<li><b>詩</b>（已導入，待審）：2,824 首，兩本對校；1,208 處異文待主人審定；繫年待補。</li>' +
       '<li><b>文</b>（已導入，待審）：2,583 篇（奏議、尺牘、書、題跋、志林、制誥等），據《東坡全集》四庫本；217 篇篇題為推定，待審；尚缺第二校本。</li>' +
       '<li><b>年表</b>（核查中）：已與《宋史》本傳、維基百科、朱本詞序、王宗稷《東坡先生年譜》及兩種網友年譜逐條核查——已核 ' + tlCount('已核') + '、有出入 ' + tlCount('有出入') + '、未見 ' + tlCount('未見於所據史料') + '；各年頁面附王譜原文與史料摘句。其餘待依孔凡禮《蘇軾年譜》核定。</li>' +
-      '<li><b>待建</b>：行跡地圖、人物頁。</li></ul>';
+      '<li><b>行跡與人物</b>（第一版）：<a href="#/map">行跡地圖</a>按年表標出 ' + DATA.places.length + ' 處地點；<a href="#/people">人物頁</a> ' + DATA.people.length + ' 人，簡介引維基百科，並列出年表、王譜、詞題序中的出處。</li></ul>';
   }
 
   /* ---------- 詞作列表 ---------- */
@@ -381,6 +381,65 @@
     app.innerHTML = '<h1>找不到頁面</h1><p><a href="#/">回首頁</a></p>';
   }
 
+
+  /* ---------- 行跡地圖 ---------- */
+  async function renderMap(sel) {
+    setTitle('行跡'); setNav('map');
+    if (!DATA.basemap) DATA.basemap = await fetch('data/basemap.json').then((r) => r.json());
+    const bm = DATA.basemap;
+    const pts = bm.route.map((r) => DATA.placeById[r.place]);
+    const line = 'M' + pts.map((p) => p.x + ',' + p.y).join('L');
+    const dots = DATA.places.map((p) => {
+      const r = 4 + Math.sqrt(p.years.length) * 2.2;
+      return '<a href="#/map/' + p.id + '"><g class="pt' + (sel === p.id ? ' sel' : '') + '"><circle cx="' + p.x + '" cy="' + p.y + '" r="' + r.toFixed(1) + '" fill="' + (PLACE_COLORS[p.id] || '#666') + '"/>' +
+        '<text x="' + (p.x + r + 3) + '" y="' + (p.y + 4) + '">' + esc(p.song_name.replace(/（.*）/, '')) + '</text></g></a>';
+    }).join('');
+    const svg = '<svg class="map" viewBox="0 0 ' + bm.width + ' ' + bm.height + '" role="img" aria-label="蘇軾行跡圖">' +
+      '<rect width="100%" height="100%" class="sea"/><path class="land" d="' + bm.land + '"/><path class="lake" d="' + bm.lakes + '"/><path class="river" d="' + bm.rivers + '"/>' +
+      '<path class="route" d="' + line + '"/>' + dots + '</svg>';
+    let panel;
+    const p = DATA.placeById[sel];
+    if (p) {
+      panel = '<h2>' + esc(p.song_name) + '</h2><p class="small muted">今' + esc(p.modern_name) + '；座標據' + esc(p.coord_source) + (p.coord_note ? '（' + esc(p.coord_note) + '）' : '') + '</p>' +
+        '<p>在此年份（據本站年表）：' + p.years.map((y) => '<a href="#/year/' + y + '">' + y + '</a>').join('、') + '</p>';
+      const works = DATA.ci.filter((w) => w.place === p.id);
+      if (works.length) panel += '<p class="small">繫於此地之詞：' + works.map((w) => '<a href="#/ci/' + w.id + '">' + esc(w.title) + '</a>').join('、') + '</p>';
+    } else {
+      panel = '<p class="small muted">點地名查看所在年份。路線按本站年表逐年地點先後連綫，僅示次序，非實際行程。</p>' +
+        '<table class="small placetable"><tr><th>地名</th><th>今地</th><th>年數</th></tr>' + DATA.places.map((q) => '<tr><td><a href="#/map/' + q.id + '">' + esc(q.song_name) + '</a></td><td>' + esc(q.modern_name) + '</td><td>' + q.years.length + '</td></tr>').join('') + '</table>';
+    }
+    app.innerHTML = '<h1>行跡</h1>' + svg + '<div class="map-panel">' + panel + '</div>' +
+      '<p class="small muted">底圖：' + esc(bm.source) + '。今地座標取維基百科各條目（CC BY-SA 4.0）。居留年份由年表計算；年表各條核查狀態見年表頁。</p>';
+  }
+
+  /* ---------- 人物 ---------- */
+  function renderPeople() {
+    setTitle('人物'); setNav('people');
+    app.innerHTML = '<h1>人物</h1><ul class="people">' + DATA.people.map((p) => '<li><a href="#/people/' + p.id + '">' + esc(p.name) + '</a>' +
+      (p.years ? ' <span class="muted small">' + esc(p.years) + '</span>' : '') + ' <span class="muted small">見於本站 ' + p.mentions.length + ' 處</span></li>').join('') + '</ul>' +
+      '<p class="small muted">簡介引自維基百科首段（CC BY-SA 4.0）；「見於」為本站年表、王宗稷《年譜》原文、詞題序中以姓名及字號機械檢索所得，未經人工篩選。</p>';
+  }
+
+  function renderPerson(id) {
+    const p = DATA.people.find((x) => x.id === id);
+    if (!p) return renderNotFound();
+    setTitle(p.name); setNav('people');
+    let html = '<h1>' + esc(p.name) + (p.years ? ' <span class="muted small">' + esc(p.years) + '</span>' : '') + '</h1>';
+    if (p.bio) html += '<blockquote class="bio">' + esc(p.bio.text) + '<div class="small muted">——<a href="' + esc(p.bio.url) + '">' + esc(p.bio.source) + '</a>（' + esc(p.bio.license) + '）</div></blockquote>';
+    else html += '<p class="small muted">' + esc(p.bio_note || '') + '</p>';
+    html += '<p class="small muted">檢索詞：' + p.keys.map(esc).join('、') + '</p>';
+    const groups = { '年表': [], '王譜': [], '詞': [] };
+    p.mentions.forEach((m) => groups[m.kind].push(m));
+    const label = { '年表': '年表事件', '王譜': '王宗稷《東坡先生年譜》', '詞': '詞題、詞序' };
+    Object.keys(groups).forEach((k) => {
+      if (!groups[k].length) return;
+      html += '<h2>' + label[k] + '（' + groups[k].length + '）</h2><ul class="mentions">' + groups[k].map((m) => '<li>' +
+        (m.year ? '<a href="#/year/' + m.year + '">' + m.year + '</a> ' : '') +
+        (m.id ? '<a href="#/ci/' + m.id + '">' + esc(m.text) + '</a>' : esc(m.text)) + '</li>').join('') + '</ul>';
+    });
+    app.innerHTML = html + '<p><a href="#/people">← 全部人物</a></p>';
+  }
+
   function route() {
     const h = location.hash.replace(/^#/, '') || '/';
     const [path, qs] = h.split('?');
@@ -394,6 +453,9 @@
     else if (KINDS[parts[0]]) renderWorkList(parts[0], params);
     else if (parts[0] === 'timeline') renderTimeline();
     else if (parts[0] === 'year') renderYear(parseInt(parts[1], 10));
+    else if (parts[0] === 'map') renderMap(parts[1]);
+    else if (parts[0] === 'people' && parts[1]) renderPerson(parts[1]);
+    else if (parts[0] === 'people') renderPeople();
     else if (parts[0] === 'variants') renderVariants();
     else if (parts[0] === 'about') renderAbout();
     else renderNotFound();

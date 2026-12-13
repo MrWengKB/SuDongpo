@@ -2,171 +2,294 @@
  {
   "id": "meishan",
   "song_name": "眉州眉山",
-  "modern_name": "四川省眉山市",
-  "lat": 30.048,
-  "lng": 103.831,
-  "periods": [
-   "1037–1056",
-   "1057–1059",
-   "1066–1068"
+  "modern_name": "眉山市",
+  "lat": 30.0768,
+  "lng": 103.8479,
+  "x": 82.1,
+  "y": 416.9,
+  "coord_source": "維基百科〈眉山市〉",
+  "coord_note": null,
+  "years": [
+   1037,
+   1038,
+   1039,
+   1040,
+   1041,
+   1042,
+   1043,
+   1044,
+   1045,
+   1046,
+   1047,
+   1048,
+   1049,
+   1050,
+   1051,
+   1052,
+   1053,
+   1054,
+   1055,
+   1056,
+   1057,
+   1058,
+   1059,
+   1066,
+   1067,
+   1068
   ]
  },
  {
   "id": "bianjing",
   "song_name": "東京開封府（汴京）",
-  "modern_name": "河南省開封市",
-  "lat": 34.797,
-  "lng": 114.308,
-  "periods": [
-   "1056–1057",
-   "1060–1061",
-   "1065–1066",
-   "1069–1071",
-   "1085–1089",
-   "1091",
-   "1092–1093"
+  "modern_name": "開封市",
+  "lat": 34.7975,
+  "lng": 114.3079,
+  "x": 448.1,
+  "y": 228.1,
+  "coord_source": "維基百科〈開封市〉",
+  "coord_note": null,
+  "years": [
+   1056,
+   1057,
+   1060,
+   1061,
+   1065,
+   1066,
+   1069,
+   1070,
+   1071,
+   1079,
+   1085,
+   1086,
+   1087,
+   1088,
+   1089,
+   1091,
+   1092,
+   1093
   ]
  },
  {
   "id": "fengxiang",
   "song_name": "鳳翔府",
-  "modern_name": "陝西省寶雞市鳳翔區",
-  "lat": 34.521,
-  "lng": 107.392,
-  "periods": [
-   "1061–1064"
+  "modern_name": "寶雞市",
+  "lat": 34.3632,
+  "lng": 107.2378,
+  "x": 200.7,
+  "y": 245.5,
+  "coord_source": "維基百科〈寶雞市〉",
+  "coord_note": "鳳翔府治在今寶雞市鳳翔區，此取寶雞市座標示意",
+  "years": [
+   1061,
+   1062,
+   1063,
+   1064
   ]
  },
  {
   "id": "hangzhou",
   "song_name": "杭州",
-  "modern_name": "浙江省杭州市",
-  "lat": 30.259,
-  "lng": 120.149,
-  "periods": [
-   "1071–1074",
-   "1089–1091"
+  "modern_name": "杭州市",
+  "lat": 30.2492,
+  "lng": 120.2053,
+  "x": 654.4,
+  "y": 410.0,
+  "coord_source": "維基百科〈杭州市〉",
+  "coord_note": null,
+  "years": [
+   1071,
+   1072,
+   1073,
+   1074,
+   1089,
+   1090,
+   1091
   ]
  },
  {
   "id": "mizhou",
   "song_name": "密州",
-  "modern_name": "山東省諸城市",
-  "lat": 35.996,
-  "lng": 119.41,
-  "periods": [
-   "1074–1076"
+  "modern_name": "諸城市",
+  "lat": 35.9953,
+  "lng": 119.4067,
+  "x": 626.5,
+  "y": 180.2,
+  "coord_source": "維基百科〈諸城市〉",
+  "coord_note": null,
+  "years": [
+   1074,
+   1075,
+   1076
   ]
  },
  {
   "id": "xuzhou",
   "song_name": "徐州（彭城）",
-  "modern_name": "江蘇省徐州市",
-  "lat": 34.261,
-  "lng": 117.185,
-  "periods": [
-   "1077–1079"
+  "modern_name": "徐州市",
+  "lat": 34.205,
+  "lng": 117.283,
+  "x": 552.2,
+  "y": 251.8,
+  "coord_source": "維基百科〈徐州市〉",
+  "coord_note": null,
+  "years": [
+   1077,
+   1078,
+   1079
   ]
  },
  {
   "id": "huzhou",
   "song_name": "湖州（吳興）",
-  "modern_name": "浙江省湖州市",
+  "modern_name": "湖州市",
   "lat": 30.894,
-  "lng": 120.088,
-  "periods": [
-   "1079"
+  "lng": 120.087,
+  "x": 650.3,
+  "y": 384.2,
+  "coord_source": "維基百科〈湖州市〉",
+  "coord_note": null,
+  "years": [
+   1079
   ]
  },
  {
   "id": "huangzhou",
   "song_name": "黃州",
-  "modern_name": "湖北省黃岡市黃州區",
-  "lat": 30.447,
-  "lng": 114.879,
-  "periods": [
-   "1080–1084"
+  "modern_name": "黃岡市",
+  "lat": 30.4537,
+  "lng": 114.8722,
+  "x": 467.8,
+  "y": 401.9,
+  "coord_source": "維基百科〈黃岡市〉",
+  "coord_note": "黃州在今黃岡市黃州區，此取黃岡市座標",
+  "years": [
+   1080,
+   1081,
+   1082,
+   1083,
+   1084
   ]
  },
  {
   "id": "jinling",
   "song_name": "江寧府（金陵）",
-  "modern_name": "江蘇省南京市",
-  "lat": 32.06,
-  "lng": 118.797,
-  "periods": [
-   "1084"
+  "modern_name": "南京市",
+  "lat": 32.05,
+  "lng": 118.7667,
+  "x": 604.1,
+  "y": 338.0,
+  "coord_source": "維基百科〈南京市〉",
+  "coord_note": null,
+  "years": [
+   1084
   ]
  },
  {
   "id": "changzhou",
   "song_name": "常州（毗陵）",
-  "modern_name": "江蘇省常州市",
-  "lat": 31.811,
-  "lng": 119.974,
-  "periods": [
-   "1084–1085",
-   "1101"
+  "modern_name": "常州市",
+  "lat": 31.81,
+  "lng": 119.976,
+  "x": 646.4,
+  "y": 347.6,
+  "coord_source": "維基百科〈常州市〉",
+  "coord_note": null,
+  "years": [
+   1084,
+   1085,
+   1101
   ]
  },
  {
   "id": "dengzhou",
   "song_name": "登州",
-  "modern_name": "山東省煙臺市蓬萊區",
-  "lat": 37.811,
-  "lng": 120.758,
-  "periods": [
-   "1085"
+  "modern_name": "蓬萊區",
+  "lat": 37.8,
+  "lng": 120.75,
+  "x": 673.5,
+  "y": 108.0,
+  "coord_source": "維基百科〈蓬萊區〉",
+  "coord_note": null,
+  "years": [
+   1085
   ]
  },
  {
   "id": "yingzhou",
   "song_name": "潁州",
-  "modern_name": "安徽省阜陽市",
-  "lat": 32.89,
+  "modern_name": "阜陽市",
+  "lat": 32.889,
   "lng": 115.814,
-  "periods": [
-   "1091–1092"
+  "x": 500.8,
+  "y": 304.4,
+  "coord_source": "維基百科〈阜陽市〉",
+  "coord_note": null,
+  "years": [
+   1091,
+   1092
   ]
  },
  {
   "id": "yangzhou",
   "song_name": "揚州",
-  "modern_name": "江蘇省揚州市",
-  "lat": 32.394,
-  "lng": 119.413,
-  "periods": [
-   "1092"
+  "modern_name": "揚州市",
+  "lat": 32.393,
+  "lng": 119.415,
+  "x": 626.8,
+  "y": 324.3,
+  "coord_source": "維基百科〈揚州市〉",
+  "coord_note": null,
+  "years": [
+   1092
   ]
  },
  {
   "id": "dingzhou",
   "song_name": "定州",
-  "modern_name": "河北省定州市",
-  "lat": 38.516,
+  "modern_name": "定州市",
+  "lat": 38.517,
   "lng": 114.99,
-  "periods": [
-   "1093–1094"
+  "x": 471.9,
+  "y": 79.3,
+  "coord_source": "維基百科〈定州市〉",
+  "coord_note": null,
+  "years": [
+   1093,
+   1094
   ]
  },
  {
   "id": "huizhou",
   "song_name": "惠州",
-  "modern_name": "廣東省惠州市",
-  "lat": 23.111,
-  "lng": 114.416,
-  "periods": [
-   "1094–1097"
+  "modern_name": "惠州市",
+  "lat": 23.112,
+  "lng": 114.415,
+  "x": 451.8,
+  "y": 695.5,
+  "coord_source": "維基百科〈惠州市〉",
+  "coord_note": null,
+  "years": [
+   1094,
+   1095,
+   1096,
+   1097
   ]
  },
  {
   "id": "danzhou",
   "song_name": "儋州（昌化軍）",
-  "modern_name": "海南省儋州市中和鎮",
-  "lat": 19.745,
-  "lng": 109.348,
-  "periods": [
-   "1097–1100"
+  "modern_name": "儋州市",
+  "lat": 19.521,
+  "lng": 109.581,
+  "x": 282.7,
+  "y": 839.2,
+  "coord_source": "維基百科〈儋州市〉",
+  "coord_note": "昌化軍治在今儋州市中和鎮，此取儋州市座標示意",
+  "years": [
+   1097,
+   1098,
+   1099,
+   1100
   ]
  }
 ]
