@@ -214,3 +214,4 @@ th { color: var(--muted); font-weight: 400; }
 .bio { margin: 1rem 0; padding: .6rem 1rem; border-left: 3px solid var(--line); line-height: 1.9; }
 .mentions li { margin: .3rem 0; }
 @media (max-width: 640px) { .people { columns: 1; } .map .pt text { font-size: 16px; } }
+.view-toggle { margin: .4rem 0 .8rem; } .view-toggle a.on { color: #000; font-weight: 700; }
