@@ -1,5 +1,5 @@
 /* 吟嘯且徐行 service worker：預存網站外殼，離線可讀；網頁與數據先取網絡、失敗時用快取。 */
-const VERSION = 'v4-2026-12-13';
+const VERSION = 'v5-2026-12-13';
 const SHELL = [
   './', 'index.html', 'style.css', 'js/app.js', 'favicon.svg', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'img/bamboo-bg.jpg', 'img/bamboo-bg-portrait.jpg',

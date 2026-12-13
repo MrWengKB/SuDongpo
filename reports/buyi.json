@@ -367,7 +367,7 @@
   "title": "天聖二僧皆蜀人不見留二絕",
   "kind": "shi",
   "status": "重出",
-  "match": "shi-2551",
+  "match": "shi-2552",
   "overlap_best": 0.48,
   "overlap_union": 0.96
  },
@@ -430,7 +430,7 @@
   "title": "北山廣智大師回自都下過期而歸時率開祖無悔同訪之因留淥凈堂竹鶴二絕",
   "kind": "shi",
   "status": "重出",
-  "match": "shi-2559",
+  "match": "shi-2560",
   "overlap_best": 0.5,
   "overlap_union": 0.94
  },
@@ -472,7 +472,7 @@
   "title": "黃州春日雜書四絕",
   "kind": "shi",
   "status": "重出",
-  "match": "shi-2566",
+  "match": "shi-2567",
   "overlap_best": 0.24,
   "overlap_union": 0.89
  },
@@ -553,7 +553,7 @@
   "title": "憶黃州梅花五絕",
   "kind": "shi",
   "status": "重出",
-  "match": "shi-2578",
+  "match": "shi-2582",
   "overlap_best": 0.19,
   "overlap_union": 0.95
  },
@@ -730,7 +730,7 @@
   "title": "夢中賦裙帶",
   "kind": "shi",
   "status": "重出",
-  "match": "wen-1841",
+  "match": "wen-2015",
   "overlap_best": 0.65,
   "overlap_union": 0.78
  },
@@ -1153,7 +1153,7 @@
   "title": "江村二首",
   "kind": "shi",
   "status": "重出",
-  "match": "shi-2676",
+  "match": "shi-2675",
   "overlap_best": 0.49,
   "overlap_union": 0.97
  },
@@ -1384,7 +1384,7 @@
   "title": "生查子·訴別（此詞卷二十六作詩收，題：古別離送蘇伯固）",
   "kind": "ci",
   "status": "重出",
-  "match": "shi-1858",
+  "match": "ci-0169",
   "overlap_best": 0.92,
   "overlap_union": 0.92
  },
@@ -1843,7 +1843,7 @@
   "title": "浣溪沙（重陽）",
   "kind": "ci",
   "status": "新增",
-  "match": "ci-0308",
+  "match": "shi-2554",
   "overlap_best": 0.03,
   "overlap_union": 0.05
  },
@@ -3931,7 +3931,7 @@
   "title": "意難忘（妓館）",
   "kind": "ci",
   "status": "新增",
-  "match": "ci-0126",
+  "match": "ci-0093",
   "overlap_best": 0.01,
   "overlap_union": 0.03
  },
@@ -4066,7 +4066,7 @@
   "title": "水調歌頭（子由徐州中秋作）",
   "kind": "ci",
   "status": "新增",
-  "match": "wen-0017",
+  "match": "shi-1612",
   "overlap_best": 0.01,
   "overlap_union": 0.08
  },
@@ -4228,7 +4228,7 @@
   "title": "永遇樂（眺望）",
   "kind": "ci",
   "status": "新增",
-  "match": "shi-1900",
+  "match": "shi-1570",
   "overlap_best": 0.01,
   "overlap_union": 0.09
  },
@@ -4237,7 +4237,7 @@
   "title": "無愁可解",
   "kind": "ci",
   "status": "新增",
-  "match": "shi-0753",
+  "match": "ci-0110",
   "overlap_best": 0.01,
   "overlap_union": 0.1
  },
@@ -4363,7 +4363,7 @@
   "title": "傳一首·蔡使君傳",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0340",
+  "match": "wen-1527",
   "overlap_best": 0.01,
   "overlap_union": 0.08
  },
@@ -4444,7 +4444,7 @@
   "title": "登州謝宣召赴闕表",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0419",
+  "match": "wen-2537",
   "overlap_best": 0.01,
   "overlap_union": 0.09
  },
@@ -4480,7 +4480,7 @@
   "title": "賀冬表",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2487",
+  "match": "wen-0530",
   "overlap_best": 0.11,
   "overlap_union": 0.35
  },
@@ -4552,7 +4552,7 @@
   "title": "啟八首·回蘇州黃龍圖啟",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0588",
+  "match": "wen-0591",
   "overlap_best": 0.03,
   "overlap_union": 0.08
  },
@@ -4588,7 +4588,7 @@
   "title": "啟八首·洛尹到任謝宰相啟",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0611",
+  "match": "wen-0606",
   "overlap_best": 0.01,
   "overlap_union": 0.06
  },
@@ -4669,7 +4669,7 @@
   "title": "與蘇子容六首（之三）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0759",
+  "match": "wen-0662",
   "overlap_best": 0.05,
   "overlap_union": 0.32
  },
@@ -4678,7 +4678,7 @@
   "title": "與蘇子容六首（之四）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0945",
+  "match": "wen-1258",
   "overlap_best": 0.03,
   "overlap_union": 0.16
  },
@@ -4705,7 +4705,7 @@
   "title": "與劉貢父四首（之一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0662",
+  "match": "wen-0871",
   "overlap_best": 0.04,
   "overlap_union": 0.27
  },
@@ -4723,7 +4723,7 @@
   "title": "與劉貢父四首（之三）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0209",
+  "match": "wen-0693",
   "overlap_best": 0.03,
   "overlap_union": 0.22
  },
@@ -4741,7 +4741,7 @@
   "title": "與曾子宣十首（之一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0272",
+  "match": "wen-0264",
   "overlap_best": 0.03,
   "overlap_union": 0.14
  },
@@ -4759,7 +4759,7 @@
   "title": "與曾子宣十首（之三）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1998",
+  "match": "wen-1517",
   "overlap_best": 0.05,
   "overlap_union": 0.3
  },
@@ -4786,7 +4786,7 @@
   "title": "與曾子宣十首（之六）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0719",
+  "match": "wen-0839",
   "overlap_best": 0.05,
   "overlap_union": 0.21
  },
@@ -4804,7 +4804,7 @@
   "title": "與曾子宣十首（之八）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0723",
+  "match": "wen-0656",
   "overlap_best": 0.06,
   "overlap_union": 0.21
  },
@@ -4813,7 +4813,7 @@
   "title": "與曾子宣十首（之九）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1364",
+  "match": "wen-0661",
   "overlap_best": 0.05,
   "overlap_union": 0.26
  },
@@ -4822,7 +4822,7 @@
   "title": "與曾子宣十首（之十）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0662",
+  "match": "wen-0663",
   "overlap_best": 0.05,
   "overlap_union": 0.36
  },
@@ -4840,7 +4840,7 @@
   "title": "與劉仲馮六首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1189",
+  "match": "wen-0295",
   "overlap_best": 0.04,
   "overlap_union": 0.26
  },
@@ -4849,7 +4849,7 @@
   "title": "與劉仲馮六首（之三）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0659",
+  "match": "wen-0739",
   "overlap_best": 0.12,
   "overlap_union": 0.57
  },
@@ -4876,7 +4876,7 @@
   "title": "與劉仲馮六首（之六）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0688",
+  "match": "wen-0392",
   "overlap_best": 0.01,
   "overlap_union": 0.13
  },
@@ -4885,7 +4885,7 @@
   "title": "與滕達道四十五首（之一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0930",
+  "match": "wen-1407",
   "overlap_best": 0.09,
   "overlap_union": 0.31
  },
@@ -4903,7 +4903,7 @@
   "title": "與滕達道四十五首（之三）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0319",
+  "match": "wen-0392",
   "overlap_best": 0.04,
   "overlap_union": 0.16
  },
@@ -4930,7 +4930,7 @@
   "title": "與滕達道四十五首（之六）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0272",
+  "match": "wen-0386",
   "overlap_best": 0.02,
   "overlap_union": 0.17
  },
@@ -4939,7 +4939,7 @@
   "title": "與滕達道四十五首（之七）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0739",
+  "match": "wen-0777",
   "overlap_best": 0.11,
   "overlap_union": 0.38
  },
@@ -4957,7 +4957,7 @@
   "title": "與滕達道四十五首（之九）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0947",
+  "match": "wen-2583",
   "overlap_best": 0.03,
   "overlap_union": 0.22
  },
@@ -4984,7 +4984,7 @@
   "title": "與滕達道四十五首（之十二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0897",
+  "match": "wen-0307",
   "overlap_best": 0.03,
   "overlap_union": 0.21
  },
@@ -5047,7 +5047,7 @@
   "title": "與滕達道四十五首（之十九）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1622",
+  "match": "wen-1330",
   "overlap_best": 0.02,
   "overlap_union": 0.06
  },
@@ -5056,7 +5056,7 @@
   "title": "與滕達道四十五首（之二十）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1272",
+  "match": "wen-0662",
   "overlap_best": 0.04,
   "overlap_union": 0.33
  },
@@ -5092,7 +5092,7 @@
   "title": "與滕達道四十五首（之二十四）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0048",
+  "match": "wen-1524",
   "overlap_best": 0.01,
   "overlap_union": 0.08
  },
@@ -5155,7 +5155,7 @@
   "title": "與滕達道四十五首（之三十一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0711",
+  "match": "wen-0016",
   "overlap_best": 0.06,
   "overlap_union": 0.31
  },
@@ -5182,7 +5182,7 @@
   "title": "與滕達道四十五首（之三十四）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1102",
+  "match": "wen-1137",
   "overlap_best": 0.06,
   "overlap_union": 0.31
  },
@@ -5218,7 +5218,7 @@
   "title": "與滕達道四十五首（之三十八）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0082",
+  "match": "wen-0988",
   "overlap_best": 0.02,
   "overlap_union": 0.23
  },
@@ -5227,7 +5227,7 @@
   "title": "與滕達道四十五首（之三十九）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1409",
+  "match": "wen-1210",
   "overlap_best": 0.06,
   "overlap_union": 0.19
  },
@@ -5236,7 +5236,7 @@
   "title": "與滕達道四十五首（之四十）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1220",
+  "match": "wen-2375",
   "overlap_best": 0.02,
   "overlap_union": 0.06
  },
@@ -5245,7 +5245,7 @@
   "title": "與滕達道四十五首（之四十一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0711",
+  "match": "wen-1146",
   "overlap_best": 0.04,
   "overlap_union": 0.25
  },
@@ -5254,7 +5254,7 @@
   "title": "與滕達道四十五首（之四十二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1180",
+  "match": "wen-1177",
   "overlap_best": 0.05,
   "overlap_union": 0.39
  },
@@ -5308,7 +5308,7 @@
   "title": "與李公擇十一首（之三）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1441",
+  "match": "wen-1443",
   "overlap_best": 0.01,
   "overlap_union": 0.13
  },
@@ -5317,7 +5317,7 @@
   "title": "與李公擇十一首（之四）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0657",
+  "match": "wen-1313",
   "overlap_best": 0.03,
   "overlap_union": 0.17
  },
@@ -5335,7 +5335,7 @@
   "title": "與李公擇十一首（之六）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0704",
+  "match": "wen-0345",
   "overlap_best": 0.04,
   "overlap_union": 0.27
  },
@@ -5371,7 +5371,7 @@
   "title": "與李公擇十一首（之十）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1475",
+  "match": "wen-1471",
   "overlap_best": 0.08,
   "overlap_union": 0.14
  },
@@ -5443,7 +5443,7 @@
   "title": "與錢穆父五十七首（之七）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0278",
+  "match": "wen-2378",
   "overlap_best": 0.05,
   "overlap_union": 0.22
  },
@@ -5452,7 +5452,7 @@
   "title": "與錢穆父五十七首（之八）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0723",
+  "match": "wen-0876",
   "overlap_best": 0.04,
   "overlap_union": 0.19
  },
@@ -5461,7 +5461,7 @@
   "title": "與錢穆父五十七首（之九）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1221",
+  "match": "wen-1127",
   "overlap_best": 0.07,
   "overlap_union": 0.25
  },
@@ -5497,7 +5497,7 @@
   "title": "與錢穆父五十七首（之十三）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1259",
+  "match": "wen-1138",
   "overlap_best": 0.05,
   "overlap_union": 0.09
  },
@@ -5587,7 +5587,7 @@
   "title": "與錢穆父五十七首（之二十三）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1183",
+  "match": "wen-1195",
   "overlap_best": 0.03,
   "overlap_union": 0.08
  },
@@ -5605,7 +5605,7 @@
   "title": "與錢穆父五十七首（之二十五）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0932",
+  "match": "wen-0773",
   "overlap_best": 0.02,
   "overlap_union": 0.05
  },
@@ -5623,7 +5623,7 @@
   "title": "與錢穆父五十七首（之二十七）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1137",
+  "match": "wen-1039",
   "overlap_best": 0.07,
   "overlap_union": 0.24
  },
@@ -5659,7 +5659,7 @@
   "title": "與錢穆父五十七首（之三十一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0859",
+  "match": "wen-1149",
   "overlap_best": 0.07,
   "overlap_union": 0.35
  },
@@ -5668,7 +5668,7 @@
   "title": "與錢穆父五十七首（之三十二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1661",
+  "match": "wen-0661",
   "overlap_best": 0.06,
   "overlap_union": 0.12
  },
@@ -5677,7 +5677,7 @@
   "title": "與錢穆父五十七首（之三十三）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1181",
+  "match": "wen-0659",
   "overlap_best": 0.03,
   "overlap_union": 0.19
  },
@@ -5722,7 +5722,7 @@
   "title": "與錢穆父五十七首（之三十八）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1490",
+  "match": "wen-1149",
   "overlap_best": 0.04,
   "overlap_union": 0.13
  },
@@ -5767,7 +5767,7 @@
   "title": "與錢穆父五十七首（之四十三）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0845",
+  "match": "wen-0852",
   "overlap_best": 0.05,
   "overlap_union": 0.11
  },
@@ -5776,7 +5776,7 @@
   "title": "與錢穆父五十七首（之四十四）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0711",
+  "match": "wen-0016",
   "overlap_best": 0.07,
   "overlap_union": 0.27
  },
@@ -5794,7 +5794,7 @@
   "title": "與錢穆父五十七首（之四十六）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1248",
+  "match": "wen-0857",
   "overlap_best": 0.04,
   "overlap_union": 0.26
  },
@@ -5821,7 +5821,7 @@
   "title": "與錢穆父五十七首（之四十九）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0739",
+  "match": "wen-1102",
   "overlap_best": 0.05,
   "overlap_union": 0.26
  },
@@ -5848,7 +5848,7 @@
   "title": "與錢穆父五十七首（之五十二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1131",
+  "match": "wen-1349",
   "overlap_best": 0.03,
   "overlap_union": 0.08
  },
@@ -5857,7 +5857,7 @@
   "title": "與錢穆父五十七首（之五十三）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1180",
+  "match": "wen-0677",
   "overlap_best": 0.03,
   "overlap_union": 0.14
  },
@@ -5866,7 +5866,7 @@
   "title": "與錢穆父五十七首（之五十四）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0128",
+  "match": "wen-0048",
   "overlap_best": 0.01,
   "overlap_union": 0.07
  },
@@ -5884,7 +5884,7 @@
   "title": "與錢穆父五十七首（之五十六）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0931",
+  "match": "wen-0839",
   "overlap_best": 0.03,
   "overlap_union": 0.09
  },
@@ -5893,7 +5893,7 @@
   "title": "與錢穆父五十七首（之五十七）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1210",
+  "match": "wen-0839",
   "overlap_best": 0.02,
   "overlap_union": 0.23
  },
@@ -5902,7 +5902,7 @@
   "title": "與王定國三十五首（之一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0337",
+  "match": "wen-0126",
   "overlap_best": 0.01,
   "overlap_union": 0.22
  },
@@ -5911,7 +5911,7 @@
   "title": "與王定國三十五首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1204",
+  "match": "wen-1417",
   "overlap_best": 0.02,
   "overlap_union": 0.19
  },
@@ -5983,7 +5983,7 @@
   "title": "與王定國三十五首（之十）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1260",
+  "match": "wen-0811",
   "overlap_best": 0.06,
   "overlap_union": 0.15
  },
@@ -6028,9 +6028,9 @@
   "title": "與王定國三十五首（之十五）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1430",
+  "match": "wen-0994",
   "overlap_best": 0.03,
-  "overlap_union": 0.22
+  "overlap_union": 0.23
  },
  {
   "n": 791,
@@ -6127,7 +6127,7 @@
   "title": "與王定國三十五首（之二十六）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0108",
+  "match": "wen-1527",
   "overlap_best": 0.03,
   "overlap_union": 0.21
  },
@@ -6145,7 +6145,7 @@
   "title": "與王定國三十五首（之二十八）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1524",
+  "match": "wen-2039",
   "overlap_best": 0.01,
   "overlap_union": 0.14
  },
@@ -6163,7 +6163,7 @@
   "title": "與王定國三十五首（之三十）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0902",
+  "match": "wen-1082",
   "overlap_best": 0.08,
   "overlap_union": 0.22
  },
@@ -6217,7 +6217,7 @@
   "title": "答黃魯直",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0662",
+  "match": "wen-1051",
   "overlap_best": 0.02,
   "overlap_union": 0.16
  },
@@ -6226,7 +6226,7 @@
   "title": "答秦太虛五首（之一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0749",
+  "match": "wen-1034",
   "overlap_best": 0.03,
   "overlap_union": 0.39
  },
@@ -6235,7 +6235,7 @@
   "title": "答秦太虛五首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0230",
+  "match": "wen-0108",
   "overlap_best": 0.04,
   "overlap_union": 0.13
  },
@@ -6262,7 +6262,7 @@
   "title": "答秦太虛五首（之五）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1108",
+  "match": "wen-0695",
   "overlap_best": 0.02,
   "overlap_union": 0.12
  },
@@ -6298,7 +6298,7 @@
   "title": "答張文潛四首（之四）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0684",
+  "match": "wen-0243",
   "overlap_best": 0.03,
   "overlap_union": 0.08
  },
@@ -6316,7 +6316,7 @@
   "title": "答李端叔二首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0698",
+  "match": "wen-0669",
   "overlap_best": 0.08,
   "overlap_union": 0.37
  },
@@ -6343,7 +6343,7 @@
   "title": "與趙德麟八首（之三）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1398",
+  "match": "wen-1134",
   "overlap_best": 0.04,
   "overlap_union": 0.21
  },
@@ -6352,7 +6352,7 @@
   "title": "與趙德麟八首（之四）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0863",
+  "match": "wen-0842",
   "overlap_best": 0.12,
   "overlap_union": 0.38
  },
@@ -6370,7 +6370,7 @@
   "title": "與趙德麟八首（之六）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0360",
+  "match": "wen-0390",
   "overlap_best": 0.01,
   "overlap_union": 0.16
  },
@@ -6379,7 +6379,7 @@
   "title": "與趙德麟八首（之七）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1492",
+  "match": "wen-0811",
   "overlap_best": 0.03,
   "overlap_union": 0.19
  },
@@ -6388,7 +6388,7 @@
   "title": "與趙德麟八首（之八）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1435",
+  "match": "wen-1155",
   "overlap_best": 0.09,
   "overlap_union": 0.28
  },
@@ -6406,7 +6406,7 @@
   "title": "與陳伯修五首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0321",
+  "match": "wen-0173",
   "overlap_best": 0.03,
   "overlap_union": 0.03
  },
@@ -6442,7 +6442,7 @@
   "title": "與張嘉父六首（之一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1186",
+  "match": "wen-0749",
   "overlap_best": 0.12,
   "overlap_union": 0.43
  },
@@ -6469,7 +6469,7 @@
   "title": "與張嘉父六首（之四）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0108",
+  "match": "wen-1562",
   "overlap_best": 0.06,
   "overlap_union": 0.32
  },
@@ -6505,7 +6505,7 @@
   "title": "與陳季常二首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1722",
+  "match": "shi-0633",
   "overlap_best": 0.04,
   "overlap_union": 0.08
  },
@@ -6523,7 +6523,7 @@
   "title": "答李方叔三首（之一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0060",
+  "match": "wen-2028",
   "overlap_best": 0.03,
   "overlap_union": 0.22
  },
@@ -6532,7 +6532,7 @@
   "title": "答李方叔三首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0661",
+  "match": "wen-0883",
   "overlap_best": 0.02,
   "overlap_union": 0.24
  },
@@ -6550,7 +6550,7 @@
   "title": "與劉壯輿六首（之一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1084",
+  "match": "wen-1455",
   "overlap_best": 0.11,
   "overlap_union": 0.26
  },
@@ -6559,7 +6559,7 @@
   "title": "與劉壯輿六首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0168",
+  "match": "wen-0722",
   "overlap_best": 0.01,
   "overlap_union": 0.07
  },
@@ -6568,7 +6568,7 @@
   "title": "與劉壯輿六首（之三）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1655",
+  "match": "shi-0623",
   "overlap_best": 0.03,
   "overlap_union": 0.06
  },
@@ -6595,7 +6595,7 @@
   "title": "與劉壯輿六首（之六）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1183",
+  "match": "wen-1195",
   "overlap_best": 0.04,
   "overlap_union": 0.13
  },
@@ -6721,7 +6721,7 @@
   "title": "與程正輔四十七首（之十四）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1364",
+  "match": "wen-0661",
   "overlap_best": 0.05,
   "overlap_union": 0.08
  },
@@ -6739,7 +6739,7 @@
   "title": "與程正輔四十七首（之十六）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0345",
+  "match": "wen-0360",
   "overlap_best": 0.01,
   "overlap_union": 0.12
  },
@@ -6784,7 +6784,7 @@
   "title": "與程正輔四十七首（之二十一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1063",
+  "match": "wen-1091",
   "overlap_best": 0.02,
   "overlap_union": 0.07
  },
@@ -6820,7 +6820,7 @@
   "title": "與程正輔四十七首（之二十五）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1087",
+  "match": "wen-1358",
   "overlap_best": 0.03,
   "overlap_union": 0.12
  },
@@ -6910,7 +6910,7 @@
   "title": "與程正輔四十七首（之三十五）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1358",
+  "match": "wen-1087",
   "overlap_best": 0.04,
   "overlap_union": 0.22
  },
@@ -6937,7 +6937,7 @@
   "title": "與程正輔四十七首（之三十八）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0698",
+  "match": "wen-0923",
   "overlap_best": 0.01,
   "overlap_union": 0.08
  },
@@ -6955,7 +6955,7 @@
   "title": "與程正輔四十七首（之四十）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0863",
+  "match": "wen-0822",
   "overlap_best": 0.07,
   "overlap_union": 0.35
  },
@@ -6991,7 +6991,7 @@
   "title": "與程正輔四十七首（之四十四）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0313",
+  "match": "wen-0745",
   "overlap_best": 0.03,
   "overlap_union": 0.15
  },
@@ -7000,7 +7000,7 @@
   "title": "與程正輔四十七首（之四十五）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2378",
+  "match": "wen-0310",
   "overlap_best": 0.08,
   "overlap_union": 0.16
  },
@@ -7018,7 +7018,7 @@
   "title": "與程正輔四十七首（之四十七）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1352",
+  "match": "wen-1334",
   "overlap_best": 0.04,
   "overlap_union": 0.32
  },
@@ -7135,7 +7135,7 @@
   "title": "與章子平十五首（之五）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0950",
+  "match": "wen-0753",
   "overlap_best": 0.02,
   "overlap_union": 0.21
  },
@@ -7171,7 +7171,7 @@
   "title": "與章子平十五首（之九）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0984",
+  "match": "wen-1195",
   "overlap_best": 0.02,
   "overlap_union": 0.2
  },
@@ -7189,7 +7189,7 @@
   "title": "與章子平十五首（之十一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0839",
+  "match": "wen-1082",
   "overlap_best": 0.09,
   "overlap_union": 0.28
  },
@@ -7207,7 +7207,7 @@
   "title": "與章子平十五首（之十三）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1588",
+  "match": "wen-0411",
   "overlap_best": 0.01,
   "overlap_union": 0.18
  },
@@ -7261,7 +7261,7 @@
   "title": "與張君子五首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1540",
+  "match": "wen-0453",
   "overlap_best": 0.02,
   "overlap_union": 0.29
  },
@@ -7288,7 +7288,7 @@
   "title": "與張君子五首（之五）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0348",
+  "match": "wen-1331",
   "overlap_best": 0.01,
   "overlap_union": 0.17
  },
@@ -7315,7 +7315,7 @@
   "title": "與林子中五首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1183",
+  "match": "wen-1125",
   "overlap_best": 0.08,
   "overlap_union": 0.34
  },
@@ -7378,7 +7378,7 @@
   "title": "與杜子師四首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1236",
+  "match": "wen-0690",
   "overlap_best": 0.06,
   "overlap_union": 0.22
  },
@@ -7396,7 +7396,7 @@
   "title": "與杜子師四首（之四）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0820",
+  "match": "wen-1465",
   "overlap_best": 0.05,
   "overlap_union": 0.38
  },
@@ -7477,7 +7477,7 @@
   "title": "與王敏仲五首（之五）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1087",
+  "match": "wen-1358",
   "overlap_best": 0.02,
   "overlap_union": 0.2
  },
@@ -7486,7 +7486,7 @@
   "title": "與陳大夫八首（之一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1219",
+  "match": "wen-1288",
   "overlap_best": 0.03,
   "overlap_union": 0.21
  },
@@ -7495,7 +7495,7 @@
   "title": "與陳大夫八首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1505",
+  "match": "wen-1096",
   "overlap_best": 0.04,
   "overlap_union": 0.19
  },
@@ -7522,7 +7522,7 @@
   "title": "與陳大夫八首（之五）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0662",
+  "match": "wen-1486",
   "overlap_best": 0.06,
   "overlap_union": 0.42
  },
@@ -7585,7 +7585,7 @@
   "title": "與石幼安",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0863",
+  "match": "wen-0862",
   "overlap_best": 0.05,
   "overlap_union": 0.23
  },
@@ -7603,7 +7603,7 @@
   "title": "與袁真州四首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0838",
+  "match": "wen-0765",
   "overlap_best": 0.05,
   "overlap_union": 0.18
  },
@@ -7630,7 +7630,7 @@
   "title": "與上官彜",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0723",
+  "match": "wen-1066",
   "overlap_best": 0.05,
   "overlap_union": 0.34
  },
@@ -7639,7 +7639,7 @@
   "title": "與王子高三首（之一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1362",
+  "match": "wen-1397",
   "overlap_best": 0.07,
   "overlap_union": 0.33
  },
@@ -7675,7 +7675,7 @@
   "title": "與王佐才二首（之一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0901",
+  "match": "wen-0822",
   "overlap_best": 0.03,
   "overlap_union": 0.26
  },
@@ -7684,7 +7684,7 @@
   "title": "與王佐才二首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1115",
+  "match": "wen-0974",
   "overlap_best": 0.05,
   "overlap_union": 0.18
  },
@@ -7720,7 +7720,7 @@
   "title": "與毅父宣德二首（之一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1480",
+  "match": "wen-0661",
   "overlap_best": 0.07,
   "overlap_union": 0.32
  },
@@ -7765,7 +7765,7 @@
   "title": "與徐得之三首（之一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0711",
+  "match": "wen-0016",
   "overlap_best": 0.02,
   "overlap_union": 0.22
  },
@@ -7774,7 +7774,7 @@
   "title": "與徐得之三首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0817",
+  "match": "wen-1524",
   "overlap_best": 0.01,
   "overlap_union": 0.15
  },
@@ -7837,7 +7837,7 @@
   "title": "與文叔先輩二首（之一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0741",
+  "match": "wen-0825",
   "overlap_best": 0.04,
   "overlap_union": 0.16
  },
@@ -7855,7 +7855,7 @@
   "title": "與李先輩",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0954",
+  "match": "wen-2039",
   "overlap_best": 0.02,
   "overlap_union": 0.15
  },
@@ -7900,7 +7900,7 @@
   "title": "與翟東玉",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1477",
+  "match": "wen-0136",
   "overlap_best": 0.02,
   "overlap_union": 0.18
  },
@@ -7909,7 +7909,7 @@
   "title": "與杭守",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0184",
+  "match": "wen-0034",
   "overlap_best": 0.02,
   "overlap_union": 0.12
  },
@@ -7927,7 +7927,7 @@
   "title": "與吳君采二首（之一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0379",
+  "match": "wen-0345",
   "overlap_best": 0.05,
   "overlap_union": 0.26
  },
@@ -7990,7 +7990,7 @@
   "title": "與歐陽元老",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2378",
+  "match": "wen-0661",
   "overlap_best": 0.02,
   "overlap_union": 0.26
  },
@@ -8017,7 +8017,7 @@
   "title": "與杜孟堅三首（之一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0823",
+  "match": "wen-0665",
   "overlap_best": 0.04,
   "overlap_union": 0.34
  },
@@ -8026,7 +8026,7 @@
   "title": "與杜孟堅三首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0945",
+  "match": "wen-0804",
   "overlap_best": 0.04,
   "overlap_union": 0.34
  },
@@ -8098,7 +8098,7 @@
   "title": "與李亮工六首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1228",
+  "match": "wen-1425",
   "overlap_best": 0.08,
   "overlap_union": 0.22
  },
@@ -8107,7 +8107,7 @@
   "title": "與李亮工六首（之三）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1131",
+  "match": "wen-0862",
   "overlap_best": 0.07,
   "overlap_union": 0.23
  },
@@ -8134,7 +8134,7 @@
   "title": "與李亮工六首（之六）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0662",
+  "match": "wen-0165",
   "overlap_best": 0.02,
   "overlap_union": 0.1
  },
@@ -8152,7 +8152,7 @@
   "title": "與遊嗣立二首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1345",
+  "match": "wen-0194",
   "overlap_best": 0.03,
   "overlap_union": 0.21
  },
@@ -8170,7 +8170,7 @@
   "title": "與張景溫二首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0659",
+  "match": "wen-1322",
   "overlap_best": 0.08,
   "overlap_union": 0.31
  },
@@ -8206,7 +8206,7 @@
   "title": "與莊希仲四首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0949",
+  "match": "wen-1421",
   "overlap_best": 0.03,
   "overlap_union": 0.13
  },
@@ -8251,7 +8251,7 @@
   "title": "與米元章十九首（之三）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1541",
+  "match": "wen-0241",
   "overlap_best": 0.04,
   "overlap_union": 0.19
  },
@@ -8278,7 +8278,7 @@
   "title": "與米元章十九首（之六）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1408",
+  "match": "wen-0669",
   "overlap_best": 0.05,
   "overlap_union": 0.16
  },
@@ -8287,7 +8287,7 @@
   "title": "與米元章十九首（之七）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0905",
+  "match": "wen-1367",
   "overlap_best": 0.03,
   "overlap_union": 0.12
  },
@@ -8305,7 +8305,7 @@
   "title": "與米元章十九首（之九）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1236",
+  "match": "wen-1241",
   "overlap_best": 0.04,
   "overlap_union": 0.07
  },
@@ -8332,7 +8332,7 @@
   "title": "與米元章十九首（之十二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1364",
+  "match": "wen-0661",
   "overlap_best": 0.1,
   "overlap_union": 0.1
  },
@@ -8377,7 +8377,7 @@
   "title": "與米元章十九首（之十七）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1228",
+  "match": "wen-1425",
   "overlap_best": 0.14,
   "overlap_union": 0.33
  },
@@ -8404,7 +8404,7 @@
   "title": "與王庠二首（之一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1400",
+  "match": "wen-0875",
   "overlap_best": 0.07,
   "overlap_union": 0.24
  },
@@ -8431,7 +8431,7 @@
   "title": "與子由弟四首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0037",
+  "match": "wen-0644",
   "overlap_best": 0.04,
   "overlap_union": 0.23
  },
@@ -8449,7 +8449,7 @@
   "title": "與子由弟四首（之四）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0163",
+  "match": "wen-0243",
   "overlap_best": 0.02,
   "overlap_union": 0.1
  },
@@ -8458,7 +8458,7 @@
   "title": "徐州與人",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2145",
+  "match": "wen-2184",
   "overlap_best": 0.04,
   "overlap_union": 0.16
  },
@@ -8476,7 +8476,7 @@
   "title": "與鄧安道四首（之一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0782",
+  "match": "wen-0822",
   "overlap_best": 0.1,
   "overlap_union": 0.33
  },
@@ -8485,7 +8485,7 @@
   "title": "與鄧安道四首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1985",
+  "match": "wen-1403",
   "overlap_best": 0.03,
   "overlap_union": 0.07
  },
@@ -8521,7 +8521,7 @@
   "title": "與何德順二首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1302",
+  "match": "wen-1307",
   "overlap_best": 0.05,
   "overlap_union": 0.05
  },
@@ -8539,7 +8539,7 @@
   "title": "與辯才禪師二首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0661",
+  "match": "wen-1069",
   "overlap_best": 0.04,
   "overlap_union": 0.19
  },
@@ -8548,7 +8548,7 @@
   "title": "與參寥子十一首（之一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1132",
+  "match": "wen-1396",
   "overlap_best": 0.04,
   "overlap_union": 0.15
  },
@@ -8584,7 +8584,7 @@
   "title": "與參寥子十一首（之五）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1663",
+  "match": "wen-0738",
   "overlap_best": 0.02,
   "overlap_union": 0.09
  },
@@ -8602,7 +8602,7 @@
   "title": "與參寥子十一首（之七）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1484",
+  "match": "wen-0360",
   "overlap_best": 0.02,
   "overlap_union": 0.17
  },
@@ -8620,7 +8620,7 @@
   "title": "與參寥子十一首（之九）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1065",
+  "match": "wen-0326",
   "overlap_best": 0.05,
   "overlap_union": 0.24
  },
@@ -8629,7 +8629,7 @@
   "title": "與參寥子十一首（之十）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0697",
+  "match": "wen-0319",
   "overlap_best": 0.04,
   "overlap_union": 0.19
  },
@@ -8638,7 +8638,7 @@
   "title": "與參寥子十一首（之十一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1479",
+  "match": "wen-0665",
   "overlap_best": 0.03,
   "overlap_union": 0.19
  },
@@ -8647,7 +8647,7 @@
   "title": "與南華辯老九首（之一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0999",
+  "match": "wen-1221",
   "overlap_best": 0.05,
   "overlap_union": 0.17
  },
@@ -8710,7 +8710,7 @@
   "title": "與南華辯老九首（之八）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1530",
+  "match": "wen-2348",
   "overlap_best": 0.06,
   "overlap_union": 0.2
  },
@@ -8728,7 +8728,7 @@
   "title": "與水陸通長老四首（之一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1251",
+  "match": "wen-0921",
   "overlap_best": 0.04,
   "overlap_union": 0.33
  },
@@ -8737,7 +8737,7 @@
   "title": "與水陸通長老四首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1875",
+  "match": "wen-0961",
   "overlap_best": 0.02,
   "overlap_union": 0.23
  },
@@ -8764,7 +8764,7 @@
   "title": "與寶覺禪老二首（之一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0911",
+  "match": "wen-0661",
   "overlap_best": 0.03,
   "overlap_union": 0.25
  },
@@ -8791,7 +8791,7 @@
   "title": "與圓通禪師二首（之一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1527",
+  "match": "wen-0360",
   "overlap_best": 0.07,
   "overlap_union": 0.37
  },
@@ -8836,7 +8836,7 @@
   "title": "與靈隱知和尚",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1357",
+  "match": "wen-2027",
   "overlap_best": 0.02,
   "overlap_union": 0.19
  },
@@ -8863,7 +8863,7 @@
   "title": "付龔行信",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1687",
+  "match": "wen-1525",
   "overlap_best": 0.02,
   "overlap_union": 0.24
  },
@@ -8890,7 +8890,7 @@
   "title": "與文玉十二帖（之三）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1324",
+  "match": "wen-0871",
   "overlap_best": 0.05,
   "overlap_union": 0.28
  },
@@ -8908,7 +8908,7 @@
   "title": "與文玉十二帖（之五）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1042",
+  "match": "wen-1131",
   "overlap_best": 0.06,
   "overlap_union": 0.09
  },
@@ -8926,7 +8926,7 @@
   "title": "與文玉十二帖（之七）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1480",
+  "match": "wen-1170",
   "overlap_best": 0.03,
   "overlap_union": 0.12
  },
@@ -8953,7 +8953,7 @@
   "title": "與文玉十二帖（之十）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0856",
+  "match": "wen-1327",
   "overlap_best": 0.04,
   "overlap_union": 0.11
  },
@@ -8971,7 +8971,7 @@
   "title": "與文玉十二帖（之十二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2074",
+  "match": "wen-1328",
   "overlap_best": 0.01,
   "overlap_union": 0.07
  },
@@ -8980,7 +8980,7 @@
   "title": "與滕興公三首（之一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1101",
+  "match": "wen-1487",
   "overlap_best": 0.02,
   "overlap_union": 0.19
  },
@@ -9016,7 +9016,7 @@
   "title": "與曾子開",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1496",
+  "match": "wen-1356",
   "overlap_best": 0.08,
   "overlap_union": 0.21
  },
@@ -9070,7 +9070,7 @@
   "title": "祭伯父提刑文治平元年",
   "kind": "wen",
   "status": "新增",
-  "match": "shi-0731",
+  "match": "wen-1564",
   "overlap_best": 0.02,
   "overlap_union": 0.15
  },
@@ -9223,7 +9223,7 @@
   "title": "蓋將有以示化去世形解入土之意也歟？",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2039",
+  "match": "wen-0243",
   "overlap_best": 0.03,
   "overlap_union": 0.22
  },
@@ -9232,7 +9232,7 @@
   "title": "書鮑靜傳",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2013",
+  "match": "wen-2351",
   "overlap_best": 0.02,
   "overlap_union": 0.08
  },
@@ -9268,7 +9268,7 @@
   "title": "書南史盧度傳",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0703",
+  "match": "wen-0319",
   "overlap_best": 0.01,
   "overlap_union": 0.12
  },
@@ -9277,7 +9277,7 @@
   "title": "書劉昌事（昌事見杜牧宋州寧陵縣記）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0131",
+  "match": "wen-0663",
   "overlap_best": 0.01,
   "overlap_union": 0.09
  },
@@ -9286,7 +9286,7 @@
   "title": "記孫卿韻語",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0619",
+  "match": "wen-0317",
   "overlap_best": 0.01,
   "overlap_union": 0.04
  },
@@ -9304,7 +9304,7 @@
   "title": "記歐陽論退之文",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0280",
+  "match": "wen-1540",
   "overlap_best": 0.02,
   "overlap_union": 0.15
  },
@@ -9331,7 +9331,7 @@
   "title": "跋退之送李願序",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2038",
+  "match": "wen-2016",
   "overlap_best": 0.06,
   "overlap_union": 0.27
  },
@@ -9367,7 +9367,7 @@
   "title": "書李邦直超然臺賦後",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0123",
+  "match": "wen-0644",
   "overlap_best": 0.03,
   "overlap_union": 0.23
  },
@@ -9421,7 +9421,7 @@
   "title": "書拉雜變",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1611",
+  "match": "wen-1850",
   "overlap_best": 0.04,
   "overlap_union": 0.22
  },
@@ -9466,7 +9466,7 @@
   "title": "跋司馬溫公布衾銘後",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0072",
+  "match": "wen-0202",
   "overlap_best": 0.04,
   "overlap_union": 0.24
  },
@@ -9538,7 +9538,7 @@
   "title": "書李志中文後",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0184",
+  "match": "wen-0202",
   "overlap_best": 0.03,
   "overlap_union": 0.14
  },
@@ -9565,7 +9565,7 @@
   "title": "跋魯直李氏傳",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2025",
+  "match": "wen-0668",
   "overlap_best": 0.02,
   "overlap_union": 0.1
  },
@@ -9583,7 +9583,7 @@
   "title": "跋邢敦夫南征賦",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0321",
+  "match": "wen-0305",
   "overlap_best": 0.05,
   "overlap_union": 0.31
  },
@@ -9610,7 +9610,7 @@
   "title": "跋劉咸臨墓誌",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2027",
+  "match": "wen-2039",
   "overlap_best": 0.02,
   "overlap_union": 0.21
  },
@@ -9682,7 +9682,7 @@
   "title": "跋石鐘山記後",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1849",
+  "match": "wen-0088",
   "overlap_best": 0.06,
   "overlap_union": 0.24
  },
@@ -9718,7 +9718,7 @@
   "title": "書蘇李詩後",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0142",
+  "match": "wen-0569",
   "overlap_best": 0.04,
   "overlap_union": 0.27
  },
@@ -9763,7 +9763,7 @@
   "title": "書淵明飲酒詩後",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0334",
+  "match": "wen-2028",
   "overlap_best": 0.04,
   "overlap_union": 0.19
  },
@@ -9772,7 +9772,7 @@
   "title": "書淵明羲農去我久詩",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1354",
+  "match": "wen-0667",
   "overlap_best": 0.04,
   "overlap_union": 0.21
  },
@@ -9790,7 +9790,7 @@
   "title": "題淵明詩二首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1740",
+  "match": "shi-0312",
   "overlap_best": 0.01,
   "overlap_union": 0.14
  },
@@ -9799,7 +9799,7 @@
   "title": "題淵明詠二疏詩",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1522",
+  "match": "wen-0305",
   "overlap_best": 0.02,
   "overlap_union": 0.09
  },
@@ -9808,7 +9808,7 @@
   "title": "題鮑明遠詩",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2013",
+  "match": "wen-0541",
   "overlap_best": 0.03,
   "overlap_union": 0.06
  },
@@ -9826,7 +9826,7 @@
   "title": "書李白十詠",
   "kind": "wen",
   "status": "新增",
-  "match": "shi-0084",
+  "match": "wen-0275",
   "overlap_best": 0.01,
   "overlap_union": 0.06
  },
@@ -9853,7 +9853,7 @@
   "title": "記太白詩二首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2378",
+  "match": "wen-2025",
   "overlap_best": 0.0,
   "overlap_union": 0.06
  },
@@ -9880,7 +9880,7 @@
   "title": "書退之詩",
   "kind": "wen",
   "status": "新增",
-  "match": "shi-1977",
+  "match": "wen-0381",
   "overlap_best": 0.02,
   "overlap_union": 0.09
  },
@@ -9889,7 +9889,7 @@
   "title": "記退之拋青春句",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1657",
+  "match": "shi-0996",
   "overlap_best": 0.02,
   "overlap_union": 0.1
  },
@@ -9907,7 +9907,7 @@
   "title": "記子美八陣圖詩",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0306",
+  "match": "wen-2027",
   "overlap_best": 0.02,
   "overlap_union": 0.2
  },
@@ -9916,7 +9916,7 @@
   "title": "書子美自平詩",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1992",
+  "match": "wen-1655",
   "overlap_best": 0.03,
   "overlap_union": 0.18
  },
@@ -9952,7 +9952,7 @@
   "title": "書子美屏跡詩",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0110",
+  "match": "wen-0003",
   "overlap_best": 0.02,
   "overlap_union": 0.13
  },
@@ -9961,7 +9961,7 @@
   "title": "記子美陋句",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0411",
+  "match": "wen-0661",
   "overlap_best": 0.01,
   "overlap_union": 0.06
  },
@@ -9970,7 +9970,7 @@
   "title": "記子美逸詩",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0330",
+  "match": "wen-2027",
   "overlap_best": 0.01,
   "overlap_union": 0.05
  },
@@ -10024,7 +10024,7 @@
   "title": "書李主詩",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0066",
+  "match": "wen-1820",
   "overlap_best": 0.04,
   "overlap_union": 0.06
  },
@@ -10060,7 +10060,7 @@
   "title": "書子厚夢得造語",
   "kind": "wen",
   "status": "新增",
-  "match": "shi-1830",
+  "match": "wen-0903",
   "overlap_best": 0.01,
   "overlap_union": 0.07
  },
@@ -10078,7 +10078,7 @@
   "title": "書子厚詩",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1655",
+  "match": "wen-2018",
   "overlap_best": 0.01,
   "overlap_union": 0.06
  },
@@ -10087,7 +10087,7 @@
   "title": "書樂天香山寺詩",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1637",
+  "match": "wen-0932",
   "overlap_best": 0.03,
   "overlap_union": 0.23
  },
@@ -10132,7 +10132,7 @@
   "title": "書淵明乞食詩後",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0183",
+  "match": "wen-2028",
   "overlap_best": 0.04,
   "overlap_union": 0.28
  },
@@ -10141,7 +10141,7 @@
   "title": "書淵明飲酒詩後",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0334",
+  "match": "wen-2028",
   "overlap_best": 0.04,
   "overlap_union": 0.19
  },
@@ -10168,7 +10168,7 @@
   "title": "書薛能茶詩",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0067",
+  "match": "wen-1689",
   "overlap_best": 0.02,
   "overlap_union": 0.07
  },
@@ -10195,7 +10195,7 @@
   "title": "書日月蝕詩",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1527",
+  "match": "shi-0797",
   "overlap_best": 0.02,
   "overlap_union": 0.07
  },
@@ -10222,7 +10222,7 @@
   "title": "書淵明酬劉柴桑詩",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1985",
+  "match": "wen-1655",
   "overlap_best": 0.02,
   "overlap_union": 0.22
  },
@@ -10249,7 +10249,7 @@
   "title": "書李嶠詩",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0284",
+  "match": "wen-0173",
   "overlap_best": 0.02,
   "overlap_union": 0.18
  },
@@ -10267,7 +10267,7 @@
   "title": "書董京詩",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0321",
+  "match": "wen-0154",
   "overlap_best": 0.02,
   "overlap_union": 0.18
  },
@@ -10276,7 +10276,7 @@
   "title": "書杜子美詩",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2365",
+  "match": "wen-1655",
   "overlap_best": 0.02,
   "overlap_union": 0.06
  },
@@ -10303,7 +10303,7 @@
   "title": "書杜子美詩後",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0327",
+  "match": "wen-2013",
   "overlap_best": 0.02,
   "overlap_union": 0.15
  },
@@ -10321,7 +10321,7 @@
   "title": "書鄭谷詩",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1668",
+  "match": "wen-0049",
   "overlap_best": 0.03,
   "overlap_union": 0.11
  },
@@ -10330,7 +10330,7 @@
   "title": "書王梵志詩",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2015",
+  "match": "wen-0202",
   "overlap_best": 0.02,
   "overlap_union": 0.1
  },
@@ -10366,7 +10366,7 @@
   "title": "書黃魯直詩後二首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0259",
+  "match": "wen-0667",
   "overlap_best": 0.04,
   "overlap_union": 0.14
  },
@@ -10411,7 +10411,7 @@
   "title": "書諸公送鳧繹先生詩後",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0031",
+  "match": "wen-2038",
   "overlap_best": 0.05,
   "overlap_union": 0.36
  },
@@ -10456,7 +10456,7 @@
   "title": "記郭震詩",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0132",
+  "match": "wen-0108",
   "overlap_best": 0.02,
   "overlap_union": 0.2
  },
@@ -10474,7 +10474,7 @@
   "title": "書狄遵度詩",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2015",
+  "match": "wen-0301",
   "overlap_best": 0.02,
   "overlap_union": 0.12
  },
@@ -10555,7 +10555,7 @@
   "title": "跋翰林錢公詩後",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2015",
+  "match": "wen-0360",
   "overlap_best": 0.2,
   "overlap_union": 0.4
  },
@@ -10591,7 +10591,7 @@
   "title": "記董傳論詩",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2009",
+  "match": "wen-0183",
   "overlap_best": 0.03,
   "overlap_union": 0.1
  },
@@ -10600,7 +10600,7 @@
   "title": "書參寥論杜詩",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2025",
+  "match": "wen-2011",
   "overlap_best": 0.02,
   "overlap_union": 0.02
  },
@@ -10762,7 +10762,7 @@
   "title": "書辯才次韻參寥詩",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0036",
+  "match": "wen-1422",
   "overlap_best": 0.02,
   "overlap_union": 0.12
  },
@@ -10825,7 +10825,7 @@
   "title": "題鳳山詩後",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0243",
+  "match": "wen-0644",
   "overlap_best": 0.09,
   "overlap_union": 0.35
  },
@@ -10834,7 +10834,7 @@
   "title": "題歐陽公送張著作詩後",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2036",
+  "match": "wen-2025",
   "overlap_best": 0.07,
   "overlap_union": 0.23
  },
@@ -10861,7 +10861,7 @@
   "title": "題梅聖俞詩後",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1622",
+  "match": "wen-0362",
   "overlap_best": 0.07,
   "overlap_union": 0.17
  },
@@ -10870,7 +10870,7 @@
   "title": "跋再送蔣穎叔詩後",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0321",
+  "match": "wen-0499",
   "overlap_best": 0.03,
   "overlap_union": 0.06
  },
@@ -10951,7 +10951,7 @@
   "title": "題秧馬歌後四首（之三）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0132",
+  "match": "wen-1500",
   "overlap_best": 0.01,
   "overlap_union": 0.14
  },
@@ -10969,7 +10969,7 @@
   "title": "書陸道士詩",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2361",
+  "match": "wen-0024",
   "overlap_best": 0.03,
   "overlap_union": 0.13
  },
@@ -11176,7 +11176,7 @@
   "title": "題逸少帖",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1673",
+  "match": "wen-0135",
   "overlap_best": 0.01,
   "overlap_union": 0.14
  },
@@ -11185,7 +11185,7 @@
   "title": "題遺教經",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2038",
+  "match": "wen-0667",
   "overlap_best": 0.05,
   "overlap_union": 0.16
  },
@@ -11293,7 +11293,7 @@
   "title": "題子敬書",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2145",
+  "match": "wen-2184",
   "overlap_best": 0.06,
   "overlap_union": 0.28
  },
@@ -11302,7 +11302,7 @@
   "title": "題衛夫人書",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0153",
+  "match": "wen-1619",
   "overlap_best": 0.04,
   "overlap_union": 0.07
  },
@@ -11329,7 +11329,7 @@
   "title": "題唐太宗帖",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2027",
+  "match": "wen-1525",
   "overlap_best": 0.09,
   "overlap_union": 0.09
  },
@@ -11401,7 +11401,7 @@
   "title": "跋衛夫人書",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1387",
+  "match": "wen-1629",
   "overlap_best": 0.05,
   "overlap_union": 0.11
  },
@@ -11437,7 +11437,7 @@
   "title": "題顏公書畫贊",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0151",
+  "match": "wen-0029",
   "overlap_best": 0.02,
   "overlap_union": 0.17
  },
@@ -11446,7 +11446,7 @@
   "title": "題魯公帖",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1540",
+  "match": "wen-1524",
   "overlap_best": 0.04,
   "overlap_union": 0.34
  },
@@ -11464,7 +11464,7 @@
   "title": "題魯公書草",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0381",
+  "match": "wen-2028",
   "overlap_best": 0.02,
   "overlap_union": 0.14
  },
@@ -11473,7 +11473,7 @@
   "title": "書張少公判狀",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0715",
+  "match": "wen-0036",
   "overlap_best": 0.01,
   "overlap_union": 0.15
  },
@@ -11491,7 +11491,7 @@
   "title": "跋懷素帖",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1647",
+  "match": "wen-1840",
   "overlap_best": 0.03,
   "overlap_union": 0.15
  },
@@ -11500,7 +11500,7 @@
   "title": "跋王荊公書",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1659",
+  "match": "wen-2018",
   "overlap_best": 0.03,
   "overlap_union": 0.15
  },
@@ -11509,7 +11509,7 @@
   "title": "跋胡霈然書匣後",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0200",
+  "match": "wen-1522",
   "overlap_best": 0.05,
   "overlap_union": 0.18
  },
@@ -11518,7 +11518,7 @@
   "title": "跋咸通湖州刺史牒",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2011",
+  "match": "wen-0360",
   "overlap_best": 0.11,
   "overlap_union": 0.33
  },
@@ -11527,7 +11527,7 @@
   "title": "書太宗皇帝急就章",
   "kind": "wen",
   "status": "新增",
-  "match": "shi-0185",
+  "match": "wen-1521",
   "overlap_best": 0.02,
   "overlap_union": 0.06
  },
@@ -11563,7 +11563,7 @@
   "title": "跋蔡君謨書海會寺記",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2026",
+  "match": "wen-1541",
   "overlap_best": 0.02,
   "overlap_union": 0.16
  },
@@ -11572,7 +11572,7 @@
   "title": "論君謨書",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2038",
+  "match": "wen-0667",
   "overlap_best": 0.04,
   "overlap_union": 0.15
  },
@@ -11590,7 +11590,7 @@
   "title": "跋君謨書賦",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0190",
+  "match": "wen-0340",
   "overlap_best": 0.03,
   "overlap_union": 0.28
  },
@@ -11608,7 +11608,7 @@
   "title": "題李十八凈因雜書",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1330",
+  "match": "wen-0184",
   "overlap_best": 0.03,
   "overlap_union": 0.12
  },
@@ -11617,7 +11617,7 @@
   "title": "跋董儲書二首（之一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0207",
+  "match": "wen-0411",
   "overlap_best": 0.06,
   "overlap_union": 0.19
  },
@@ -11653,7 +11653,7 @@
   "title": "論書",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1524",
+  "match": "wen-1540",
   "overlap_best": 0.01,
   "overlap_union": 0.1
  },
@@ -11662,7 +11662,7 @@
   "title": "題醉草",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1541",
+  "match": "wen-1525",
   "overlap_best": 0.12,
   "overlap_union": 0.24
  },
@@ -11671,7 +11671,7 @@
   "title": "題七月二十日帖",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0334",
+  "match": "wen-0360",
   "overlap_best": 0.07,
   "overlap_union": 0.17
  },
@@ -11689,7 +11689,7 @@
   "title": "跋杜祁公書",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1621",
+  "match": "wen-1289",
   "overlap_best": 0.03,
   "overlap_union": 0.13
  },
@@ -11707,7 +11707,7 @@
   "title": "跋歐陽文忠公書",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2038",
+  "match": "wen-0667",
   "overlap_best": 0.08,
   "overlap_union": 0.08
  },
@@ -11725,7 +11725,7 @@
   "title": "跋陳氏歐帖",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0701",
+  "match": "wen-0762",
   "overlap_best": 0.02,
   "overlap_union": 0.14
  },
@@ -11743,7 +11743,7 @@
   "title": "書章郇公寫遺教經",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0065",
+  "match": "wen-2010",
   "overlap_best": 0.05,
   "overlap_union": 0.16
  },
@@ -11779,7 +11779,7 @@
   "title": "雜評",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0392",
+  "match": "wen-0165",
   "overlap_best": 0.02,
   "overlap_union": 0.13
  },
@@ -11788,7 +11788,7 @@
   "title": "王文甫達軒評書",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0194",
+  "match": "wen-1527",
   "overlap_best": 0.03,
   "overlap_union": 0.17
  },
@@ -11797,7 +11797,7 @@
   "title": "書贈王文甫",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1028",
+  "match": "wen-0085",
   "overlap_best": 0.02,
   "overlap_union": 0.07
  },
@@ -11869,7 +11869,7 @@
   "title": "跋李康年篆心經後",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0334",
+  "match": "wen-2015",
   "overlap_best": 0.04,
   "overlap_union": 0.29
  },
@@ -11923,7 +11923,7 @@
   "title": "記與君謨論書",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2039",
+  "match": "wen-1651",
   "overlap_best": 0.03,
   "overlap_union": 0.11
  },
@@ -11959,7 +11959,7 @@
   "title": "跋秦少遊書",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0662",
+  "match": "wen-2013",
   "overlap_best": 0.04,
   "overlap_union": 0.22
  },
@@ -11977,7 +11977,7 @@
   "title": "跋魯直為王晉卿小書爾雅",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0721",
+  "match": "wen-1713",
   "overlap_best": 0.04,
   "overlap_union": 0.14
  },
@@ -11986,7 +11986,7 @@
   "title": "跋王晉卿所藏蓮華經經七卷如箸麤",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0644",
+  "match": "wen-1591",
   "overlap_best": 0.02,
   "overlap_union": 0.09
  },
@@ -11995,7 +11995,7 @@
   "title": "書杜介求字",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2025",
+  "match": "wen-0353",
   "overlap_best": 0.02,
   "overlap_union": 0.17
  },
@@ -12004,7 +12004,7 @@
   "title": "書贈宗人鎔",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2018",
+  "match": "wen-2027",
   "overlap_best": 0.03,
   "overlap_union": 0.26
  },
@@ -12040,7 +12040,7 @@
   "title": "跋焦千之帖後",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0317",
+  "match": "wen-2032",
   "overlap_best": 0.07,
   "overlap_union": 0.28
  },
@@ -12049,7 +12049,7 @@
   "title": "題劉景文所收歐陽公書",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0243",
+  "match": "wen-0321",
   "overlap_best": 0.07,
   "overlap_union": 0.32
  },
@@ -12067,7 +12067,7 @@
   "title": "跋劉景文歐公帖",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0189",
+  "match": "wen-0217",
   "overlap_best": 0.07,
   "overlap_union": 0.28
  },
@@ -12157,7 +12157,7 @@
   "title": "書天蓬咒",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1539",
+  "match": "wen-1112",
   "overlap_best": 0.04,
   "overlap_union": 0.17
  },
@@ -12202,7 +12202,7 @@
   "title": "書沈遼智靜大師影堂銘",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0356",
+  "match": "wen-0267",
   "overlap_best": 0.04,
   "overlap_union": 0.19
  },
@@ -12229,7 +12229,7 @@
   "title": "題鳳翔東院王畫壁",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2025",
+  "match": "wen-0111",
   "overlap_best": 0.03,
   "overlap_union": 0.13
  },
@@ -12256,7 +12256,7 @@
   "title": "書通叔篆",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0246",
+  "match": "wen-0200",
   "overlap_best": 0.02,
   "overlap_union": 0.13
  },
@@ -12265,7 +12265,7 @@
   "title": "書李將軍三騣馬圖",
   "kind": "wen",
   "status": "新增",
-  "match": "shi-0088",
+  "match": "wen-0652",
   "overlap_best": 0.01,
   "overlap_union": 0.04
  },
@@ -12274,7 +12274,7 @@
   "title": "題趙屼屏風與可竹",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0691",
+  "match": "wen-2465",
   "overlap_best": 0.03,
   "overlap_union": 0.22
  },
@@ -12283,7 +12283,7 @@
   "title": "跋蒲傳正燕公山水",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2127",
+  "match": "wen-1540",
   "overlap_best": 0.03,
   "overlap_union": 0.16
  },
@@ -12319,7 +12319,7 @@
   "title": "書黃筌畫雀",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1671",
+  "match": "wen-0215",
   "overlap_best": 0.04,
   "overlap_union": 0.12
  },
@@ -12328,7 +12328,7 @@
   "title": "書戴嵩畫牛",
   "kind": "wen",
   "status": "新增",
-  "match": "shi-1496",
+  "match": "shi-2535",
   "overlap_best": 0.02,
   "overlap_union": 0.11
  },
@@ -12346,7 +12346,7 @@
   "title": "跋艾宣畫",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1524",
+  "match": "wen-1479",
   "overlap_best": 0.02,
   "overlap_union": 0.16
  },
@@ -12391,7 +12391,7 @@
   "title": "又跋漢傑畫山二首（之一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2025",
+  "match": "wen-0650",
   "overlap_best": 0.05,
   "overlap_union": 0.17
  },
@@ -12400,7 +12400,7 @@
   "title": "又跋漢傑畫山二首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1781",
+  "match": "ci-0139",
   "overlap_best": 0.02,
   "overlap_union": 0.04
  },
@@ -12409,7 +12409,7 @@
   "title": "跋李伯時卜居圖",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0239",
+  "match": "wen-2039",
   "overlap_best": 0.02,
   "overlap_union": 0.1
  },
@@ -12427,7 +12427,7 @@
   "title": "跋盧鴻學士草堂圖",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2378",
+  "match": "wen-2365",
   "overlap_best": 0.08,
   "overlap_union": 0.14
  },
@@ -12445,7 +12445,7 @@
   "title": "跋摘瓜圖",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0239",
+  "match": "wen-0302",
   "overlap_best": 0.03,
   "overlap_union": 0.08
  },
@@ -12454,7 +12454,7 @@
   "title": "書唐名臣像",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0329",
+  "match": "wen-0154",
   "overlap_best": 0.05,
   "overlap_union": 0.24
  },
@@ -12499,7 +12499,7 @@
   "title": "跋醉道士圖（並章子厚跋）",
   "kind": "wen",
   "status": "新增",
-  "match": "ci-0355",
+  "match": "wen-1126",
   "overlap_best": 0.02,
   "overlap_union": 0.04
  },
@@ -12508,7 +12508,7 @@
   "title": "再跋",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2015",
+  "match": "wen-2361",
   "overlap_best": 0.04,
   "overlap_union": 0.17
  },
@@ -12517,7 +12517,7 @@
   "title": "書墨",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0164",
+  "match": "wen-0193",
   "overlap_best": 0.03,
   "overlap_union": 0.11
  },
@@ -12526,7 +12526,7 @@
   "title": "試墨",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0138",
+  "match": "wen-0194",
   "overlap_best": 0.02,
   "overlap_union": 0.02
  },
@@ -12535,9 +12535,9 @@
   "title": "書徂徠煤墨",
   "kind": "wen",
   "status": "新增",
-  "match": "shi-1256",
+  "match": "wen-0108",
   "overlap_best": 0.01,
-  "overlap_union": 0.09
+  "overlap_union": 0.1
  },
  {
   "n": 1514,
@@ -12553,7 +12553,7 @@
   "title": "記李方叔惠墨",
   "kind": "wen",
   "status": "新增",
-  "match": "shi-2317",
+  "match": "wen-0208",
   "overlap_best": 0.02,
   "overlap_union": 0.09
  },
@@ -12571,7 +12571,7 @@
   "title": "書張遇潘谷墨（寄王禹錫）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1540",
+  "match": "wen-0011",
   "overlap_best": 0.05,
   "overlap_union": 0.17
  },
@@ -12580,7 +12580,7 @@
   "title": "書龐安時見遺廷珪墨",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2028",
+  "match": "wen-2039",
   "overlap_best": 0.02,
   "overlap_union": 0.14
  },
@@ -12589,7 +12589,7 @@
   "title": "書呂行甫墨顛",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0296",
+  "match": "wen-0085",
   "overlap_best": 0.04,
   "overlap_union": 0.24
  },
@@ -12607,7 +12607,7 @@
   "title": "書李憲臣藏墨",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0033",
+  "match": "wen-0698",
   "overlap_best": 0.02,
   "overlap_union": 0.11
  },
@@ -12616,7 +12616,7 @@
   "title": "書石昌言愛墨",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2029",
+  "match": "wen-2023",
   "overlap_best": 0.05,
   "overlap_union": 0.2
  },
@@ -12634,7 +12634,7 @@
   "title": "書所造油煙墨",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1514",
+  "match": "wen-0992",
   "overlap_best": 0.02,
   "overlap_union": 0.06
  },
@@ -12643,7 +12643,7 @@
   "title": "書別造高麗墨",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0151",
+  "match": "wen-0201",
   "overlap_best": 0.03,
   "overlap_union": 0.14
  },
@@ -12760,7 +12760,7 @@
   "title": "試東野暉墨",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0184",
+  "match": "wen-1341",
   "overlap_best": 0.02,
   "overlap_union": 0.04
  },
@@ -12796,7 +12796,7 @@
   "title": "書海南墨",
   "kind": "wen",
   "status": "新增",
-  "match": "shi-0022",
+  "match": "wen-0940",
   "overlap_best": 0.03,
   "overlap_union": 0.1
  },
@@ -12814,7 +12814,7 @@
   "title": "書孫叔靜常和墨",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0801",
+  "match": "wen-1527",
   "overlap_best": 0.02,
   "overlap_union": 0.06
  },
@@ -12841,7 +12841,7 @@
   "title": "書六合麻紙",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0318",
+  "match": "wen-0660",
   "overlap_best": 0.03,
   "overlap_union": 0.15
  },
@@ -12904,7 +12904,7 @@
   "title": "記都下熟毫",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2037",
+  "match": "wen-1595",
   "overlap_best": 0.02,
   "overlap_union": 0.07
  },
@@ -12922,7 +12922,7 @@
   "title": "記歐公論把筆",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2038",
+  "match": "wen-2028",
   "overlap_best": 0.07,
   "overlap_union": 0.2
  },
@@ -12931,7 +12931,7 @@
   "title": "書諸葛散卓筆",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0224",
+  "match": "shi-1154",
   "overlap_best": 0.06,
   "overlap_union": 0.28
  },
@@ -12958,7 +12958,7 @@
   "title": "書黃魯直惠郎奇筆",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0666",
+  "match": "shi-1718",
   "overlap_best": 0.02,
   "overlap_union": 0.18
  },
@@ -13066,7 +13066,7 @@
   "title": "書名僧令休硯",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0321",
+  "match": "wen-0317",
   "overlap_best": 0.04,
   "overlap_union": 0.19
  },
@@ -13093,7 +13093,7 @@
   "title": "書汪少微硯",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1366",
+  "match": "wen-2485",
   "overlap_best": 0.02,
   "overlap_union": 0.06
  },
@@ -13102,7 +13102,7 @@
   "title": "書唐林夫惠硯",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1193",
+  "match": "wen-0134",
   "overlap_best": 0.01,
   "overlap_union": 0.11
  },
@@ -13147,7 +13147,7 @@
   "title": "書月石硯屏",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0826",
+  "match": "wen-0397",
   "overlap_best": 0.04,
   "overlap_union": 0.12
  },
@@ -13174,7 +13174,7 @@
   "title": "雜書琴事十首·家藏雷琴（贈陳季常）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0674",
+  "match": "wen-1698",
   "overlap_best": 0.02,
   "overlap_union": 0.1
  },
@@ -13210,7 +13210,7 @@
   "title": "雜書琴事十首·琴貴桐孫",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1526",
+  "match": "wen-0196",
   "overlap_best": 0.02,
   "overlap_union": 0.07
  },
@@ -13264,7 +13264,7 @@
   "title": "雜書琴曲十二首·子夜歌（贈陳季常）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2027",
+  "match": "wen-2096",
   "overlap_best": 0.03,
   "overlap_union": 0.06
  },
@@ -13300,7 +13300,7 @@
   "title": "雜書琴曲十二首·團扇歌",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1524",
+  "match": "wen-1525",
   "overlap_best": 0.03,
   "overlap_union": 0.09
  },
@@ -13327,7 +13327,7 @@
   "title": "雜書琴曲十二首·杯柈舞",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0214",
+  "match": "wen-0196",
   "overlap_best": 0.05,
   "overlap_union": 0.1
  },
@@ -13336,7 +13336,7 @@
   "title": "雜書琴曲十二首·公莫舞",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1640",
+  "match": "wen-0166",
   "overlap_best": 0.03,
   "overlap_union": 0.07
  },
@@ -13345,7 +13345,7 @@
   "title": "雜書琴曲十二首·公莫渡河",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0107",
+  "match": "wen-0663",
   "overlap_best": 0.06,
   "overlap_union": 0.06
  },
@@ -13399,7 +13399,7 @@
   "title": "書林道人論琴棋",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0360",
+  "match": "wen-0333",
   "overlap_best": 0.07,
   "overlap_union": 0.33
  },
@@ -13453,7 +13453,7 @@
   "title": "論漆",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0171",
+  "match": "wen-0169",
   "overlap_best": 0.04,
   "overlap_union": 0.09
  },
@@ -13462,7 +13462,7 @@
   "title": "題雲安下巖",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0075",
+  "match": "wen-0247",
   "overlap_best": 0.09,
   "overlap_union": 0.23
  },
@@ -13498,7 +13498,7 @@
   "title": "記遊定惠院",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1071",
+  "match": "wen-1170",
   "overlap_best": 0.01,
   "overlap_union": 0.09
  },
@@ -13525,7 +13525,7 @@
   "title": "書雪",
   "kind": "wen",
   "status": "新增",
-  "match": "shi-0988",
+  "match": "wen-0354",
   "overlap_best": 0.03,
   "overlap_union": 0.18
  },
@@ -13570,7 +13570,7 @@
   "title": "蓬萊閣記所見",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0028",
+  "match": "shi-1369",
   "overlap_best": 0.03,
   "overlap_union": 0.06
  },
@@ -13579,7 +13579,7 @@
   "title": "書魯直浴室題名後（並魯直題）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0431",
+  "match": "wen-0003",
   "overlap_best": 0.04,
   "overlap_union": 0.22
  },
@@ -13588,7 +13588,7 @@
   "title": "杭州題名二首（之一）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0310",
+  "match": "wen-0360",
   "overlap_best": 0.12,
   "overlap_union": 0.24
  },
@@ -13624,7 +13624,7 @@
   "title": "書贈王元直三首（之二）",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0322",
+  "match": "wen-0313",
   "overlap_best": 0.11,
   "overlap_union": 0.31
  },
@@ -13678,7 +13678,7 @@
   "title": "題壽聖寺",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2378",
+  "match": "wen-2011",
   "overlap_best": 0.08,
   "overlap_union": 0.31
  },
@@ -13705,7 +13705,7 @@
   "title": "記與舟師夜座",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0272",
+  "match": "wen-2019",
   "overlap_best": 0.04,
   "overlap_union": 0.31
  },
@@ -13714,7 +13714,7 @@
   "title": "題白水山",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0088",
+  "match": "wen-2011",
   "overlap_best": 0.05,
   "overlap_union": 0.17
  },
@@ -13750,7 +13750,7 @@
   "title": "書海南風土",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-2378",
+  "match": "wen-0360",
   "overlap_best": 0.02,
   "overlap_union": 0.25
  },
@@ -13777,7 +13777,7 @@
   "title": "書贈古氏",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-1407",
+  "match": "wen-0391",
   "overlap_best": 0.03,
   "overlap_union": 0.15
  },
@@ -13795,7 +13795,7 @@
   "title": "內制批答二首·賜劉昌祚免恩不許批答",
   "kind": "wen",
   "status": "新增",
-  "match": "wen-0130",
+  "match": "wen-2283",
   "overlap_best": 0.03,
   "overlap_union": 0.06
  },

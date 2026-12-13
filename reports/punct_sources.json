@@ -248,8 +248,8 @@
   "source": "記先夫人不殘烏鴉",
   "collection": "記先夫人不殘烏鴉",
   "match": null,
-  "title": "荀卿論",
-  "coverage": 0.152
+  "title": "論綱稍欠折利害狀",
+  "coverage": 0.17
  },
  {
   "source": "{{Header|title=東坡志林|times=北宋|author=蘇軾|notes=《東坡志林》五卷，宋蘇軾撰。陳振孫《書錄解題》載東坡《手澤》三卷，注曰今俗本大全集中所謂《志林》者也。今觀所載諸條，多自署年月者，又有署讀某書書此者，又有泛稱昨日今日不知何時者，蓋軾隨手所記，本非著作，亦無書名，其後人裒而錄之，命曰《手澤》，而刊軾集者不欲以父書目之，故題曰《志林》耳。中如張睢陽生猶罵賊，嚼齒穿齦，顏平原死不忘君，握拳穿掌四語，據《東坡外紀》，乃軾謫儋耳時，醉至姜秀才家，值姜外出，就其母索紙所書，今亦在卷中，自為一條，不復別贅一語，是亦蒐輯墨蹟之一證矣。此本五卷，較振孫所紀多二卷，蓋其卷帙亦皆後人所分，故多寡各隨其意也。 }}",
@@ -2698,15 +2698,15 @@
   "source": "禮論",
   "collection": "東坡全集·卷41",
   "match": null,
-  "title": "禮論",
-  "coverage": 0.1
+  "title": "書論",
+  "coverage": 0.099
  },
  {
   "source": "春秋論",
   "collection": "東坡全集·卷41",
   "match": null,
-  "title": "論閏月不告朔猶朝于廟",
-  "coverage": 0.055
+  "title": "論取郜大鼎于宋",
+  "coverage": 0.077
  },
  {
   "source": "中庸論上",
@@ -6366,8 +6366,8 @@
   "source": "上呂相公書",
   "collection": "東坡全集·卷75",
   "match": null,
-  "title": "司馬温公行狀",
-  "coverage": 0.256
+  "title": "碑二首",
+  "coverage": 0.372
  },
  {
   "source": "與章子厚書",
@@ -6443,8 +6443,8 @@
   "source": "論河北京東盜賊狀",
   "collection": "東坡全集·卷75",
   "match": null,
-  "title": "上王兵部書",
-  "coverage": 0.023
+  "title": "上韓樞宻書",
+  "coverage": 0.031
  },
  {
   "source": "上皇帝書",
@@ -8137,8 +8137,8 @@
   "source": "與人二首（之一）",
   "collection": "東坡全集·卷79",
   "match": null,
-  "title": "荅楊濟甫二首",
-  "coverage": 0.238
+  "title": "答楊君素",
+  "coverage": 0.762
  },
  {
   "source": "與人二首（之二）",
@@ -9964,8 +9964,8 @@
   "source": "與千之侄",
   "collection": "東坡全集·卷82",
   "match": null,
-  "title": "與王定國",
-  "coverage": 0.084
+  "title": "與知縣十首（又）",
+  "coverage": 0.067
  },
  {
   "source": "與楊君素二首（之一）",
@@ -10013,7 +10013,7 @@
   "source": "答李方叔三首（之一）",
   "collection": "東坡全集·卷82",
   "match": null,
-  "title": "荅王慶源二首",
+  "title": "與李端伯寳文三首",
   "coverage": 0.085
  },
  {
@@ -22185,8 +22185,8 @@
  {
   "source": "太皇太后皇太后皇太妃受冊奏告太廟並諸陵祝文",
   "collection": "東坡全集·卷114",
-  "match": "wen-2411",
-  "title": "集禧觀洪福殿等處罷散謝雨道塲疏文",
+  "match": "wen-2453",
+  "title": "太皇太后皇太后皇太妃受冊奏告太廟并諸陵祝文",
   "coverage": 1.0
  },
  {
@@ -23187,8 +23187,8 @@
   "source": "二月十六日與張李二君遊南溪醉後相與解衣濯足因詠韓公山石之篇慨然知其所以樂而忘其在數百年之外也次其韻",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "御試制科䇿",
-  "coverage": 0.143
+  "title": "上梅直講書",
+  "coverage": 0.107
  },
  {
   "source": "次韻和子由聞予善射",
@@ -23201,8 +23201,8 @@
   "source": "亡伯提刑郎中挽詩二首甲辰十二月八日鳳翔官舍書",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "張文定公墓誌銘",
-  "coverage": 0.263
+  "title": "上文侍中論𣙜鹽書",
+  "coverage": 0.15
  },
  {
   "source": "入館",
@@ -23313,8 +23313,8 @@
   "source": "題王維畫",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "潮州韓文公廟碑",
-  "coverage": 0.109
+  "title": "韓幹畫馬贊",
+  "coverage": 0.052
  },
  {
   "source": "和張均題峽山",
@@ -23495,8 +23495,8 @@
   "source": "贈青濰將謝承制",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "論古",
-  "coverage": 0.286
+  "title": "賜大遼賀興龍節人使雄州回程御筵口宣",
+  "coverage": 0.196
  },
  {
   "source": "黃州春日雜書四絕",
@@ -23656,7 +23656,7 @@
   "source": "待旦",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "議學校貢舉狀",
+  "title": "亭堂",
   "coverage": 0.05
  },
  {
@@ -23704,8 +23704,8 @@
  {
   "source": "夢中賦裙帶",
   "collection": "東坡全集·補遺",
-  "match": "wen-2015",
-  "title": "夢寐",
+  "match": "wen-1841",
+  "title": "裙靴銘",
   "coverage": 0.88
  },
  {
@@ -24055,7 +24055,7 @@
   "source": "潮中觀月",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "三槐堂銘",
+  "title": "與米元章九首（又）",
   "coverage": 0.143
  },
  {
@@ -24181,8 +24181,8 @@
   "source": "如夢令 (揩背)",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "論役法差雇利害起請畫一狀",
-  "coverage": 0.265
+  "title": "繳進應詔所論四事狀",
+  "coverage": 0.137
  },
  {
   "source": "如夢令（同前）",
@@ -24195,7 +24195,7 @@
   "source": "如夢令 (蘇軾)/如夢令 (有寄)",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與程天侔七首",
+  "title": "與蹇序辰四首（又）",
   "coverage": 0.073
  },
  {
@@ -24622,8 +24622,8 @@
   "source": "減字木蘭花（送東武令趙晦之）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與子明兄",
-  "coverage": 0.326
+  "title": "答曾舎人啓",
+  "coverage": 0.349
  },
  {
   "source": "減字木蘭花（送別）",
@@ -24993,7 +24993,7 @@
   "source": "好事近（湖上）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "中山松醪賦",
+  "title": "秦太虛題名記",
   "coverage": 0.133
  },
  {
@@ -25399,8 +25399,8 @@
   "source": "玉樓春（次歐公西湖韻）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "論河北京東盗賊狀",
-  "coverage": 0.214
+  "title": "乞增修弓箭社條約狀二首",
+  "coverage": 0.196
  },
  {
   "source": "玉樓春（次馬中玉韻）",
@@ -25574,7 +25574,7 @@
   "source": "鵲橋仙（七夕和蘇堅韻）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "清隱堂銘",
+  "title": "與王慶源三首（又）",
   "coverage": 0.125
  },
  {
@@ -25616,42 +25616,42 @@
   "source": "虞美人",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "論周穜擅議配享自劾劄子二首（又）",
+  "title": "碑二首",
   "coverage": 0.146
  },
  {
   "source": "虞美人",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "論周穜擅議配享自劾劄子二首（又）",
+  "title": "碑二首",
   "coverage": 0.146
  },
  {
   "source": "虞美人",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "論周穜擅議配享自劾劄子二首（又）",
+  "title": "碑二首",
   "coverage": 0.146
  },
  {
   "source": "虞美人",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "論周穜擅議配享自劾劄子二首（又）",
+  "title": "碑二首",
   "coverage": 0.146
  },
  {
   "source": "虞美人",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "論周穜擅議配享自劾劄子二首（又）",
+  "title": "碑二首",
   "coverage": 0.146
  },
  {
   "source": "虞美人",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "論周穜擅議配享自劾劄子二首（又）",
+  "title": "碑二首",
   "coverage": 0.146
  },
  {
@@ -26232,8 +26232,8 @@
   "source": "洞仙歌（冰肌玉骨）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "乞將合轉一官與李直方酬奬狀",
-  "coverage": 0.068
+  "title": "書狄武襄事",
+  "coverage": 0.091
  },
  {
   "source": "勸金船（和元素韻，自撰腔命名）",
@@ -26316,8 +26316,8 @@
   "source": "滿庭芳（三十三年今誰存者）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "上皇帝書",
-  "coverage": 0.131
+  "title": "論古",
+  "coverage": 0.164
  },
  {
   "source": "滿庭芳（三十三年漂流江海）",
@@ -26358,8 +26358,8 @@
   "source": "雨中花慢（今歲花時深院）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "司馬温公行狀",
-  "coverage": 0.081
+  "title": "故龍圖閣學士滕公墓誌銘",
+  "coverage": 0.133
  },
  {
   "source": "雨中花慢（邃院重簾何處）",
@@ -26407,8 +26407,8 @@
   "source": "念奴嬌（中秋）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "司馬温公行狀",
-  "coverage": 0.15
+  "title": "記游",
+  "coverage": 0.16
  },
  {
   "source": "水龍吟 (古來雲海茫茫)",
@@ -26421,14 +26421,14 @@
   "source": "水龍吟（楚山修竹如雲）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與趙徳麟二首（又）",
-  "coverage": 0.083
+  "title": "䇿别十一",
+  "coverage": 0.078
  },
  {
   "source": "水龍吟（次韻章質夫楊花詞）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "繳進應詔所論四事狀",
+  "title": "重請戒長老住石塔䟽",
   "coverage": 0.127
  },
  {
@@ -26470,7 +26470,7 @@
   "source": "永遇樂（明月如霜）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "官職",
+  "title": "與陳季常九首（又）",
   "coverage": 0.07
  },
  {
@@ -26505,8 +26505,8 @@
   "source": "賀新郎（乳燕飛華屋）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "亭堂",
-  "coverage": 0.067
+  "title": "乞增修弓箭社條約狀二首",
+  "coverage": 0.098
  },
  {
   "source": "稍遍（為米折腰）",
@@ -26582,15 +26582,15 @@
   "source": "傳一首·蔡使君傳",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "録單鍔吳中水利書",
-  "coverage": 0.106
+  "title": "上皇帝書",
+  "coverage": 0.118
  },
  {
   "source": "古樂制度",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "上皇帝書",
-  "coverage": 0.178
+  "title": "䇿别三",
+  "coverage": 0.145
  },
  {
   "source": "漢封功臣",
@@ -26603,15 +26603,15 @@
   "source": "復古",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "御試制科䇿",
-  "coverage": 0.193
+  "title": "䇿别十六",
+  "coverage": 0.316
  },
  {
   "source": "同天節進絹表",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "快哉此風賦",
-  "coverage": 0.39
+  "title": "辭免起居舍人第二狀",
+  "coverage": 0.244
  },
  {
   "source": "代普寧王賀冬表三首·太皇太后",
@@ -26632,7 +26632,7 @@
   "collection": "東坡全集·補遺",
   "match": null,
   "title": "皇太后",
-  "coverage": 0.181
+  "coverage": 0.759
  },
  {
   "source": "徐州賀改元表",
@@ -26715,8 +26715,8 @@
   "source": "啟八首·賀歐陽樞密啟（代大中公作）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "省試策問三首",
-  "coverage": 0.142
+  "title": "應制舉上兩制書",
+  "coverage": 0.151
  },
  {
   "source": "啟八首·杭州與莫提刑啟",
@@ -26764,8 +26764,8 @@
   "source": "與司馬溫公二首（之一）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "司馬温公行狀",
-  "coverage": 0.189
+  "title": "賀韓丞相啓",
+  "coverage": 0.203
  },
  {
   "source": "與司馬溫公二首（之二）",
@@ -26799,8 +26799,8 @@
   "source": "錄詩寄范純父",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "異事",
-  "coverage": 0.081
+  "title": "乞降度牒召人入中斛㪷出糶濟饑等狀",
+  "coverage": 0.048
  },
  {
   "source": "與蘇子容六首（之一）",
@@ -26820,15 +26820,15 @@
   "source": "與蘇子容六首（之三）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與司馬温公",
-  "coverage": 0.227
+  "title": "與滕達道二十四首（又）",
+  "coverage": 0.2
  },
  {
   "source": "與蘇子容六首（之四）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "答陳履常二首（又）",
-  "coverage": 0.397
+  "title": "與參寥",
+  "coverage": 0.143
  },
  {
   "source": "與蘇子容六首（之五）",
@@ -26855,8 +26855,8 @@
   "source": "與劉貢父四首（之二）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "答秦太虚書",
-  "coverage": 0.103
+  "title": "與姜唐佐秀才六首（又）",
+  "coverage": 0.112
  },
  {
   "source": "與劉貢父四首（之三）",
@@ -26897,8 +26897,8 @@
   "source": "與曾子宣十首（之四）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "答湖守刁景純二首",
-  "coverage": 0.221
+  "title": "與程正輔提刑二十四首（又）",
+  "coverage": 0.235
  },
  {
   "source": "與曾子宣十首（之五）",
@@ -26911,8 +26911,8 @@
   "source": "與曾子宣十首（之六）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "荅曽子宣三首（又）",
-  "coverage": 0.289
+  "title": "答水陸通長老五首（又）",
+  "coverage": 0.378
  },
  {
   "source": "與曾子宣十首（之七）",
@@ -26988,8 +26988,8 @@
   "source": "與滕達道四十五首（之一）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與程正輔提刑二十四首（又）",
-  "coverage": 0.3
+  "title": "與孫正孺二首",
+  "coverage": 0.357
  },
  {
   "source": "與滕達道四十五首（之二）",
@@ -27009,29 +27009,29 @@
   "source": "與滕達道四十五首（之四）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "上韓昭文",
-  "coverage": 0.27
+  "title": "答許狀元啓",
+  "coverage": 0.603
  },
  {
   "source": "與滕達道四十五首（之五）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與馮祖仁三首（又）",
-  "coverage": 0.325
+  "title": "宻州到任謝執政啓",
+  "coverage": 0.163
  },
  {
   "source": "與滕達道四十五首（之六）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "賜韓絳辭免恩命不允批答",
-  "coverage": 0.199
+  "title": "論積欠六事并乞檢㑹應詔四事一處行下狀",
+  "coverage": 0.301
  },
  {
   "source": "與滕達道四十五首（之七）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與朱康叔十七首（又）",
-  "coverage": 0.436
+  "title": "與孫子發二首",
+  "coverage": 0.487
  },
  {
   "source": "與滕達道四十五首（之八）",
@@ -27044,7 +27044,7 @@
   "source": "與滕達道四十五首（之九）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "異事",
+  "title": "問君子能補過",
   "coverage": 0.206
  },
  {
@@ -27058,8 +27058,8 @@
   "source": "與滕達道四十五首（之十一）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "上皇帝書",
-  "coverage": 0.228
+  "title": "答李端叔書一首",
+  "coverage": 0.174
  },
  {
   "source": "與滕達道四十五首（之十二）",
@@ -27149,8 +27149,8 @@
   "source": "與滕達道四十五首（之二十四）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "申三省起請開湖六條狀",
-  "coverage": 0.196
+  "title": "述災沴論賞罰及修河事繳進歐陽修議狀劄子",
+  "coverage": 0.144
  },
  {
   "source": "與滕達道四十五首（之二十五）",
@@ -27184,8 +27184,8 @@
   "source": "與滕達道四十五首（之二十九）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與陳季常九首（又）",
-  "coverage": 0.174
+  "title": "書論",
+  "coverage": 0.188
  },
  {
   "source": "與滕達道四十五首（之三十）",
@@ -27205,8 +27205,8 @@
   "source": "與滕達道四十五首（之三十二）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與李方叔書",
-  "coverage": 0.176
+  "title": "答秦太虚書",
+  "coverage": 0.232
  },
  {
   "source": "與滕達道四十五首（之三十三）",
@@ -27247,8 +27247,8 @@
   "source": "與滕達道四十五首（之三十八）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與范純父侍郎二首",
-  "coverage": 0.156
+  "title": "德威堂銘",
+  "coverage": 0.222
  },
  {
   "source": "與滕達道四十五首（之三十九）",
@@ -27289,22 +27289,22 @@
   "source": "與滕達道四十五首（之四十四）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "荅畢仲舉書",
-  "coverage": 0.097
+  "title": "與王庠書三首",
+  "coverage": 0.113
  },
  {
   "source": "與滕達道四十五首（之四十五）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "墓誌銘二首",
-  "coverage": 0.133
+  "title": "書孫元忠所書華嚴經後",
+  "coverage": 0.276
  },
  {
   "source": "與李公擇十一首（之一）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "昭靈侯廟碑",
-  "coverage": 0.13
+  "title": "論河北京東盗賊狀",
+  "coverage": 0.095
  },
  {
   "source": "與李公擇十一首（之二）",
@@ -27317,8 +27317,8 @@
   "source": "與李公擇十一首（之三）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "趙清獻公神道碑",
-  "coverage": 0.118
+  "title": "與傅維巖秘校四首（又）",
+  "coverage": 0.086
  },
  {
   "source": "與李公擇十一首（之四）",
@@ -27359,8 +27359,8 @@
   "source": "與李公擇十一首（之九）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "答范蜀公四首",
-  "coverage": 0.083
+  "title": "擬進士對御試䇿",
+  "coverage": 0.306
  },
  {
   "source": "與李公擇十一首（之十）",
@@ -27380,8 +27380,8 @@
   "source": "與錢穆父五十七首（之一）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "答賈耘老四首",
-  "coverage": 0.32
+  "title": "與陳𫝊道五首",
+  "coverage": 0.3
  },
  {
   "source": "與錢穆父五十七首（之二）",
@@ -27401,8 +27401,8 @@
   "source": "與錢穆父五十七首（之四）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與人三首（又）",
-  "coverage": 0.517
+  "title": "與人",
+  "coverage": 0.552
  },
  {
   "source": "與錢穆父五十七首（之五）",
@@ -27415,8 +27415,8 @@
   "source": "與錢穆父五十七首（之六）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與章子厚書",
-  "coverage": 0.243
+  "title": "與李公擇",
+  "coverage": 0.216
  },
  {
   "source": "與錢穆父五十七首（之七）",
@@ -27457,8 +27457,8 @@
   "source": "與錢穆父五十七首（之十二）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "答吕元鈞三首（又）",
-  "coverage": 0.135
+  "title": "御試制科䇿",
+  "coverage": 0.216
  },
  {
   "source": "與錢穆父五十七首（之十三）",
@@ -27471,8 +27471,8 @@
   "source": "與錢穆父五十七首（之十四）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與程正輔提刑二十四首（又）",
-  "coverage": 0.733
+  "title": "答陸道士書",
+  "coverage": 0.2
  },
  {
   "source": "與錢穆父五十七首（之十五）",
@@ -27492,8 +27492,8 @@
   "source": "與錢穆父五十七首（之十七）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與楊濟甫",
-  "coverage": 0.148
+  "title": "荅張文潛書",
+  "coverage": 0.156
  },
  {
   "source": "與錢穆父五十七首（之十八）",
@@ -27506,8 +27506,8 @@
   "source": "與錢穆父五十七首（之二九）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與林天和長官二十三首（又）",
-  "coverage": 0.239
+  "title": "與胡深夫五首",
+  "coverage": 0.261
  },
  {
   "source": "與錢穆父五十七首（之二十）",
@@ -27555,8 +27555,8 @@
   "source": "與錢穆父五十七首（之二十六）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與參寥",
-  "coverage": 0.245
+  "title": "與聖用弟三首",
+  "coverage": 0.163
  },
  {
   "source": "與錢穆父五十七首（之二十七）",
@@ -27576,8 +27576,8 @@
   "source": "與錢穆父五十七首（之二十九）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與李端伯寳文三首（又）",
-  "coverage": 0.164
+  "title": "論積欠六事并乞檢㑹應詔四事一處行下狀",
+  "coverage": 0.273
  },
  {
   "source": "與錢穆父五十七首（之三十）",
@@ -27604,15 +27604,15 @@
   "source": "與錢穆父五十七首（之三十三）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與章子厚書",
-  "coverage": 0.169
+  "title": "與范蜀公六首（又）",
+  "coverage": 0.185
  },
  {
   "source": "與錢穆父五十七首（之三十四）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與陳𫝊道五首",
-  "coverage": 0.257
+  "title": "與朱康叔十七首（又）",
+  "coverage": 0.351
  },
  {
   "source": "與錢穆父五十七首（之三十五）",
@@ -27625,8 +27625,8 @@
   "source": "與錢穆父五十七首（之三十六）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與滕達道二十四首（又）",
-  "coverage": 0.222
+  "title": "與王敏仲八首（又）",
+  "coverage": 0.244
  },
  {
   "source": "與錢穆父五十七首（之三十七）",
@@ -27695,8 +27695,8 @@
   "source": "與錢穆父五十七首（之四十六）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "䇿别五",
-  "coverage": 0.305
+  "title": "與林天和長官二十三首（又）",
+  "coverage": 0.186
  },
  {
   "source": "與錢穆父五十七首（之四十七）",
@@ -27751,8 +27751,8 @@
   "source": "與錢穆父五十七首（之五十四）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "雜䇿五首",
-  "coverage": 0.145
+  "title": "思治論",
+  "coverage": 0.181
  },
  {
   "source": "與錢穆父五十七首（之五十五）",
@@ -27772,8 +27772,8 @@
   "source": "與錢穆父五十七首（之五十七）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與滕達道二十四首（又）",
-  "coverage": 0.15
+  "title": "與謝民師推官書",
+  "coverage": 0.22
  },
  {
   "source": "與王定國三十五首（之一）",
@@ -27786,8 +27786,8 @@
   "source": "與王定國三十五首（之二）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "祭張文定公文三首",
-  "coverage": 0.133
+  "title": "上皇帝書",
+  "coverage": 0.19
  },
  {
   "source": "與王定國三十五首（之三）",
@@ -27800,8 +27800,8 @@
   "source": "與王定國三十五首（之四）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與參寥",
-  "coverage": 0.154
+  "title": "答范景山書",
+  "coverage": 0.195
  },
  {
   "source": "與王定國三十五首（之五）",
@@ -27821,15 +27821,15 @@
   "source": "與王定國三十五首（之七）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "書六一居士傳後",
-  "coverage": 0.106
+  "title": "釋道",
+  "coverage": 0.125
  },
  {
   "source": "與王定國三十五首（之八）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "答孫志康書",
-  "coverage": 0.111
+  "title": "答蘇伯固三首（又）",
+  "coverage": 0.126
  },
  {
   "source": "與王定國三十五首（之九）",
@@ -27842,8 +27842,8 @@
   "source": "與王定國三十五首（之十）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "司馬温公行狀",
-  "coverage": 0.417
+  "title": "與廣西憲曹司勲五首（又）",
+  "coverage": 0.278
  },
  {
   "source": "與王定國三十五首（之十一）",
@@ -27926,15 +27926,15 @@
   "source": "與王定國三十五首（之二十二）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與李方叔書",
-  "coverage": 0.221
+  "title": "與李之儀五首（又）",
+  "coverage": 0.136
  },
  {
   "source": "與王定國三十五首（之二十三）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "答宋寺丞書",
-  "coverage": 0.187
+  "title": "墨寳堂記",
+  "coverage": 0.178
  },
  {
   "source": "與王定國三十五首（之二十四）",
@@ -28003,8 +28003,8 @@
   "source": "與王定國三十五首（之三十三）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "荅漢卿",
-  "coverage": 0.293
+  "title": "與范夣得八首（又）",
+  "coverage": 0.341
  },
  {
   "source": "與王定國三十五首（之三十四）",
@@ -28038,15 +28038,15 @@
   "source": "答秦太虛五首（之二）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "諸葛亮論",
-  "coverage": 0.227
+  "title": "䇿斷上",
+  "coverage": 0.159
  },
  {
   "source": "答秦太虛五首（之三）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與范夣得八首（又）",
-  "coverage": 0.164
+  "title": "與劉宜翁書",
+  "coverage": 0.179
  },
  {
   "source": "答秦太虛五首（之四）",
@@ -28087,8 +28087,8 @@
   "source": "答張文潛四首（之四）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "奏浙西災傷第一狀",
-  "coverage": 0.383
+  "title": "與王庠書三首（又）",
+  "coverage": 0.284
  },
  {
   "source": "答李端叔二首（之一）",
@@ -28136,22 +28136,22 @@
   "source": "與趙德麟八首（之五）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與滕達道二十四首（又）",
-  "coverage": 0.105
+  "title": "與劉宜翁書",
+  "coverage": 0.079
  },
  {
   "source": "與趙德麟八首（之六）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "異事",
-  "coverage": 0.177
+  "title": "論積欠六事并乞檢㑹應詔四事一處行下狀",
+  "coverage": 0.163
  },
  {
   "source": "與趙德麟八首（之七）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "宻州通判㕔題名記",
-  "coverage": 0.176
+  "title": "與廣西憲曹司勲五首（又）",
+  "coverage": 0.135
  },
  {
   "source": "與趙德麟八首（之八）",
@@ -28185,8 +28185,8 @@
   "source": "與陳伯修五首（之四）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與程懿叔二首",
-  "coverage": 0.119
+  "title": "與廣西憲曹司勲五首（又）",
+  "coverage": 0.289
  },
  {
   "source": "與陳伯修五首（之五）",
@@ -28199,22 +28199,22 @@
   "source": "與張嘉父六首（之一）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與李方叔四首",
+  "title": "與范夣得八首",
   "coverage": 0.314
  },
  {
   "source": "與張嘉父六首（之二）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "論古",
-  "coverage": 0.19
+  "title": "再上皇帝書",
+  "coverage": 0.267
  },
  {
   "source": "與張嘉父六首（之三）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "上皇帝書",
-  "coverage": 0.317
+  "title": "徐州謝奬諭表",
+  "coverage": 0.524
  },
  {
   "source": "與張嘉父六首（之四）",
@@ -28227,8 +28227,8 @@
   "source": "與張嘉父六首（之五）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "上皇帝書",
-  "coverage": 0.35
+  "title": "張文定公墓誌銘",
+  "coverage": 0.267
  },
  {
   "source": "與張嘉父六首（之六）",
@@ -28262,29 +28262,29 @@
   "source": "答李方叔三首（之一）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "仁宗皇帝御飛白記",
-  "coverage": 0.268
+  "title": "與宋漢傑二首",
+  "coverage": 0.31
  },
  {
   "source": "答李方叔三首（之二）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與蒲城之六首",
-  "coverage": 0.22
+  "title": "答秦太虚書",
+  "coverage": 0.15
  },
  {
   "source": "答李方叔三首（之三）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "技術",
-  "coverage": 0.374
+  "title": "思治論",
+  "coverage": 0.22
  },
  {
   "source": "與劉壯輿六首（之一）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與張朝請五首（又）",
-  "coverage": 0.27
+  "title": "與錢志仲三首",
+  "coverage": 0.243
  },
  {
   "source": "與劉壯輿六首（之二）",
@@ -28339,8 +28339,8 @@
   "source": "與程正輔四十七首（之三）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與范元長八首（又）",
-  "coverage": 0.066
+  "title": "論古",
+  "coverage": 0.151
  },
  {
   "source": "與程正輔四十七首（之四）",
@@ -28381,8 +28381,8 @@
   "source": "與程正輔四十七首（之九）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與人三首（又）",
-  "coverage": 0.208
+  "title": "答范景山書",
+  "coverage": 0.221
  },
  {
   "source": "與程正輔四十七首（之十）",
@@ -28451,8 +28451,8 @@
   "source": "與程正輔四十七首（之十九）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "荅龜山長老四首（又）",
-  "coverage": 0.292
+  "title": "答李昭玘",
+  "coverage": 0.281
  },
  {
   "source": "與程正輔四十七首（之二十）",
@@ -28500,8 +28500,8 @@
   "source": "與程正輔四十七首（之二十六）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與劉宜翁書",
-  "coverage": 0.387
+  "title": "與林天和長官二十三首（又）",
+  "coverage": 0.258
  },
  {
   "source": "與程正輔四十七首（之二十七）",
@@ -28549,8 +28549,8 @@
   "source": "與程正輔四十七首（之三十三）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "藥誦",
-  "coverage": 0.121
+  "title": "司馬温公行狀",
+  "coverage": 0.142
  },
  {
   "source": "與程正輔四十七首（之三十四）",
@@ -28626,7 +28626,7 @@
   "source": "與程正輔四十七首（之四十四）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "御試制科䇿",
+  "title": "論古",
   "coverage": 0.257
  },
  {
@@ -28640,15 +28640,15 @@
   "source": "與程正輔四十七首（之四十六）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與蒲城之六首",
-  "coverage": 0.357
+  "title": "與知縣十首（又）",
+  "coverage": 0.333
  },
  {
   "source": "與程正輔四十七首（之四十七）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "答參寥三首",
-  "coverage": 0.153
+  "title": "與姜唐佐秀才六首",
+  "coverage": 0.356
  },
  {
   "source": "與馮祖仁三首（之一）",
@@ -28675,8 +28675,8 @@
   "source": "與章質夫三首（之一）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "答李方叔六首（又）",
-  "coverage": 0.087
+  "title": "與陳季常",
+  "coverage": 0.093
  },
  {
   "source": "與章質夫三首（之二）",
@@ -28689,15 +28689,15 @@
   "source": "與章質夫三首（之三）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "答秦太虚書",
-  "coverage": 0.224
+  "title": "荅徐得之二首",
+  "coverage": 0.122
  },
  {
   "source": "與章子厚二首（之一）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "蓋公堂記",
-  "coverage": 0.172
+  "title": "技術",
+  "coverage": 0.226
  },
  {
   "source": "與章子厚二首（之二）",
@@ -28773,15 +28773,15 @@
   "source": "與章子平十五首（之十）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "乞賜度牒糴斛㪷準備賑濟淮浙流民狀",
-  "coverage": 0.267
+  "title": "登州召還議水軍狀",
+  "coverage": 0.167
  },
  {
   "source": "與章子平十五首（之十一）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與姜唐佐秀才六首（又）",
-  "coverage": 0.214
+  "title": "答君瑞殿直",
+  "coverage": 0.25
  },
  {
   "source": "與章子平十五首（之十二）",
@@ -28843,15 +28843,15 @@
   "source": "與張君子五首（之三）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "上韓魏公論塲務書",
-  "coverage": 0.164
+  "title": "與歐陽晦夫",
+  "coverage": 0.102
  },
  {
   "source": "與張君子五首（之四）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與滕達道二十四首（又）",
-  "coverage": 0.164
+  "title": "杭州召還乞郡狀",
+  "coverage": 0.279
  },
  {
   "source": "與張君子五首（之五）",
@@ -28892,8 +28892,8 @@
   "source": "與林子中五首（之四）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "䇿别十三",
-  "coverage": 0.215
+  "title": "修養",
+  "coverage": 0.116
  },
  {
   "source": "與林子中五首（之五）",
@@ -28976,15 +28976,15 @@
   "source": "與王敏仲五首（之一）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "答湖守刁景純二首",
-  "coverage": 0.26
+  "title": "與張朝請五首（又）",
+  "coverage": 0.28
  },
  {
   "source": "與王敏仲五首（之二）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "張文定公墓誌銘",
-  "coverage": 0.194
+  "title": "御試制科䇿",
+  "coverage": 0.273
  },
  {
   "source": "與王敏仲五首（之三）",
@@ -28997,8 +28997,8 @@
   "source": "與王敏仲五首（之四）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與參寥",
-  "coverage": 0.078
+  "title": "乞賜州學書板狀",
+  "coverage": 0.097
  },
  {
   "source": "與王敏仲五首（之五）",
@@ -29011,8 +29011,8 @@
   "source": "與陳大夫八首（之一）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與林天和長官二十三首（又）",
-  "coverage": 0.114
+  "title": "答李方叔六首（又）",
+  "coverage": 0.19
  },
  {
   "source": "與陳大夫八首（之二）",
@@ -29032,8 +29032,8 @@
   "source": "與陳大夫八首（之四）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "答孔毅夫二首",
-  "coverage": 0.231
+  "title": "張文定公墓誌銘",
+  "coverage": 0.165
  },
  {
   "source": "與陳大夫八首（之五）",
@@ -29179,8 +29179,8 @@
   "source": "與蔡朝奉二首（之二）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "司馬温公行狀",
-  "coverage": 0.326
+  "title": "答秦太虚書",
+  "coverage": 0.236
  },
  {
   "source": "與知監宣義",
@@ -29228,15 +29228,15 @@
   "source": "與徐得之三首（之一）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "朝辭赴定州論事狀",
-  "coverage": 0.236
+  "title": "御試制科䇿",
+  "coverage": 0.202
  },
  {
   "source": "與徐得之三首（之二）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與楊元素八首（又）",
-  "coverage": 0.115
+  "title": "司馬温公行狀",
+  "coverage": 0.255
  },
  {
   "source": "與徐得之三首（之三）",
@@ -29249,15 +29249,15 @@
   "source": "與李通叔二首（之一）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "答劉沔都曹書",
-  "coverage": 0.179
+  "title": "答李端叔書一首",
+  "coverage": 0.194
  },
  {
   "source": "與李通叔二首（之二）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與鮮于子駿三首",
-  "coverage": 0.344
+  "title": "與朱康叔十七首",
+  "coverage": 0.426
  },
  {
   "source": "與徐仲車",
@@ -29291,15 +29291,15 @@
   "source": "與文叔先輩二首（之二）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與謝民師推官書",
-  "coverage": 0.246
+  "title": "與張朝請五首",
+  "coverage": 0.185
  },
  {
   "source": "與李先輩",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "荅曽子宣三首（又）",
-  "coverage": 0.158
+  "title": "答晁叔美二首（又）",
+  "coverage": 0.193
  },
  {
   "source": "與徐十二",
@@ -29333,15 +29333,15 @@
   "source": "與翟東玉",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與程正輔提刑二十四首（又）",
-  "coverage": 0.068
+  "title": "再上皇帝書",
+  "coverage": 0.117
  },
  {
   "source": "與杭守",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "擬進士對御試䇿",
-  "coverage": 0.278
+  "title": "司馬温公神道碑",
+  "coverage": 0.148
  },
  {
   "source": "與傅質",
@@ -29361,8 +29361,8 @@
   "source": "與吳君采二首（之二）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "張文定公墓誌銘",
-  "coverage": 0.28
+  "title": "應詔論四事狀",
+  "coverage": 0.5
  },
  {
   "source": "與高夢得",
@@ -29396,8 +29396,8 @@
   "source": "與歐陽知晦四首（之四）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "賜韓絳辭免恩命不允批答",
-  "coverage": 0.424
+  "title": "劉庠贈太中大夫",
+  "coverage": 0.303
  },
  {
   "source": "與歐陽元老",
@@ -29417,8 +29417,8 @@
   "source": "與俞奉議",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "除皇伯祖宗晟特起復制",
-  "coverage": 0.131
+  "title": "與朱康叔十七首（又）",
+  "coverage": 0.119
  },
  {
   "source": "與杜孟堅三首（之一）",
@@ -29438,8 +29438,8 @@
   "source": "與杜孟堅三首（之三）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "上皇帝書",
-  "coverage": 0.351
+  "title": "吳安持知蘇州劉珵知滑州",
+  "coverage": 0.189
  },
  {
   "source": "與巖老",
@@ -29495,7 +29495,7 @@
   "collection": "東坡全集·補遺",
   "match": null,
   "title": "與林天和長官二十三首（又）",
-  "coverage": 0.452
+  "coverage": 0.286
  },
  {
   "source": "與李亮工六首（之四）",
@@ -29578,7 +29578,7 @@
   "source": "與莊希仲四首（之三）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與章子厚書",
+  "title": "與王敏仲八首（又）",
   "coverage": 0.339
  },
  {
@@ -29599,50 +29599,50 @@
   "source": "與米元章十九首（之二）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "答李康年書",
-  "coverage": 0.149
+  "title": "論役法差雇利害起請畫一狀",
+  "coverage": 0.164
  },
  {
   "source": "與米元章十九首（之三）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "議學校貢舉狀",
-  "coverage": 0.321
+  "title": "碑二首",
+  "coverage": 0.464
  },
  {
   "source": "與米元章十九首（之四）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與程正輔提刑二十四首（又）",
-  "coverage": 0.137
+  "title": "答秦太虚書",
+  "coverage": 0.192
  },
  {
   "source": "與米元章十九首（之五）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "司馬温公行狀",
-  "coverage": 0.4
+  "title": "與蹇序辰四首（又）",
+  "coverage": 0.367
  },
  {
   "source": "與米元章十九首（之六）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "答王慶源",
-  "coverage": 0.2
+  "title": "命分",
+  "coverage": 0.244
  },
  {
   "source": "與米元章十九首（之七）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與程正輔提刑二十四首（又）",
-  "coverage": 0.235
+  "title": "答南華明老三首（又）",
+  "coverage": 0.618
  },
  {
   "source": "與米元章十九首（之八）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "答程彛仲二首",
-  "coverage": 0.222
+  "title": "與章子厚書",
+  "coverage": 0.267
  },
  {
   "source": "與米元章十九首（之九）",
@@ -29662,8 +29662,8 @@
   "source": "與米元章十九首（之十一）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與廣西憲曹司勲五首（又）",
-  "coverage": 0.397
+  "title": "荅畢仲舉書",
+  "coverage": 0.379
  },
  {
   "source": "與米元章十九首（之十二）",
@@ -29676,8 +29676,8 @@
   "source": "與米元章十九首（之十三）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與林天和長官二十三首（又）",
-  "coverage": 0.357
+  "title": "答蘇伯固三首",
+  "coverage": 0.381
  },
  {
   "source": "與米元章十九首（之十四）",
@@ -29711,7 +29711,7 @@
   "source": "與米元章十九首（之十八）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與范純夫四首（又）",
+  "title": "荅張文潛書",
   "coverage": 0.35
  },
  {
@@ -29733,7 +29733,7 @@
   "collection": "東坡全集·補遺",
   "match": null,
   "title": "與王庠書三首（又）",
-  "coverage": 0.192
+  "coverage": 0.115
  },
  {
   "source": "與子由弟四首（之一）",
@@ -29760,8 +29760,8 @@
   "source": "與子由弟四首（之四）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "上皇帝書",
-  "coverage": 0.189
+  "title": "與王定國書",
+  "coverage": 0.15
  },
  {
   "source": "徐州與人",
@@ -29781,8 +29781,8 @@
   "source": "與鄧安道四首（之一）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與鄭靖老二首",
-  "coverage": 0.341
+  "title": "與李無悔",
+  "coverage": 0.386
  },
  {
   "source": "與鄧安道四首（之二）",
@@ -29802,8 +29802,8 @@
   "source": "與鄧安道四首（之四）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與林天和長官二十三首（又）",
-  "coverage": 0.265
+  "title": "司馬温公行狀",
+  "coverage": 0.231
  },
  {
   "source": "與何德順二首（之一）",
@@ -29823,8 +29823,8 @@
   "source": "與辯才禪師二首（之一）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與廣西憲曹司勲五首（又）",
-  "coverage": 0.115
+  "title": "與滕達道二十四首（又）",
+  "coverage": 0.164
  },
  {
   "source": "與辯才禪師二首（之二）",
@@ -29879,21 +29879,21 @@
   "source": "與參寥子十一首（之七）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與王庠書三首",
-  "coverage": 0.122
+  "title": "與子由二首",
+  "coverage": 0.145
  },
  {
   "source": "與參寥子十一首（之八）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "荅李廌書",
+  "title": "與王庠書三首（又）",
   "coverage": 0.216
  },
  {
   "source": "與參寥子十一首（之九）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "奏浙西災傷第一狀",
+  "title": "與陳𫝊道五首",
   "coverage": 0.205
  },
  {
@@ -29949,8 +29949,8 @@
   "source": "與南華辯老九首（之六）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與朱康叔十七首（又）",
-  "coverage": 0.174
+  "title": "與林天和長官二十三首（又）",
+  "coverage": 0.246
  },
  {
   "source": "與南華辯老九首（之七）",
@@ -29984,8 +29984,8 @@
   "source": "與水陸通長老四首（之二）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與趙徳麟二首（又）",
-  "coverage": 0.186
+  "title": "技術",
+  "coverage": 0.163
  },
  {
   "source": "與水陸通長老四首（之三）",
@@ -29998,7 +29998,7 @@
   "source": "與水陸通長老四首（之四）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "李太白碑隂記",
+  "title": "與程正輔提刑二十四首（又）",
   "coverage": 0.087
  },
  {
@@ -30026,15 +30026,15 @@
   "source": "與圓通禪師二首（之一）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "張文定公墓誌銘",
-  "coverage": 0.312
+  "title": "與潘彦明二首",
+  "coverage": 0.375
  },
  {
   "source": "與圓通禪師二首（之二）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "答李琮書",
-  "coverage": 0.257
+  "title": "答水陸通長老五首",
+  "coverage": 0.229
  },
  {
   "source": "與祖印禪師",
@@ -30068,8 +30068,8 @@
   "source": "與泉老",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "邵茂誠詩集敘",
-  "coverage": 0.082
+  "title": "䇿略五",
+  "coverage": 0.104
  },
  {
   "source": "舍幡帖",
@@ -30089,8 +30089,8 @@
   "source": "與文玉十二帖（之一）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "答任徳翁",
-  "coverage": 0.265
+  "title": "荅呉秀才",
+  "coverage": 0.235
  },
  {
   "source": "與文玉十二帖（之二）",
@@ -30138,8 +30138,8 @@
   "source": "與文玉十二帖（之八）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與程正輔提刑二十四首（又）",
-  "coverage": 0.244
+  "title": "答龎安常二首",
+  "coverage": 0.279
  },
  {
   "source": "與文玉十二帖（之九）",
@@ -30173,8 +30173,8 @@
   "source": "與滕興公三首（之一）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與王定國書",
-  "coverage": 0.41
+  "title": "與蔡景繁十四首",
+  "coverage": 0.181
  },
  {
   "source": "與滕興公三首（之二）",
@@ -30187,7 +30187,7 @@
   "source": "與滕興公三首（之三）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "上皇帝書",
+  "title": "乞嵗運額斛以到京定殿最狀",
   "coverage": 0.185
  },
  {
@@ -30201,22 +30201,22 @@
   "source": "與曾子開",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "答李方叔六首（又）",
-  "coverage": 0.16
+  "title": "與景倩",
+  "coverage": 0.24
  },
  {
   "source": "謝唐林夫",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與趙徳麟二首",
-  "coverage": 0.34
+  "title": "與廣西憲曹司勲五首（又）",
+  "coverage": 0.319
  },
  {
   "source": "祭劉原父文",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "大臣論下",
-  "coverage": 0.086
+  "title": "田表聖奏議敘",
+  "coverage": 0.109
  },
  {
   "source": "祭韓獻肅公文",
@@ -30257,8 +30257,8 @@
   "source": "祭古冢文",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "人物",
-  "coverage": 0.098
+  "title": "論積欠六事并乞檢㑹應詔四事一處行下狀",
+  "coverage": 0.084
  },
  {
   "source": "乃言底可績",
@@ -30306,8 +30306,8 @@
   "source": "惟聖罔念作狂惟狂克念作聖",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "揚雄論",
-  "coverage": 0.191
+  "title": "御試制科䇿",
+  "coverage": 0.194
  },
  {
   "source": "庶言同則繹",
@@ -30390,8 +30390,8 @@
   "source": "書淵明孟府君傳後",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "司馬温公行狀",
-  "coverage": 0.306
+  "title": "䇿别二",
+  "coverage": 0.226
  },
  {
   "source": "書南史盧度傳",
@@ -30425,8 +30425,8 @@
   "source": "記歐陽論退之文",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "乞詔邊吏無進取及論果莊事宜劄子",
-  "coverage": 0.196
+  "title": "興國寺浴室院六祖畫贊",
+  "coverage": 0.276
  },
  {
   "source": "跋嵇叔夜養生論後",
@@ -30460,8 +30460,8 @@
   "source": "跋赤溪山主頌",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "書楞伽經後",
-  "coverage": 0.173
+  "title": "䇿别六",
+  "coverage": 0.274
  },
  {
   "source": "書子由超然臺賦後",
@@ -30509,15 +30509,15 @@
   "source": "書珠子法後",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "李氏山房藏書記",
-  "coverage": 0.4
+  "title": "葉嘉傳",
+  "coverage": 0.367
  },
  {
   "source": "書拉雜變",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "故龍圖閣學士滕公墓誌銘",
-  "coverage": 0.269
+  "title": "異事",
+  "coverage": 0.308
  },
  {
   "source": "書溫公誌文異壙之語",
@@ -30530,8 +30530,8 @@
   "source": "跋張希甫墓誌後",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "異事",
-  "coverage": 0.14
+  "title": "答李琮書",
+  "coverage": 0.156
  },
  {
   "source": "書四戒",
@@ -30572,8 +30572,8 @@
   "source": "跋柳閎楞嚴經後",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "碑二首",
-  "coverage": 0.247
+  "title": "論古",
+  "coverage": 0.213
  },
  {
   "source": "跋張益孺清凈經後",
@@ -30593,8 +30593,8 @@
   "source": "書黃道輔品茶要錄後",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "書論",
-  "coverage": 0.156
+  "title": "上曾丞相書",
+  "coverage": 0.147
  },
  {
   "source": "書咒語贈王君",
@@ -30628,8 +30628,8 @@
   "source": "跋魯直李氏傳",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "釋道",
-  "coverage": 0.32
+  "title": "擬作二首",
+  "coverage": 0.18
  },
  {
   "source": "跋進士題目後",
@@ -30649,8 +30649,8 @@
   "source": "書破地獄偈",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "奏浙西災傷第一狀",
-  "coverage": 0.163
+  "title": "地獄變相偈",
+  "coverage": 0.151
  },
  {
   "source": "記佛語",
@@ -30663,8 +30663,8 @@
   "source": "跋劉咸臨墓誌",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "論古",
-  "coverage": 0.203
+  "title": "司馬温公行狀",
+  "coverage": 0.442
  },
  {
   "source": "書松醪賦後",
@@ -30698,8 +30698,8 @@
   "source": "跋張廣州書",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "賜韓絳辭免恩命不允批答",
-  "coverage": 0.13
+  "title": "釋道",
+  "coverage": 0.141
  },
  {
   "source": "題所作書易傳論語說",
@@ -30747,15 +30747,15 @@
   "source": "書蘇李詩後",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "王者不治夷狄論",
-  "coverage": 0.189
+  "title": "管仲論",
+  "coverage": 0.2
  },
  {
   "source": "書雞鳴歌",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "論古",
-  "coverage": 0.15
+  "title": "技術",
+  "coverage": 0.144
  },
  {
   "source": "記陽關第四聲",
@@ -30789,8 +30789,8 @@
   "source": "書淵明羲農去我久詩",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "擬作二首",
-  "coverage": 0.254
+  "title": "答程全父推官六首（又）",
+  "coverage": 0.136
  },
  {
   "source": "題淵明詩二首（之一）",
@@ -30803,15 +30803,15 @@
   "source": "題淵明詩二首（之二）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "上皇帝書",
-  "coverage": 0.264
+  "title": "上富丞相書",
+  "coverage": 0.167
  },
  {
   "source": "題淵明詠二疏詩",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "萬石君羅文傳",
-  "coverage": 0.229
+  "title": "乞增修弓箭社條約狀二首",
+  "coverage": 0.333
  },
  {
   "source": "題鮑明遠詩",
@@ -30831,15 +30831,15 @@
   "source": "書李白十詠",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "司馬温公行狀",
-  "coverage": 0.169
+  "title": "書栁子厚大鑒禪師碑後",
+  "coverage": 0.292
  },
  {
   "source": "書李白集",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "答蜀僧幾演",
-  "coverage": 0.168
+  "title": "異事",
+  "coverage": 0.243
  },
  {
   "source": "記太白詩二首（之一）",
@@ -30852,8 +30852,8 @@
   "source": "記太白詩二首（之二）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "賜韓絳辭免恩命不允批答",
-  "coverage": 0.093
+  "title": "釋道",
+  "coverage": 0.105
  },
  {
   "source": "書學太白詩",
@@ -30880,36 +30880,36 @@
   "source": "記退之拋青春句",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與朱康叔十七首（又）",
-  "coverage": 0.17
+  "title": "禱雨磻溪祝文",
+  "coverage": 0.245
  },
  {
   "source": "辨杜子美杜鵑詩",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "奏議九首",
-  "coverage": 0.086
+  "title": "詩論",
+  "coverage": 0.061
  },
  {
   "source": "記子美八陣圖詩",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "賜韓絳辭免恩命不允批答",
-  "coverage": 0.227
+  "title": "御試制科䇿",
+  "coverage": 0.193
  },
  {
   "source": "書子美自平詩",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "上皇帝書",
-  "coverage": 0.329
+  "title": "異事",
+  "coverage": 0.134
  },
  {
   "source": "書子美雲安詩",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "論周穜擅議配享自劾劄子二首（又）",
-  "coverage": 0.31
+  "title": "記游",
+  "coverage": 0.379
  },
  {
   "source": "書子美驄馬行",
@@ -30936,7 +30936,7 @@
   "source": "記子美陋句",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "張文定公墓誌銘",
+  "title": "奏議九首",
   "coverage": 0.12
  },
  {
@@ -31006,8 +31006,8 @@
   "source": "題柳子厚詩二首（之二）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "送别",
-  "coverage": 0.5
+  "title": "鳬繹先生詩集敘",
+  "coverage": 0.214
  },
  {
   "source": "書子厚夢得造語",
@@ -31027,8 +31027,8 @@
   "source": "書子厚詩",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與王定國書",
-  "coverage": 0.122
+  "title": "異事",
+  "coverage": 0.133
  },
  {
   "source": "書樂天香山寺詩",
@@ -31062,8 +31062,8 @@
   "source": "書淵明詩",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "賜太師文彦博乞致仕不許詔",
-  "coverage": 0.182
+  "title": "司馬温公行狀",
+  "coverage": 0.239
  },
  {
   "source": "書淵明乞食詩後",
@@ -31097,8 +31097,8 @@
   "source": "書薛能茶詩",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "䇿别七",
-  "coverage": 0.224
+  "title": "人物",
+  "coverage": 0.241
  },
  {
   "source": "書樂天詩",
@@ -31111,8 +31111,8 @@
   "source": "論董秦",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "技術",
-  "coverage": 0.138
+  "title": "異事",
+  "coverage": 0.109
  },
  {
   "source": "書日月蝕詩",
@@ -31125,8 +31125,8 @@
   "source": "書盧仝詩",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "人物",
-  "coverage": 0.25
+  "title": "技術",
+  "coverage": 0.231
  },
  {
   "source": "書淵明東方有一士詩後",
@@ -31139,29 +31139,29 @@
   "source": "書淵明酬劉柴桑詩",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與楊康公",
-  "coverage": 0.154
+  "title": "寒熱偈",
+  "coverage": 0.585
  },
  {
   "source": "書柳子厚南澗詩",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "書栁子厚大鑒禪師碑後",
-  "coverage": 0.126
+  "title": "送别",
+  "coverage": 0.204
  },
  {
   "source": "對韓柳詩",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "送海印禪師偈",
-  "coverage": 0.13
+  "title": "人物",
+  "coverage": 0.208
  },
  {
   "source": "書李嶠詩",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "乞將臺諫官章疏降付有司根治劄子",
-  "coverage": 0.219
+  "title": "大雪乞省試展限兼乞御試不分初覆考劄子",
+  "coverage": 0.167
  },
  {
   "source": "書賀遂亮詩",
@@ -31174,8 +31174,8 @@
   "source": "書董京詩",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "修養",
-  "coverage": 0.169
+  "title": "既醉備五福論",
+  "coverage": 0.181
  },
  {
   "source": "書杜子美詩",
@@ -31272,8 +31272,8 @@
   "source": "題鮮于子駿八詠後",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "上皇帝書",
-  "coverage": 0.175
+  "title": "思治論",
+  "coverage": 0.154
  },
  {
   "source": "記子由詩",
@@ -31293,28 +31293,28 @@
   "source": "題文潞公詩",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "論古",
-  "coverage": 0.095
+  "title": "上清儲祥宫碑",
+  "coverage": 0.104
  },
  {
   "source": "自記吳興詩",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "賜安燾乞外郡不允批答",
-  "coverage": 0.25
+  "title": "勝相院經藏記",
+  "coverage": 0.5
  },
  {
   "source": "記所作詩",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "論古",
-  "coverage": 0.155
+  "title": "朱夀昌梁武懴贊偈",
+  "coverage": 0.194
  },
  {
   "source": "書曹希蘊詩",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與文與可三首（又）",
+  "title": "書孟德傳後",
   "coverage": 0.13
  },
  {
@@ -31335,7 +31335,7 @@
   "source": "書狄遵度詩",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "異事",
+  "title": "夢寐",
   "coverage": 0.168
  },
  {
@@ -31384,8 +31384,8 @@
   "source": "書子由金陵天慶觀詩",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "宣詔許内翰入院口宣",
-  "coverage": 0.215
+  "title": "賜韓絳辭免恩命不允批答",
+  "coverage": 0.262
  },
  {
   "source": "書子由絕勝亭詩",
@@ -31517,15 +31517,15 @@
   "source": "記關右壁間詩",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "司馬温公行狀",
-  "coverage": 0.239
+  "title": "私試䇿問八首",
+  "coverage": 0.217
  },
  {
   "source": "記西邸詩",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "釋道",
-  "coverage": 0.172
+  "title": "記游",
+  "coverage": 0.121
  },
  {
   "source": "書出局詩",
@@ -31573,8 +31573,8 @@
   "source": "記謝中舍詩",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "張文定公墓誌銘",
-  "coverage": 0.153
+  "title": "昭靈侯廟碑",
+  "coverage": 0.306
  },
  {
   "source": "書蘇子美金魚詩",
@@ -31601,15 +31601,15 @@
   "source": "記里舍聯句",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "司馬温公行狀",
-  "coverage": 0.176
+  "title": "釋道",
+  "coverage": 0.206
  },
  {
   "source": "題鳳山詩後",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "上曾丞相書",
-  "coverage": 0.472
+  "title": "服胡麻賦",
+  "coverage": 0.528
  },
  {
   "source": "題歐陽公送張著作詩後",
@@ -31629,8 +31629,8 @@
   "source": "書李簡夫詩集後",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "張文定公墓誌銘",
-  "coverage": 0.203
+  "title": "趙清獻公神道碑",
+  "coverage": 0.286
  },
  {
   "source": "題梅聖俞詩後",
@@ -31657,8 +31657,8 @@
   "source": "書石芝詩後",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "記游",
-  "coverage": 0.39
+  "title": "與程天侔七首（又）",
+  "coverage": 0.244
  },
  {
   "source": "書蜀僧詩",
@@ -31678,7 +31678,7 @@
   "source": "書潤州道上詩",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "人物",
+  "title": "熈寜手詔記",
   "coverage": 0.157
  },
  {
@@ -31706,8 +31706,8 @@
   "source": "題秧馬歌後四首（之三）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "録單鍔吳中水利書",
-  "coverage": 0.315
+  "title": "論積欠六事并乞檢㑹應詔四事一處行下狀",
+  "coverage": 0.219
  },
  {
   "source": "題秧馬歌後四首（之四）",
@@ -31804,15 +31804,15 @@
   "source": "書秦少遊挽詞後",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "論古",
-  "coverage": 0.293
+  "title": "撫問熈河蘭㑹路臣寮口宣",
+  "coverage": 0.326
  },
  {
   "source": "書聖俞贈歐陽閥詩後",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "思治論",
-  "coverage": 0.096
+  "title": "石氏畫苑記",
+  "coverage": 0.144
  },
  {
   "source": "書王公峽中詩刻後",
@@ -31825,15 +31825,15 @@
   "source": "書石曼卿詩筆後",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "司馬温公行狀",
+  "title": "應詔論四事狀",
   "coverage": 0.241
  },
  {
   "source": "書馮祖仁父詩後",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "論積欠六事并乞檢㑹應詔四事一處行下狀",
-  "coverage": 0.281
+  "title": "南華長老重辯師逸事",
+  "coverage": 0.18
  },
  {
   "source": "書程全父詩後",
@@ -31853,36 +31853,36 @@
   "source": "書秦少遊詞後",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "南華長老題名記",
-  "coverage": 0.17
+  "title": "天慶觀乳泉賦",
+  "coverage": 0.143
  },
  {
   "source": "書過送曇秀詩後",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "送别",
+  "title": "釋道",
   "coverage": 0.194
  },
  {
   "source": "書摹本蘭亭後",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "上皇帝書",
-  "coverage": 0.124
+  "title": "寳月大師塔銘",
+  "coverage": 0.161
  },
  {
   "source": "題蘭亭記",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "孟軻論",
-  "coverage": 0.162
+  "title": "論用郊",
+  "coverage": 0.676
  },
  {
   "source": "題逸少帖",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "司馬温公行狀",
-  "coverage": 0.333
+  "title": "轉對條上三事狀",
+  "coverage": 0.179
  },
  {
   "source": "題遺教經",
@@ -31923,8 +31923,8 @@
   "source": "跋褚薛臨帖",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "送章子平詩敘",
-  "coverage": 0.321
+  "title": "上文侍中論𣙜鹽書",
+  "coverage": 0.429
  },
  {
   "source": "辨法帖",
@@ -31965,15 +31965,15 @@
   "source": "題逸少書三首（之三）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "赴英州乞舟行狀",
-  "coverage": 0.286
+  "title": "謝宣諭劄子",
+  "coverage": 0.229
  },
  {
   "source": "題子敬書",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "借職楊晟該",
-  "coverage": 0.184
+  "title": "大雪論差役不便劄子",
+  "coverage": 0.526
  },
  {
   "source": "題衛夫人書",
@@ -31986,8 +31986,8 @@
   "source": "題山公啟事帖",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "技術",
-  "coverage": 0.5
+  "title": "論古",
+  "coverage": 0.464
  },
  {
   "source": "題衛恒帖",
@@ -32014,8 +32014,8 @@
   "source": "跋庾征西帖",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "張文定公墓誌銘",
-  "coverage": 0.318
+  "title": "與滕達道二十四首",
+  "coverage": 0.167
  },
  {
   "source": "題法帖二（之一）",
@@ -32049,14 +32049,14 @@
   "source": "書逸少竹葉帖",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "異事",
-  "coverage": 0.4
+  "title": "技術",
+  "coverage": 0.433
  },
  {
   "source": "跋衛夫人書",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "庾亮不從孔坦陶囘言",
+  "title": "與封守朱朝請二首（又）",
   "coverage": 0.19
  },
  {
@@ -32070,15 +32070,15 @@
   "source": "跋葉致遠所藏永禪師千文",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "書唐氏六家書後",
-  "coverage": 0.274
+  "title": "物不可以苟合論",
+  "coverage": 0.371
  },
  {
   "source": "跋王鞏所收藏真書",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "韓愈論",
-  "coverage": 0.197
+  "title": "釋道",
+  "coverage": 0.184
  },
  {
   "source": "題顏公書畫贊",
@@ -32105,15 +32105,15 @@
   "source": "題魯公書草",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "書呉道子畫後",
-  "coverage": 0.327
+  "title": "上圓丘合祭六議劄子",
+  "coverage": 0.192
  },
  {
   "source": "書張少公判狀",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "䇿别五",
-  "coverage": 0.14
+  "title": "張文定公墓誌銘",
+  "coverage": 0.271
  },
  {
   "source": "書張長史草書",
@@ -32126,15 +32126,15 @@
   "source": "跋懷素帖",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "上富丞相書",
-  "coverage": 0.343
+  "title": "故龍圖閣學士滕公墓誌銘",
+  "coverage": 0.286
  },
  {
   "source": "跋王荊公書",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "䇿斷下",
-  "coverage": 0.341
+  "title": "擬進士對御試䇿",
+  "coverage": 0.293
  },
  {
   "source": "跋胡霈然書匣後",
@@ -32161,8 +32161,8 @@
   "source": "書所作字後",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "御試制科䇿",
-  "coverage": 0.306
+  "title": "技術",
+  "coverage": 0.313
  },
  {
   "source": "書王石草書",
@@ -32182,8 +32182,8 @@
   "source": "跋蔡君謨書海會寺記",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "易解",
-  "coverage": 0.341
+  "title": "異事",
+  "coverage": 0.297
  },
  {
   "source": "論君謨書",
@@ -32203,8 +32203,8 @@
   "source": "跋君謨書賦",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "蘇廷評行狀",
-  "coverage": 0.283
+  "title": "與朱鄂州書",
+  "coverage": 0.25
  },
  {
   "source": "跋君謨書",
@@ -32217,8 +32217,8 @@
   "source": "題李十八凈因雜書",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "上皇帝書",
-  "coverage": 0.282
+  "title": "申三省起請開湖六條狀",
+  "coverage": 0.239
  },
  {
   "source": "跋董儲書二首（之一）",
@@ -32231,15 +32231,15 @@
   "source": "跋董儲書二首（之二）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "論河北京東盗賊狀",
-  "coverage": 0.436
+  "title": "論古",
+  "coverage": 0.513
  },
  {
   "source": "跋文與可草書",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "䇿别十三",
-  "coverage": 0.345
+  "title": "上皇帝書",
+  "coverage": 0.161
  },
  {
   "source": "評草書",
@@ -32273,36 +32273,36 @@
   "source": "跋楊文公書後",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "范文正公文集敘",
-  "coverage": 0.512
+  "title": "司馬温公行狀",
+  "coverage": 0.605
  },
  {
   "source": "跋杜祁公書",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "國學秋試䇿問二首",
-  "coverage": 0.2
+  "title": "乞賻贈劉季孫狀",
+  "coverage": 0.225
  },
  {
   "source": "跋陳隱居書",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "論古",
+  "title": "文與可字説",
   "coverage": 0.367
  },
  {
   "source": "跋歐陽文忠公書",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "學問",
-  "coverage": 0.5
+  "title": "技術",
+  "coverage": 0.316
  },
  {
   "source": "跋歐陽家書",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "論積欠六事并乞檢㑹應詔四事一處行下狀",
-  "coverage": 0.194
+  "title": "記游",
+  "coverage": 0.158
  },
  {
   "source": "跋陳氏歐帖",
@@ -32315,22 +32315,22 @@
   "source": "跋錢君倚書遺教經",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "碑二首",
-  "coverage": 0.325
+  "title": "續歐陽子朋黨論",
+  "coverage": 0.298
  },
  {
   "source": "書章郇公寫遺教經",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "李太白碑隂記",
-  "coverage": 0.286
+  "title": "擬孫權荅曹操書",
+  "coverage": 0.333
  },
  {
   "source": "跋所書清虛堂記",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "碑二首",
-  "coverage": 0.27
+  "title": "墨寳堂記",
+  "coverage": 0.261
  },
  {
   "source": "跋所書摩利支經後",
@@ -32364,8 +32364,8 @@
   "source": "書贈王文甫",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "乞增修弓箭社條約狀二首",
-  "coverage": 0.237
+  "title": "論河北京東盗賊狀",
+  "coverage": 0.373
  },
  {
   "source": "書贈王十六二首（之一）",
@@ -32385,8 +32385,8 @@
   "source": "記潘延之評予書",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "書呉道子畫後",
-  "coverage": 0.302
+  "title": "慎改竄",
+  "coverage": 0.444
  },
  {
   "source": "書贈徐大正四首（之一）",
@@ -32462,22 +32462,22 @@
   "source": "記與君謨論書",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "䇿别九",
-  "coverage": 0.182
+  "title": "司馬温公行狀",
+  "coverage": 0.155
  },
  {
   "source": "跋范文正公帖",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "范文正公文集敘",
-  "coverage": 0.511
+  "title": "論髙麗買書利害劄子三首",
+  "coverage": 0.356
  },
  {
   "source": "題陳履常書",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "論河北京東盗賊狀",
-  "coverage": 0.248
+  "title": "上皇帝書",
+  "coverage": 0.381
  },
  {
   "source": "題顏長道書",
@@ -32546,8 +32546,8 @@
   "source": "跋太宗皇帝御書曆子",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "乞詩賦經義各以分數取人將来只許詩賦兼經狀",
-  "coverage": 0.158
+  "title": "賜鎮江軍節度使充集禧觀使韓絳赴闕詔",
+  "coverage": 0.198
  },
  {
   "source": "跋焦千之帖後",
@@ -32651,8 +32651,8 @@
   "source": "跋山谷草書",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "撫問熈河蘭㑹路臣寮口宣",
-  "coverage": 0.159
+  "title": "乞郡劄子",
+  "coverage": 0.444
  },
  {
   "source": "跋希白書",
@@ -32672,22 +32672,22 @@
   "source": "書舟中作字",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "應詔論四事狀",
-  "coverage": 0.293
+  "title": "辯論二",
+  "coverage": 0.414
  },
  {
   "source": "書沈遼智靜大師影堂銘",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "滕縣公堂記",
+  "title": "大悲閣記",
   "coverage": 0.286
  },
  {
   "source": "論沈遼米芾書",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "書十首",
-  "coverage": 0.32
+  "title": "上韓樞宻書",
+  "coverage": 0.187
  },
  {
   "source": "跋所書圜通偈",
@@ -32707,8 +32707,8 @@
   "source": "書摩詰藍田煙雨圖",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "灔澦堆賦",
-  "coverage": 0.19
+  "title": "論古",
+  "coverage": 0.259
  },
  {
   "source": "跋文與可墨竹",
@@ -32721,8 +32721,8 @@
   "source": "書通叔篆",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "碑二首",
-  "coverage": 0.25
+  "title": "釋道",
+  "coverage": 0.297
  },
  {
   "source": "書李將軍三騣馬圖",
@@ -32735,8 +32735,8 @@
   "source": "題趙屼屏風與可竹",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "陳公弼傳",
-  "coverage": 0.263
+  "title": "異事",
+  "coverage": 0.412
  },
  {
   "source": "跋蒲傳正燕公山水",
@@ -32749,8 +32749,8 @@
   "source": "跋文勛扇畫",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "上曾丞相書",
-  "coverage": 0.255
+  "title": "南安軍學記",
+  "coverage": 0.216
  },
  {
   "source": "跋吳道子地獲變相",
@@ -32763,8 +32763,8 @@
   "source": "跋與可紆竹",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "再上皇帝書",
-  "coverage": 0.214
+  "title": "四民",
+  "coverage": 0.243
  },
  {
   "source": "書黃筌畫雀",
@@ -32784,8 +32784,8 @@
   "source": "跋趙雲子畫",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "司馬温公行狀",
-  "coverage": 0.213
+  "title": "文與可畫篔簹谷偃竹記",
+  "coverage": 0.246
  },
  {
   "source": "跋艾宣畫",
@@ -32868,15 +32868,15 @@
   "source": "跋摘瓜圖",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "論周穜擅議配享自劾劄子二首（又）",
-  "coverage": 0.227
+  "title": "述災沴論賞罰及修河事繳進歐陽修議狀劄子",
+  "coverage": 0.258
  },
  {
   "source": "書唐名臣像",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "周公論",
-  "coverage": 0.478
+  "title": "與知縣十首（又）",
+  "coverage": 0.565
  },
  {
   "source": "書許道寧畫",
@@ -32903,8 +32903,8 @@
   "source": "書黃魯直畫跋後三首·右軍斫膾圖",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "司馬温公行狀",
-  "coverage": 0.16
+  "title": "異事",
+  "coverage": 0.101
  },
  {
   "source": "跋醉道士圖（並章子厚跋）",
@@ -32980,8 +32980,8 @@
   "source": "書呂行甫墨顛",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "上皇帝書",
-  "coverage": 0.383
+  "title": "異事",
+  "coverage": 0.447
  },
  {
   "source": "書李公擇墨蔽",
@@ -33001,8 +33001,8 @@
   "source": "書石昌言愛墨",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "技術",
-  "coverage": 0.279
+  "title": "書逰湯泉詩後",
+  "coverage": 0.233
  },
  {
   "source": "書沈存中石墨",
@@ -33022,8 +33022,8 @@
   "source": "書別造高麗墨",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "漢髙帝論",
-  "coverage": 0.222
+  "title": "宻州謝上表",
+  "coverage": 0.319
  },
  {
   "source": "書馮當世墨",
@@ -33036,8 +33036,8 @@
   "source": "書懷民所遺墨",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與元老姪孫四首（又）",
-  "coverage": 0.172
+  "title": "司馬温公行狀",
+  "coverage": 0.23
  },
  {
   "source": "書求墨",
@@ -33064,8 +33064,8 @@
   "source": "書廷珪墨",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "晁君成詩集敘",
-  "coverage": 0.474
+  "title": "釋道",
+  "coverage": 0.289
  },
  {
   "source": "記奪魯直墨",
@@ -33078,8 +33078,8 @@
   "source": "書茶墨相反",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "書樂毅論後",
-  "coverage": 0.128
+  "title": "放鶴亭記",
+  "coverage": 0.138
  },
  {
   "source": "記溫公論茶墨",
@@ -33127,8 +33127,8 @@
   "source": "書王君佐所蓄墨",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "論古",
-  "coverage": 0.333
+  "title": "上富丞相書",
+  "coverage": 0.228
  },
  {
   "source": "書潘衡墨",
@@ -33162,22 +33162,22 @@
   "source": "記王晉卿墨",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "雜䇿五首",
-  "coverage": 0.435
+  "title": "勝相院經藏記",
+  "coverage": 0.194
  },
  {
   "source": "書鄭君乘絹紙",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "䇿别十三",
-  "coverage": 0.192
+  "title": "司馬温公行狀",
+  "coverage": 0.208
  },
  {
   "source": "書六合麻紙",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與王定國書",
-  "coverage": 0.194
+  "title": "答李端叔書一首",
+  "coverage": 0.157
  },
  {
   "source": "書布頭箋",
@@ -33190,8 +33190,8 @@
   "source": "書海苔紙",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "乞子珪師號狀",
-  "coverage": 0.577
+  "title": "異事",
+  "coverage": 0.308
  },
  {
   "source": "書石晉筆仙",
@@ -33211,8 +33211,8 @@
   "source": "書錢塘程奕筆",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "論積欠六事并乞檢㑹應詔四事一處行下狀",
-  "coverage": 0.2
+  "title": "碑二首",
+  "coverage": 0.286
  },
  {
   "source": "記南兔毫",
@@ -33225,8 +33225,8 @@
   "source": "記都下熟毫",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "亭堂",
-  "coverage": 0.274
+  "title": "私試䇿問八首",
+  "coverage": 0.145
  },
  {
   "source": "記古人系筆",
@@ -33246,8 +33246,8 @@
   "source": "書諸葛散卓筆",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "論古",
-  "coverage": 0.395
+  "title": "伊尹五就桀",
+  "coverage": 0.368
  },
  {
   "source": "書杜君懿藏諸葛筆",
@@ -33316,8 +33316,8 @@
   "source": "書王定國贈吳說帖（定國帖附）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "南安軍學記",
-  "coverage": 0.168
+  "title": "釋道",
+  "coverage": 0.158
  },
  {
   "source": "書鳳咮硯",
@@ -33337,8 +33337,8 @@
   "source": "書硯（贈段璵）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與封守朱朝請二首（又）",
-  "coverage": 0.26
+  "title": "孔毅甫龍尾硯銘",
+  "coverage": 0.16
  },
  {
   "source": "書呂道人硯",
@@ -33358,8 +33358,8 @@
   "source": "書許敬宗硯二首（之一）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "司馬温公行狀",
-  "coverage": 0.148
+  "title": "碑二首",
+  "coverage": 0.169
  },
  {
   "source": "書許敬宗硯二首（之二）",
@@ -33379,8 +33379,8 @@
   "source": "書唐林夫惠硯",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "宻州通判㕔題名記",
-  "coverage": 0.329
+  "title": "書唐氏六家書後",
+  "coverage": 0.118
  },
  {
   "source": "書鳳咮硯",
@@ -33393,7 +33393,7 @@
   "source": "書瓦硯",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "御試制科䇿",
+  "title": "異事",
   "coverage": 0.424
  },
  {
@@ -33407,8 +33407,8 @@
   "source": "書青州石末硯",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與徑山長老惟琳二首（又）",
-  "coverage": 0.295
+  "title": "上知府王龍圖書",
+  "coverage": 0.156
  },
  {
   "source": "書月石硯屏",
@@ -33421,8 +33421,8 @@
   "source": "書曇秀龍尾硯",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "異事",
-  "coverage": 0.306
+  "title": "孔毅甫龍尾硯銘",
+  "coverage": 0.161
  },
  {
   "source": "書陸道士鏡硯",
@@ -33477,8 +33477,8 @@
   "source": "雜書琴事十首·琴鶴之禍",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "人物",
-  "coverage": 0.5
+  "title": "樂毅論",
+  "coverage": 0.821
  },
  {
   "source": "雜書琴事十首·天陰弦慢",
@@ -33582,7 +33582,7 @@
   "source": "雜書琴曲十二首·瑤池燕",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "與朱康叔十七首（又）",
+  "title": "與陳季常九首",
   "coverage": 0.195
  },
  {
@@ -33631,8 +33631,8 @@
   "source": "書黃州古編鐘",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "司馬温公行狀",
-  "coverage": 0.217
+  "title": "上梅直講書",
+  "coverage": 0.174
  },
  {
   "source": "書古銅鼎",
@@ -33736,8 +33736,8 @@
   "source": "書遺蔡允元",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "張文定公墓誌銘",
-  "coverage": 0.29
+  "title": "奏論八丈溝不可開狀",
+  "coverage": 0.247
  },
  {
   "source": "蓬萊閣記所見",
@@ -33757,22 +33757,22 @@
   "source": "杭州題名二首（之一）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "乞詩賦經義各以分數取人將来只許詩賦兼經狀",
-  "coverage": 0.326
+  "title": "賜太師文彥博生日禮物口宣",
+  "coverage": 0.419
  },
  {
   "source": "杭州題名二首（之二）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "書歐陽公黃牛廟詩後",
-  "coverage": 0.357
+  "title": "司馬温公行狀",
+  "coverage": 0.31
  },
  {
   "source": "題損之故居",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "論役法差雇利害起請畫一狀",
-  "coverage": 0.591
+  "title": "論積欠六事并乞檢㑹應詔四事一處行下狀",
+  "coverage": 0.432
  },
  {
   "source": "書贈王元直三首（之一）",
@@ -33785,7 +33785,7 @@
   "source": "書贈王元直三首（之二）",
   "collection": "東坡全集·補遺",
   "match": null,
-  "title": "論役法差雇利害起請畫一狀",
+  "title": "論髙麗進奉狀",
   "coverage": 0.213
  },
  {

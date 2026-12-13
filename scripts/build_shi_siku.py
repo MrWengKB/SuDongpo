@@ -35,7 +35,7 @@ def stream():
                 started = True; continue
             if not started:
                 continue
-            raw = re.sub(r'\{\{SK anchor\|[^}]*\}\}', '', raw)
+            raw = re.sub(r'\{\{SK anchor\|([^}|]*)[^}]*\}\}', lambda m: '' if m.group(1).strip() == '又' else m.group(1), raw)  # 篇題留在串中，供取題
             t, _ = clean(raw, notes_paren=False)
             for c in t:
                 if c not in PUN and not c.isspace():
@@ -59,9 +59,71 @@ def diffs(wit, siku_raw, siku_n):
     return out
 
 
+QI = re.compile(r'\s*其([一二三四五六七八九十百〇○]+)$')
+
+
+def titles_from_siku(works, S, SN):
+    """篇題改從四庫本（主人 2026-12-13 決定）：四庫本中本詩之前、上一首之後未對上的文字即篇題（自注已去）。
+    中間沒有文字者為同題組詩的後幾首，沿用上一題並保留全宋詩的「其幾」。篇題超過 80 字（多含小序）或取不到時，保留全宋詩題並標注。
+    全宋詩題與四庫題不同（不計同字異體）時，記 title_qss，頁面注「《全宋詩》題作……」。"""
+    ms = sorted((w for w in works if w.get('_span')), key=lambda w: w['_span'][0])
+    prev_end, prev_title, prev_core = 0, None, None
+    stats = {'改題': 0, '同題（僅字形）': 0, '組詩沿用': 0, '保留全宋詩題': 0}
+    for w in ms:
+        a0, a1 = w.pop('_span')
+        qss = w['title']
+        qi = QI.search(qss)
+        core_q = QI.sub('', qss).strip()
+        qn = [nchar(c) for c in core_q]
+        t = None
+        if a0 - prev_end >= 2 and qn:
+            gs, ge = prev_end, a0
+            sm = difflib.SequenceMatcher(None, SN[gs:ge], qn, autojunk=False)
+            bl = [b for b in sm.get_matching_blocks() if b.size]
+            hit = sum(b.size for b in bl)
+            if bl and hit / len(qn) >= 0.6:
+                st, en = gs + bl[0].a, gs + bl[-1].a + bl[-1].size
+                # 向左延到行首（不超過 6 字）；右邊只補「次韻」「并引」「幾首」之類，補回四庫題多出的字（如「南康」）
+                ls = max([x for x in LINE_START if gs <= x <= st] or [st])
+                if st - ls <= 6:
+                    st = ls
+                if re.fullmatch(r'(次[韻韵]|[并並]引|[并並][敘序]|[一二三四五六七八九十]+首)?', ''.join(S[en:ge])):
+                    en = ge
+                t = ''.join(S[st:en]).strip('○')
+        if t:
+            prev_title = t
+        elif qi and prev_title and a0 - prev_end <= 3 and core_q == prev_core:
+            t = prev_title
+            stats['組詩沿用'] += 1
+        prev_end = max(prev_end, a1)
+        if not t:
+            prev_title = None
+        prev_core = core_q
+        if not t:
+            w['title_note'] = '四庫本篇題取不到（或與小序相連），暫用全宋詩題'
+            stats['保留全宋詩題'] += 1
+            continue
+        new = t + (' 其' + qi.group(1) if qi else '')
+        w['title_siku'] = t
+        w['title'] = new
+        if same(t, core_q) or ''.join(nchar(c) for c in t) == ''.join(nchar(c) for c in core_q):
+            stats['同題（僅字形）'] += 1
+        else:
+            w['title_qss'] = qss
+            stats['改題'] += 1
+    print('篇題', stats)
+
+
 def main():
     chars, where = stream()
     idx_map = [k for k, c in enumerate(chars) if c != '\n']
+    global LINE_START
+    LINE_START, n = set(), 0
+    for c in chars:
+        if c == '\n':
+            LINE_START.add(n)
+        else:
+            n += 1
     S = [chars[k] for k in idx_map]
     SN = [nchar(c) for c in S]
     gpos = {}
@@ -142,6 +204,7 @@ def main():
                 else:
                     notes[key] = {'siku': ''.join(siku_raw[i1:i2]), 'other': y, 'sources': [name], 'context': ctx, 'pos': i1}
         jj = sorted(notes.values(), key=lambda x: x['pos'])
+        w['_span'] = (lo + a0, lo + a1)
         w['text_qss'] = w['text']
         w['text'] = lines
         w['siku'] = {'vol': f'卷{where[idx_map[lo + a0]]}', 'raw': ''.join(siku_raw), 'coverage': round(matched / len(PN), 3)}
@@ -151,6 +214,7 @@ def main():
         w['glyph_note'] = '正文照錄四庫本字形；標點、分行據全宋詩對齊移入'
         w['variants_status'] = '以四庫本為準，他本異文列為校記（主人 2026-12-13 決定）'
         n_ok += 1
+    titles_from_siku(works, S, SN)
     json.dump(works, open(p, 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
     print('詩改從四庫本', n_ok, '/', sum(1 for w in works if not w.get('buyi')), '；校記', sum(len(w.get('jiaoji') or []) for w in works),
           '條，涉及', sum(1 for w in works if w.get('jiaoji')), '首')
