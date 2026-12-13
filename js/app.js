@@ -331,14 +331,25 @@
   }
 
   /* ---------- 年表 ---------- */
-  function worksOfYear(y) {
-    return DATA.ci.filter((w) => w.year === y);
+  function worksOfYear(y, k) {
+    return (DATA[k] || []).filter((w) => w.year === y);
+  }
+
+  function yearWorksHtml(y) {
+    let html = '';
+    [['ci', '詞'], ['shi', '詩'], ['wen', '文']].forEach(([k, label]) => {
+      const ws = worksOfYear(y, k);
+      if (!ws.length) return;
+      html += '<div class="refs year-works"><b>' + label + '（' + ws.length + '）</b><ul>' + ws.map((w) =>
+        '<li><a href="#/' + k + '/' + w.id + '">' + esc(w.title) + '</a>' + (w.year_disputed ? '<span class="tag warn">存疑</span>' : '') +
+        (w.year_basis || w.year_note ? ' <span class="src">' + esc([w.year_basis, w.year_note].filter(Boolean).join('：')) + '</span>' : '') + '</li>').join('') + '</ul></div>';
+    });
+    return html;
   }
 
   function yearBlock(t, full) {
-    const works = worksOfYear(t.year);
     const dots = t.place.map((p) => '<span class="dot" style="background:' + (PLACE_COLORS[p] || '#ccc') + '"></span>' + esc(placeName(p))).join(' → ');
-    const quiet = !t.events.length && !works.length && !full;
+    const quiet = !t.events.length && !full;
     let html = '<div class="tl-year' + (quiet ? ' quiet' : '') + '" id="y' + t.year + '">' +
       '<div class="y"><b><a href="#/year/' + t.year + '">' + t.year + '</a></b><span>' + esc(t.era) + '</span><span>' + esc(t.ganzhi) + ' · ' + t.age + '歲</span></div><div>' +
       '<div class="place">' + dots + (t.office ? ' · ' + esc(t.office) : '') + '</div>';
@@ -348,12 +359,8 @@
       return '<li>' + esc(ev.text) + (ev.status ? '<span class="tag st-' + cls + '">' + esc(ev.status) + '</span>' : '') +
         (full && (ev.note || (ev.sources && ev.sources.length)) ? '<br><span class="src">' + esc(ev.note || '') + (ev.sources && ev.sources.length ? '（' + ev.sources.map(esc).join('；') + '）' : '') + '</span>' : '') + '</li>';
     }).join('') + '</ul>';
-    if (works.length) html += '<div class="small">詞作：' + works.map((w) => '<a href="#/ci/' + w.id + '">' + esc(w.title) + '</a>').join('、') + '</div>';
     if (full) {
-      ['shi', 'wen'].forEach((k) => {
-        const ws = (DATA[k] || []).filter((w) => w.year === t.year);
-        if (ws.length) html += '<div class="small">' + KINDS[k] + '：' + ws.map((w) => '<a href="#/' + k + '/' + w.id + '">' + esc(w.title) + '</a>').join('、') + '</div>';
-      });
+      html += yearWorksHtml(t.year);
       if (t.wang) html += '<div class="refs wang"><b>王宗稷《東坡先生年譜》</b>' + t.wang.text.map((p) => '<p class="prose-text">' + esc(p) + '</p>').join('') + '<div class="src">——<a href="' + esc(t.wang.url) + '">' + esc(t.wang.source) + '</a>；原文無標點，照錄</div></div>';
       if (t.refs && t.refs.length) html += '<div class="refs small"><b>史料摘句</b><ul>' + t.refs.map((r) => '<li>' + esc(r.text) + ' <span class="src">——<a href="' + esc(r.url) + '">' + esc(r.source) + '</a></span></li>').join('') + '</ul></div>';
     } else if (t.refs && t.refs.length) {
@@ -419,8 +426,9 @@
       '<li>詩：底本 chinese-poetry「全唐诗」目錄下之宋詩數據（作者「蘇軾」，繁體，MIT）；校本 Werneror/Poetry。異文待主人審閱。</li>' +
       '<li>補遺：維基文庫<a href="https://zh.wikisource.org/wiki/%E6%9D%B1%E5%9D%A1%E5%85%A8%E9%9B%86">《東坡全集》</a>目錄卷一百十五之後的「補遺」（四庫本未收），與本站已有作品比對去重後，分入詩、詞、文；正文、標點照錄原頁。繫年依題中或篇首篇末紀年，或篇中所言地名（只限年表中僅居留一段時期之地，暫繫居留首年），各注依據；目錄連到消歧義頁的 33 條未收。比對結果見 reports/buyi.json、reports/ci_buyi_compare.csv。</li>' +
       '<li>文、奏議、書信、題跋等：<a href="https://zh.wikisource.org/wiki/%E6%9D%B1%E5%9D%A1%E5%85%A8%E9%9B%86_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)">維基文庫《東坡全集》四庫全書本</a>卷三十三至一百十五，照錄原文；標點據維基文庫<a href="https://zh.wikisource.org/wiki/%E6%9D%B1%E5%9D%A1%E5%85%A8%E9%9B%86">《東坡全集》有標點本</a>逐字對齊移入，正文用字不改；未有原標記的篇題由程式推斷，標「篇題待審」。</li>' +
-      '<li>年表史料摘句：《宋史》卷三百三十八〈蘇軾傳〉（維基文庫點校本）、維基百科〈蘇軾〉（CC BY-SA 4.0），只摘原句，逐條附出處。</li>' +
-      '<li>行跡與人物：底圖 <a href="https://www.naturalearthdata.com/">Natural Earth</a> 1:50m（公有領域）；今地座標、人物簡介取維基百科各條目（CC BY-SA 4.0）；居留年份、人物出處由本站年表、王宗稷《年譜》、詞題序機械計算與檢索。</li>' +
+      '<li>年表史料摘句：《宋史》卷三百三十八〈蘇軾傳〉及卷十二至十四本紀（維基文庫點校本）、維基百科（繁體版）〈蘇軾〉（CC BY-SA 4.0），只摘原句，逐條附出處。維基百科繁體版是維基百科自身的繁簡轉換系統所呈現的臺灣正體文字（轉換表由編者維護），非本站轉換；未能取得繁體版的段落，仍以 OpenCC 轉換並標明。</li>' +
+      '<li>年表亦據蘇軾奏議、表狀篇首的紀年與署銜（四庫本《東坡全集》）核定月份；AI 問答所提線索只作查找方向，均以原典覆核後採用，並引原典為據。</li>' +
+      '<li>行跡與人物：底圖 <a href="https://www.naturalearthdata.com/">Natural Earth</a> 1:50m（公有領域）；今地座標、人物簡介取維基百科（繁體版）各條目（CC BY-SA 4.0）；居留年份、人物出處由本站年表、王宗稷《年譜》、詞題序機械計算與檢索。</li>' +
       '<li>年表核查：宋王宗稷《東坡先生年譜》（《東坡全集》四庫全書本卷首，維基文庫；各年頁面附原文），各條多引蘇軾自序、蘇轍〈墓誌〉為據；與維基百科不合處列為另說。</li>' +
       '<li>年表核查參考：豆瓣小組帖<a href="https://www.douban.com/group/topic/1101122/">〈苏轼年谱〉</a>（網友整理，2006；同文亦見 <a href="https://www.wcai.net/poetry/sudongpo/nianpu2.htm">wcai.net〈苏轼年谱〉</a>）。此本以宋王宗稷《東坡先生年譜》為綱，屬二手資料，僅用其所引蘇軾自序、蘇轍〈墓誌銘〉、王宗稷《年譜》等原始材料核對年月，不錄其文字。</li>' +
       '<li>年表核查參考：伏牛山文化圈研究中心<a href="https://fns.pdsu.edu.cn/info/1062/1655.htm">〈苏轼年谱简编〉</a>（佚名，2010）。二手資料，僅用以核對年月。與維基百科不合處依維基，並注明「某某定為某年」，舊說列為另說。</li>' +
@@ -470,7 +478,7 @@
     setTitle('人物'); setNav('people');
     app.innerHTML = '<h1>人物</h1><ul class="people">' + DATA.people.map((p) => '<li><a href="#/people/' + p.id + '">' + esc(p.name) + '</a>' +
       (p.years ? ' <span class="muted small">' + esc(p.years) + '</span>' : '') + ' <span class="muted small">見於本站 ' + p.mentions.length + ' 處</span></li>').join('') + '</ul>' +
-      '<p class="small muted">簡介引自維基百科首段（CC BY-SA 4.0）；「見於」為本站年表、王宗稷《年譜》原文、詞題序中以姓名及字號機械檢索所得，未經人工篩選。</p>';
+      '<p class="small muted">簡介引自維基百科（繁體版）首段（CC BY-SA 4.0）；「見於」為本站年表、王宗稷《年譜》原文、詞題序中以姓名及字號機械檢索所得，未經人工篩選。</p>';
   }
 
   function renderPerson(id) {

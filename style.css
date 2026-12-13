@@ -219,3 +219,5 @@ th { color: var(--muted); font-weight: 400; }
 .mentions li { margin: .3rem 0; }
 @media (max-width: 640px) { .people { columns: 1; } .map .pt text { font-size: 16px; } }
 .view-toggle { margin: .4rem 0 .8rem; } .view-toggle a.on { color: #000; font-weight: 700; }
+.year-works ul { margin: .3rem 0 .8rem; padding-left: 1.2rem; }
+.year-works li { margin: .15rem 0; }
