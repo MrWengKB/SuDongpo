@@ -146,7 +146,7 @@ main { border-radius: 4px; }
 }
 
 /* 依瀏覽器比例切換背景：豎屏用豎版竹圖 */
-@media (orientation: portrait) { body { background-image: url("img/bamboo-bg-portrait.jpg"); } }
+@media (orientation: portrait) { body { background-image: url("img/bamboo-bg-portrait.jpg") center / cover fixed no-repeat; } }
 /* 連結為黑色，以底線區分 */
 main a { text-decoration: underline; text-decoration-color: #bbb; text-underline-offset: .2em; }
 main a:hover { text-decoration-color: #111; }
