@@ -1,0 +1,98 @@
+[
+ {
+  "id": "su-xun",
+  "name": "蘇洵",
+  "zi_hao": "字明允，號老泉",
+  "relation": "父",
+  "years": "1009–1066",
+  "bio": null
+ },
+ {
+  "id": "su-zhe",
+  "name": "蘇轍",
+  "zi_hao": "字子由，號潁濱遺老",
+  "relation": "弟",
+  "years": "1039–1112",
+  "bio": null
+ },
+ {
+  "id": "wang-fu",
+  "name": "王弗",
+  "zi_hao": null,
+  "relation": "妻",
+  "years": "1039–1065",
+  "bio": null
+ },
+ {
+  "id": "wang-runzhi",
+  "name": "王閏之",
+  "zi_hao": "字季璋",
+  "relation": "繼室",
+  "years": "1048–1093",
+  "bio": null
+ },
+ {
+  "id": "wang-chaoyun",
+  "name": "王朝雲",
+  "zi_hao": "字子霞",
+  "relation": "侍妾",
+  "years": "1062–1096",
+  "bio": null
+ },
+ {
+  "id": "ouyang-xiu",
+  "name": "歐陽脩",
+  "zi_hao": "字永叔，號醉翁、六一居士",
+  "relation": "座師",
+  "years": "1007–1072",
+  "bio": null
+ },
+ {
+  "id": "wang-anshi",
+  "name": "王安石",
+  "zi_hao": "字介甫，號半山",
+  "relation": "政見相左",
+  "years": "1021–1086",
+  "bio": null
+ },
+ {
+  "id": "huang-tingjian",
+  "name": "黃庭堅",
+  "zi_hao": "字魯直，號山谷道人",
+  "relation": "門人（蘇門四學士）",
+  "years": "1045–1105",
+  "bio": null
+ },
+ {
+  "id": "qin-guan",
+  "name": "秦觀",
+  "zi_hao": "字少游，號淮海居士",
+  "relation": "門人（蘇門四學士）",
+  "years": "1049–1100",
+  "bio": null
+ },
+ {
+  "id": "foyin",
+  "name": "佛印",
+  "zi_hao": "法名了元",
+  "relation": "方外友",
+  "years": "1032–1098",
+  "bio": null
+ },
+ {
+  "id": "canliao",
+  "name": "參寥",
+  "zi_hao": "法名道潛",
+  "relation": "方外友",
+  "years": null,
+  "bio": null
+ },
+ {
+  "id": "chen-zao",
+  "name": "陳慥",
+  "zi_hao": "字季常，號龍丘子",
+  "relation": "友",
+  "years": null,
+  "bio": null
+ }
+]

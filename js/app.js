@@ -1,0 +1,288 @@
+/* 吟嘯且徐行：前端讀取 data/*.json 並以 hash 路由渲染。 */
+(function () {
+  'use strict';
+
+  const app = document.getElementById('app');
+  const DATA = {};
+  const PLACE_COLORS = {
+    meishan: '#7d8f69', bianjing: '#b08d57', fengxiang: '#8c6f5a', hangzhou: '#5f8a8b',
+    mizhou: '#9a7aa0', xuzhou: '#c27c4e', huzhou: '#6e8fb5', huangzhou: '#a23b2c',
+    jinling: '#8d9b8a', changzhou: '#b9a37e', dengzhou: '#7b9db0', yingzhou: '#a9b47f',
+    yangzhou: '#d4a5a0', dingzhou: '#8a8a8a', huizhou: '#cf9b3f', danzhou: '#3f7d6e'
+  };
+
+  const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => (
+    { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+  async function load() {
+    const names = ['ci', 'timeline', 'places', 'people'];
+    const res = await Promise.all(names.map((n) => fetch('data/' + n + '.json').then((r) => r.json())));
+    names.forEach((n, i) => { DATA[n] = res[i]; });
+    DATA.placeById = Object.fromEntries(DATA.places.map((p) => [p.id, p]));
+    DATA.yearMap = Object.fromEntries(DATA.timeline.map((t) => [t.year, t]));
+    DATA.ciById = Object.fromEntries(DATA.ci.map((w, i) => [w.id, i]));
+  }
+
+  function placeName(id) {
+    const p = DATA.placeById[id];
+    return p ? p.song_name : id;
+  }
+
+  function setTitle(t) {
+    document.title = (t ? t + ' · ' : '') + '吟嘯且徐行';
+  }
+
+  function setNav(key) {
+    document.querySelectorAll('[data-nav]').forEach((a) => a.classList.toggle('active', a.dataset.nav === key));
+  }
+
+  function tags(w) {
+    let s = '';
+    if (w.fragment) s += '<span class="tag">殘篇</span>';
+    if (w.variants && w.variants.length) s += '<span class="tag warn">異文 ' + w.variants.length + '</span>';
+    if (!w.source2) s += '<span class="tag">單源</span>';
+    if (w.year) s += '<span class="tag">' + w.year + '</span>';
+    return s;
+  }
+
+  /* ---------- 首頁 ---------- */
+  function renderHome() {
+    setTitle(''); setNav('');
+    const epi = DATA.ci.find((w) => w.first_line === '莫聽穿林打葉聲');
+    let epigraph = '';
+    if (epi) {
+      const line = epi.text.find((l) => l.indexOf('吟嘯且徐行') >= 0) || '';
+      epigraph = '<p class="epigraph"><a href="#/ci/' + epi.id + '">' + esc(line) + '</a><br><span class="small">——' + esc(epi.title) + '</span></p>';
+    }
+    const variantCount = DATA.ci.reduce((n, w) => n + (w.variants ? w.variants.length : 0), 0);
+    const bar = DATA.timeline.map((t) => {
+      const p = t.place[t.place.length - 1];
+      return '<a href="#/year/' + t.year + '" title="' + t.year + ' ' + esc(t.era) + ' · ' + esc(placeName(p)) + '" style="background:' + (PLACE_COLORS[p] || '#ccc') + '"></a>';
+    }).join('');
+    const used = [];
+    DATA.timeline.forEach((t) => t.place.forEach((p) => { if (used.indexOf(p) < 0) used.push(p); }));
+    const legend = used.map((p) => '<span><i style="background:' + PLACE_COLORS[p] + '"></i>' + esc(placeName(p)) + '</span>').join('');
+
+    app.innerHTML =
+      '<section class="hero"><h1>吟嘯且徐行</h1>' + epigraph + '</section>' +
+      '<div class="stats">' +
+      '<div class="stat"><b>' + DATA.ci.length + '</b><span>東坡詞</span></div>' +
+      '<div class="stat"><b>' + DATA.timeline.length + '</b><span>年表（1037–1101）</span></div>' +
+      '<div class="stat"><b>' + DATA.places.length + '</b><span>行跡地點</span></div>' +
+      '<div class="stat"><b>' + variantCount + '</b><span>待審異文</span></div>' +
+      '</div>' +
+      '<h2>一生行跡</h2><p class="muted small">每一格為一年，顏色表示該年所在之地。點擊進入該年。</p>' +
+      '<div class="lifebar">' + bar + '</div>' +
+      '<div class="lifebar-axis"><span>1037 眉山</span><span>1080 黃州</span><span>1101 常州</span></div>' +
+      '<div class="legend">' + legend + '</div>' +
+      '<h2>建設進度</h2><ul class="small">' +
+      '<li>第一版（進行中）：東坡詞 ' + DATA.ci.length + ' 首已導入，異文表待審；年表骨架已建立，事件待逐條核對。</li>' +
+      '<li>第二版：行跡地圖與人物頁。</li><li>第三版：詩。第四版：文。</li></ul>';
+  }
+
+  /* ---------- 詞作列表 ---------- */
+  function renderCiList(params) {
+    setTitle('東坡詞'); setNav('ci');
+    const cipais = {};
+    DATA.ci.forEach((w) => { cipais[w.cipai] = (cipais[w.cipai] || 0) + 1; });
+    const opts = Object.keys(cipais).sort((a, b) => cipais[b] - cipais[a])
+      .map((c) => '<option value="' + esc(c) + '">' + esc(c) + '（' + cipais[c] + '）</option>').join('');
+    app.innerHTML =
+      '<h1>東坡詞</h1>' +
+      '<div class="toolbar">' +
+      '<input type="search" id="q" placeholder="搜尋詞牌、首句、小序、正文" value="' + esc(params.get('q') || '') + '">' +
+      '<select id="cp"><option value="">全部詞牌</option>' + opts + '</select>' +
+      '<label><input type="checkbox" id="vo"> 只看有異文</label>' +
+      '<label><input type="checkbox" id="yo"> 只看已繫年</label>' +
+      '</div><p class="count" id="count"></p><ul class="work-list" id="list"></ul>';
+    const q = document.getElementById('q'), cp = document.getElementById('cp');
+    const vo = document.getElementById('vo'), yo = document.getElementById('yo');
+    cp.value = params.get('cipai') || '';
+    vo.checked = params.get('v') === '1';
+    yo.checked = params.get('y') === '1';
+
+    function update() {
+      const term = q.value.trim();
+      const items = DATA.ci.filter((w) => {
+        if (cp.value && w.cipai !== cp.value) return false;
+        if (vo.checked && !(w.variants && w.variants.length)) return false;
+        if (yo.checked && !w.year) return false;
+        if (!term) return true;
+        return (w.title + (w.preface || '') + w.text.join('')).indexOf(term) >= 0;
+      });
+      document.getElementById('count').textContent = '共 ' + items.length + ' 首';
+      document.getElementById('list').innerHTML = items.map((w) =>
+        '<li><span class="wid">' + w.id + '</span><span class="wt"><a href="#/ci/' + w.id + '">' + esc(w.title) + '</a>' + tags(w) +
+        (w.preface ? '<span class="wp">' + esc(w.preface.length > 40 ? w.preface.slice(0, 40) + '……' : w.preface) + '</span>' : '') +
+        '</span></li>').join('');
+      const sp = new URLSearchParams();
+      if (term) sp.set('q', term);
+      if (cp.value) sp.set('cipai', cp.value);
+      if (vo.checked) sp.set('v', '1');
+      if (yo.checked) sp.set('y', '1');
+      const h = '#/ci' + (sp.toString() ? '?' + sp.toString() : '');
+      if (location.hash !== h) history.replaceState(null, '', h);
+    }
+    [q, cp, vo, yo].forEach((el) => el.addEventListener('input', update));
+    update();
+  }
+
+  /* ---------- 單篇 ---------- */
+  function vcell(t, raw, v) {
+    if (!t) return '<span class="muted">（無）</span>';
+    // 簡繁轉換後字形相同者，附註底本原字形
+    return esc(t) + (v.base === v.other ? ' <span class="muted small">（原作' + esc(raw) + '）</span>' : '');
+  }
+
+  function variantCtx(v) {
+    // context 形如「前文〔異文〕後文」
+    return esc(v.context).replace('〔', '<b>').replace('〕', '</b>');
+  }
+
+  function renderCi(id) {
+    const idx = DATA.ciById[id];
+    if (idx == null) return renderNotFound();
+    const w = DATA.ci[idx];
+    setTitle(w.title); setNav('ci');
+    const prev = DATA.ci[idx - 1], next = DATA.ci[idx + 1];
+    const yearInfo = w.year
+      ? '<a href="#/year/' + w.year + '">' + w.year + '（' + esc(DATA.yearMap[w.year].era) + '）</a> <span class="muted">' + esc(w.year_note || '') + '</span>'
+      : '<span class="muted">待繫年</span>';
+    const placeInfo = w.place
+      ? esc(placeName(w.place)) + ' <span class="muted">' + esc(w.place_note || '') + '</span>'
+      : '<span class="muted">待考</span>';
+    let variants = '';
+    if (w.variants && w.variants.length) {
+      variants = '<h2>異文 <span class="muted small">（' + esc(w.variants_status) + '）</span></h2><div class="table-wrap"><table><tr><th>底本</th><th>校本</th><th>上下文（底本）</th></tr>' +
+        w.variants.map((v) => '<tr><td>' + vcell(v.base, v.base_s, v) + '</td><td>' + vcell(v.other, v.other_s, v) + '</td><td class="var-ctx">' + variantCtx(v) + '</td></tr>').join('') +
+        '</table></div><p class="muted small">異文據底本、校本原字形（簡體）比對，此處顯示繁體；只記錄，不取捨。</p>';
+    }
+    app.innerHTML =
+      '<article class="poem"><h1>' + esc(w.title) + tags(w) + '</h1>' +
+      (w.preface ? '<p class="preface">' + esc(w.preface) + '</p>' : '') +
+      '<div class="text" id="text">' + w.text.map((l) => '<p>' + esc(l) + '</p>').join('') + '</div>' +
+      '<p class="small"><button class="link" id="toggle">顯示底本原字形</button></p>' +
+      '</article>' +
+      '<section class="meta"><dl>' +
+      '<dt>編號</dt><dd>' + w.id + '</dd>' +
+      '<dt>詞牌</dt><dd><a href="#/ci?cipai=' + encodeURIComponent(w.cipai) + '">' + esc(w.cipai) + '</a></dd>' +
+      '<dt>繫年</dt><dd>' + yearInfo + '</dd>' +
+      '<dt>地點</dt><dd>' + placeInfo + '</dd>' +
+      '<dt>底本</dt><dd>chinese-poetry · ' + esc(w.source.path) + ' 第 ' + (w.source.index + 1) + ' 條</dd>' +
+      '<dt>校本</dt><dd>' + (w.source2 ? 'Werneror/Poetry · ' + esc(w.source2.file) + ' 第 ' + w.source2.row + ' 行 · 題作「' + esc(w.source2.title) + '」' : '<span class="muted">未收</span>') + '</dd>' +
+      '<dt>字形</dt><dd class="muted">' + esc(w.glyph_note) + '</dd>' +
+      '<dt>注釋</dt><dd class="muted">' + (w.notes ? esc(w.notes) + '（' + esc(w.notes_status) + '）' : '暫無') + '</dd>' +
+      '</dl></section>' + variants +
+      '<nav class="pager"><span>' + (prev ? '<a href="#/ci/' + prev.id + '">← ' + esc(prev.title) + '</a>' : '') + '</span>' +
+      '<span>' + (next ? '<a href="#/ci/' + next.id + '">' + esc(next.title) + ' →</a>' : '') + '</span></nav>';
+    let original = false;
+    document.getElementById('toggle').addEventListener('click', function () {
+      original = !original;
+      const lines = original ? w.text_original : w.text;
+      const box = document.getElementById('text');
+      box.classList.toggle('original', original);
+      box.innerHTML = lines.map((l) => '<p>' + esc(l) + '</p>').join('');
+      this.textContent = original ? '顯示繁體' : '顯示底本原字形';
+    });
+  }
+
+  /* ---------- 年表 ---------- */
+  function worksOfYear(y) {
+    return DATA.ci.filter((w) => w.year === y);
+  }
+
+  function yearBlock(t, full) {
+    const works = worksOfYear(t.year);
+    const dots = t.place.map((p) => '<span class="dot" style="background:' + (PLACE_COLORS[p] || '#ccc') + '"></span>' + esc(placeName(p))).join(' → ');
+    const quiet = !t.events.length && !works.length && !full;
+    let html = '<div class="tl-year' + (quiet ? ' quiet' : '') + '" id="y' + t.year + '">' +
+      '<div class="y"><b><a href="#/year/' + t.year + '">' + t.year + '</a></b><span>' + esc(t.era) + '</span><span>' + esc(t.ganzhi) + ' · ' + t.age + '歲</span></div><div>' +
+      '<div class="place">' + dots + (t.office ? ' · ' + esc(t.office) : '') + '</div>';
+    if (t.events.length) html += '<ul>' + t.events.map((e) => '<li>' + esc(e) + '</li>').join('') + '</ul>';
+    if (works.length) html += '<div class="small">詞作：' + works.map((w) => '<a href="#/ci/' + w.id + '">' + esc(w.title) + '</a>').join('、') + '</div>';
+    html += '</div></div>';
+    return html;
+  }
+
+  function renderTimeline() {
+    setTitle('年表'); setNav('timeline');
+    app.innerHTML = '<h1>年表</h1>' +
+      '<p class="muted small">年齡按虛歲計。事件為依通行生平整理的初稿，待與孔凡禮《蘇軾年譜》逐條核對；改元之年按新年號標記。</p>' +
+      DATA.timeline.map((t) => yearBlock(t, false)).join('');
+  }
+
+  function renderYear(y) {
+    const t = DATA.yearMap[y];
+    if (!t) return renderNotFound();
+    setTitle(y + ' ' + t.era); setNav('timeline');
+    const prev = DATA.yearMap[y - 1], next = DATA.yearMap[y + 1];
+    app.innerHTML = '<h1>' + y + ' · ' + esc(t.era) + '</h1>' +
+      '<p class="muted">' + esc(t.emperor) + ' · ' + esc(t.ganzhi) + ' · 蘇軾' + t.age + '歲（虛歲）</p>' +
+      yearBlock(t, true) +
+      (t.status ? '<p class="muted small">' + esc(t.status) + '；依據：' + esc(t.source) + '</p>' : '') +
+      '<nav class="pager"><span>' + (prev ? '<a href="#/year/' + prev.year + '">← ' + prev.year + '</a>' : '') + '</span>' +
+      '<span><a href="#/timeline">全部年表</a></span>' +
+      '<span>' + (next ? '<a href="#/year/' + next.year + '">' + next.year + ' →</a>' : '') + '</span></nav>';
+  }
+
+  /* ---------- 異文表 ---------- */
+  function renderVariants() {
+    setTitle('異文表'); setNav('variants');
+    const rows = [];
+    DATA.ci.forEach((w) => (w.variants || []).forEach((v) => rows.push([w, v])));
+    const works = DATA.ci.filter((w) => w.variants && w.variants.length).length;
+    app.innerHTML = '<h1>異文表</h1>' +
+      '<p class="small">底本 chinese-poetry 與校本 Werneror/Poetry 逐字比對（不計標點；繁體轉換後字形相同者附註原字形），共 <b>' + rows.length + '</b> 條，涉及 ' + works + ' 首。異文只記錄，不自動取捨，待主人審定。可下載 <a href="reports/ci_variants.csv">CSV</a> 填寫「decision」欄。</p>' +
+      '<div class="table-wrap"><table><tr><th>作品</th><th>底本</th><th>校本</th><th>上下文</th></tr>' +
+      rows.map(([w, v]) => '<tr><td><a href="#/ci/' + w.id + '">' + esc(w.title) + '</a></td><td>' + vcell(v.base, v.base_s, v) + '</td><td>' + vcell(v.other, v.other_s, v) + '</td><td class="var-ctx">' + variantCtx(v) + '</td></tr>').join('') +
+      '</table></div>';
+  }
+
+  /* ---------- 凡例 ---------- */
+  function renderAbout() {
+    setTitle('凡例'); setNav('about');
+    app.innerHTML = '<h1>凡例</h1><div class="prose">' +
+      '<p>「吟嘯且徐行」是蘇軾（蘇東坡，1037–1101）作品全集與年表網站，目標是收錄其存世全部作品，並將每篇作品掛在可瀏覽的年表上，按年份、地點、人物互相關聯。網站名出自〈定風波·莫聽穿林打葉聲〉。</p>' +
+      '<h2>原則</h2><ul>' +
+      '<li><b>原文零生成</b>：所有原文由腳本自數據源導入，不由人工智能手打、補字或修正。疑誤只標記，不逕改。</li>' +
+      '<li><b>雙源校對</b>：每批作品至少與兩個來源比對，差異逐條記入異文表，交主人判斷。</li>' +
+      '<li><b>來源可追溯</b>：每篇作品記錄所據數據集與條目；每條繫年記錄依據。</li>' +
+      '<li><b>存疑從寬</b>：繫年、真偽有爭議者標注存疑，不強行定論。</li></ul>' +
+      '<h2>字形</h2><p>兩個數據源皆為簡體。本站以 OpenCC（臺灣通行字形，不轉換詞彙）機械轉為繁體，並對「云／雲」「余／餘」「里／裡」等一字多形者加上下文規則；仍可能有誤，每篇可切換查看底本原字形。待覆核字形的位置列於 <a href="reports/ci_glyph_review.csv">字形覆核表</a>。</p>' +
+      '<h2>繫年</h2><p>目前僅對題序中明載年號紀年或干支者推定年份（干支推定者標「待審」），其餘待依孔凡禮《蘇軾年譜》、各家《東坡樂府》箋注逐首繫年。</p>' +
+      '<h2>數據來源</h2><ul>' +
+      '<li>底本：<a href="https://github.com/chinese-poetry/chinese-poetry">chinese-poetry</a>「宋词」，MIT 許可。</li>' +
+      '<li>校本：<a href="https://github.com/Werneror/Poetry">Werneror/Poetry</a>「宋」，MIT 許可；小序亦取自此本題目欄。</li>' +
+      '<li>校勘與繫年參考：中華書局《蘇軾詩集》《蘇軾文集》、孔凡禮《蘇軾年譜》等。僅引事實與出處，不錄其注釋校記。</li></ul>' +
+      '</div>';
+  }
+
+  function renderNotFound() {
+    setTitle('找不到頁面'); setNav('');
+    app.innerHTML = '<h1>找不到頁面</h1><p><a href="#/">回首頁</a></p>';
+  }
+
+  function route() {
+    const h = location.hash.replace(/^#/, '') || '/';
+    const [path, qs] = h.split('?');
+    const params = new URLSearchParams(qs || '');
+    const parts = path.split('/').filter(Boolean);
+    window.scrollTo(0, 0);
+    if (!parts.length) renderHome();
+    else if (parts[0] === 'ci' && parts[1]) renderCi(parts[1]);
+    else if (parts[0] === 'ci') renderCiList(params);
+    else if (parts[0] === 'timeline') renderTimeline();
+    else if (parts[0] === 'year') renderYear(parseInt(parts[1], 10));
+    else if (parts[0] === 'variants') renderVariants();
+    else if (parts[0] === 'about') renderAbout();
+    else renderNotFound();
+    if (typeof gtag === 'function') gtag('event', 'page_view', { page_path: '/' + path });
+  }
+
+  load().then(() => {
+    window.addEventListener('hashchange', route);
+    route();
+  }).catch((e) => {
+    app.innerHTML = '<p>數據載入失敗：' + esc(e.message) + '</p>';
+  });
+})();

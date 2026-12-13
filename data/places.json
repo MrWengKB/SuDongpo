@@ -1,0 +1,172 @@
+[
+ {
+  "id": "meishan",
+  "song_name": "眉州眉山",
+  "modern_name": "四川省眉山市",
+  "lat": 30.048,
+  "lng": 103.831,
+  "periods": [
+   "1037–1056",
+   "1057–1059",
+   "1066–1068"
+  ]
+ },
+ {
+  "id": "bianjing",
+  "song_name": "東京開封府（汴京）",
+  "modern_name": "河南省開封市",
+  "lat": 34.797,
+  "lng": 114.308,
+  "periods": [
+   "1056–1057",
+   "1060–1061",
+   "1065–1066",
+   "1069–1071",
+   "1085–1089",
+   "1091",
+   "1092–1093"
+  ]
+ },
+ {
+  "id": "fengxiang",
+  "song_name": "鳳翔府",
+  "modern_name": "陝西省寶雞市鳳翔區",
+  "lat": 34.521,
+  "lng": 107.392,
+  "periods": [
+   "1061–1064"
+  ]
+ },
+ {
+  "id": "hangzhou",
+  "song_name": "杭州",
+  "modern_name": "浙江省杭州市",
+  "lat": 30.259,
+  "lng": 120.149,
+  "periods": [
+   "1071–1074",
+   "1089–1091"
+  ]
+ },
+ {
+  "id": "mizhou",
+  "song_name": "密州",
+  "modern_name": "山東省諸城市",
+  "lat": 35.996,
+  "lng": 119.41,
+  "periods": [
+   "1074–1076"
+  ]
+ },
+ {
+  "id": "xuzhou",
+  "song_name": "徐州（彭城）",
+  "modern_name": "江蘇省徐州市",
+  "lat": 34.261,
+  "lng": 117.185,
+  "periods": [
+   "1077–1079"
+  ]
+ },
+ {
+  "id": "huzhou",
+  "song_name": "湖州（吳興）",
+  "modern_name": "浙江省湖州市",
+  "lat": 30.894,
+  "lng": 120.088,
+  "periods": [
+   "1079"
+  ]
+ },
+ {
+  "id": "huangzhou",
+  "song_name": "黃州",
+  "modern_name": "湖北省黃岡市黃州區",
+  "lat": 30.447,
+  "lng": 114.879,
+  "periods": [
+   "1080–1084"
+  ]
+ },
+ {
+  "id": "jinling",
+  "song_name": "江寧府（金陵）",
+  "modern_name": "江蘇省南京市",
+  "lat": 32.06,
+  "lng": 118.797,
+  "periods": [
+   "1084"
+  ]
+ },
+ {
+  "id": "changzhou",
+  "song_name": "常州（毗陵）",
+  "modern_name": "江蘇省常州市",
+  "lat": 31.811,
+  "lng": 119.974,
+  "periods": [
+   "1084–1085",
+   "1101"
+  ]
+ },
+ {
+  "id": "dengzhou",
+  "song_name": "登州",
+  "modern_name": "山東省煙臺市蓬萊區",
+  "lat": 37.811,
+  "lng": 120.758,
+  "periods": [
+   "1085"
+  ]
+ },
+ {
+  "id": "yingzhou",
+  "song_name": "潁州",
+  "modern_name": "安徽省阜陽市",
+  "lat": 32.89,
+  "lng": 115.814,
+  "periods": [
+   "1091–1092"
+  ]
+ },
+ {
+  "id": "yangzhou",
+  "song_name": "揚州",
+  "modern_name": "江蘇省揚州市",
+  "lat": 32.394,
+  "lng": 119.413,
+  "periods": [
+   "1092"
+  ]
+ },
+ {
+  "id": "dingzhou",
+  "song_name": "定州",
+  "modern_name": "河北省定州市",
+  "lat": 38.516,
+  "lng": 114.99,
+  "periods": [
+   "1093–1094"
+  ]
+ },
+ {
+  "id": "huizhou",
+  "song_name": "惠州",
+  "modern_name": "廣東省惠州市",
+  "lat": 23.111,
+  "lng": 114.416,
+  "periods": [
+   "1094–1097"
+  ]
+ },
+ {
+  "id": "danzhou",
+  "song_name": "儋州（昌化軍）",
+  "modern_name": "海南省儋州市中和鎮",
+  "lat": 19.745,
+  "lng": 109.348,
+  "periods": [
+   "1097–1100"
+  ]
+ }
+]
