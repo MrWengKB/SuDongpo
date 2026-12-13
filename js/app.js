@@ -40,6 +40,7 @@
     let s = '';
     if (w.fragment) s += '<span class="tag">殘篇</span>';
     if (w.variants && w.variants.length) s += '<span class="tag warn">異文 ' + w.variants.length + '</span>';
+    if (w.buyi) s += '<span class="tag">補遺</span>';
     if (!w.source2) s += '<span class="tag">單源</span>';
     if (w.year) s += '<span class="tag">' + w.year + '</span>';
     return s;
@@ -70,9 +71,9 @@
       '<div class="lifebar">' + bar + '</div>' +
       '<div class="legend">' + legend + '</div>' +
       '<h2>建設進度</h2><ul class="small">' +
-      '<li><b>詞</b>（完成）：' + DATA.ci.length + ' 首，兩本對校，異文從校本並附校記；簡繁字形已初步覆核；' + DATA.ci.filter((w) => w.year).length + ' 首據朱祖謀《東坡樂府》編年本繫年。</li>' +
-      '<li><b>詩</b>（已導入，待審）：2,824 首，兩本對校；1,208 處異文待主人審定。繫年 402 首（題目紀年、王宗稷《年譜》、底本編次），另 1,783 首據編次得年份區間。</li>' +
-      '<li><b>文</b>（已導入，待審）：2,583 篇，據《東坡全集》四庫本；217 篇篇題為推定，待審；尚缺第二校本。繫年 285 篇（篇首、篇末紀年及王譜）。標點：據維基文庫《東坡全集》有標點本（與四庫本同卷次）及志林等單篇，2,414 篇已逐字對齊加標點，可切換回四庫原式；其餘 169 篇暫無標點。</li>' +
+      '<li><b>詞</b>（完成）：' + DATA.ci.length + ' 首。其中 ' + DATA.ci.filter((w) => !w.buyi).length + ' 首兩本對校，異文從校本並附校記，簡繁字形已初步覆核；' + DATA.ci.filter((w) => w.buyi).length + ' 首據維基文庫《東坡全集》補遺新增（單源，待審）；並以補遺繁體本比對 297 首，改正轉換選字 6 處，列異文校記 366 條（194 首）。' + DATA.ci.filter((w) => w.year).length + ' 首已繫年（朱祖謀《東坡樂府》編年本等）。</li>' +
+      '<li><b>詩</b>（已導入，待審）：2,824 首，兩本對校；1,208 處異文待主人審定。另據維基文庫《東坡全集》補遺新增 1 首（單源；補遺 149 首中 140 首本站已收）。繫年 402 首（題目紀年、王宗稷《年譜》、底本編次），另 1,783 首據編次得年份區間。</li>' +
+      '<li><b>文</b>（已導入，待審）：2,583 篇，據《東坡全集》四庫本；217 篇篇題為推定，待審；尚缺第二校本。繫年 285 篇（篇首、篇末紀年及王譜）。另據維基文庫《東坡全集》補遺新增 1023 篇（四庫本未收，主要是尺牘、題跋；照錄原頁標點），其中 171 篇已繫年（紀年或地名推定，各注依據）。標點：據維基文庫《東坡全集》有標點本（與四庫本同卷次）及志林等單篇，2,415 篇已逐字對齊加標點，可切換回四庫原式；其餘 168 篇暫無標點。</li>' +
       '<li><b>年表</b>（核查中）：已與《宋史》本傳、維基百科、朱本詞序、王宗稷《東坡先生年譜》及兩種網友年譜逐條核查——已核 ' + tlCount('已核') + '、有出入 ' + tlCount('有出入') + '、未見 ' + tlCount('未見於所據史料') + '；各年頁面附王譜原文與史料摘句。其餘待依孔凡禮《蘇軾年譜》核定。</li>' +
       '<li><b>行跡與人物</b>（第一版）：<a href="#/map">行跡地圖</a>按年表標出 ' + DATA.places.length + ' 處地點；<a href="#/people">人物頁</a> ' + DATA.people.length + ' 人，簡介引維基百科，並列出年表、王譜、詞題序中的出處。</li></ul>';
   }
@@ -148,8 +149,8 @@
     const prev = DATA.ci[idx - 1], next = DATA.ci[idx + 1];
     const yearInfo = (w.year
       ? '<a href="#/year/' + w.year + '">' + w.year + '（' + esc(DATA.yearMap[w.year].era) + '）</a>' + (w.year_disputed ? '<span class="tag warn">存疑</span>' : '') +
-        '<br><span class="muted small">' + esc(w.year_note || '') + '</span>'
-      : '<span class="muted">待繫年</span>' + (w.year_note ? '<br><span class="muted small">' + esc(w.year_note) + '</span>' : '')) +
+        '<br><span class="src">' + esc(w.year_note || '') + '</span>'
+      : '<span class="muted">待繫年</span>' + (w.year_note ? '<br><span class="src">' + esc(w.year_note) + '</span>' : '')) +
       (w.year_alt && w.year_alt.length ? '<br><span class="muted small">另說：' + w.year_alt.map((a) => '<a href="#/year/' + a.year + '">' + a.year + '</a>（' + esc(a.note) + '）').join('；') + '</span>' : '');
     const placeInfo = w.place
       ? esc(placeName(w.place)) + ' <span class="muted">' + esc(w.place_note || '') + '</span>'
@@ -164,20 +165,23 @@
       '<article class="poem"><h1>' + esc(w.title) + tags(w) + '</h1>' +
       (w.preface ? '<p class="preface">' + esc(w.preface) + '</p>' : '') +
       '<div class="text" id="text">' + w.text.map((l) => '<p>' + esc(l) + '</p>').join('') + '</div>' +
-      '<p class="small views">' + [['text', '定本']].concat(w.text_base ? [['text_base', '底本']] : []).concat([['text_adopted_s', '簡體原字形']])
+      (w.attribution_note ? '<p class="small"><span class="tag warn">作者存疑</span> 原頁題注：' + esc(w.attribution_note) + '</p>' : '') +
+      (w.buyi ? '<p class="small muted">補遺篇目；正文與標點照錄維基文庫原頁，單源，待審。</p>' : '<p class="small views">' + [['text', '定本']].concat(w.text_base ? [['text_base', '底本']] : []).concat([['text_adopted_s', '簡體原字形']])
         .map((v, i) => '<button class="link' + (i ? '' : ' on') + '" data-view="' + v[0] + '">' + v[1] + '</button>').join(' · ') +
-      (w.text_note ? '<br><span class="muted">' + esc(w.text_note) + '</span>' : '') + '</p>' +
+      (w.text_note ? '<br><span class="muted">' + esc(w.text_note) + '</span>' : '') + '</p>') +
       (function () {
         const notes = (w.variants || []).filter((v) => v.note);
         return notes.length ? '<ol class="jiaoji">' + notes.map((v) => '<li>' + esc(v.note) + '</li>').join('') + '</ol>' : '';
       })() +
+      (w.buyi_jiao ? '<h2 class="small">補遺本異文</h2><ol class="jiaoji">' + w.buyi_jiao.items.map((v) => '<li>「' + esc(v.ours || '（無）') + '」，<a href="' + esc(w.buyi_jiao.url) + '">' + esc(w.buyi_jiao.source) + '</a>作「' + esc(v.buyi || '（無）') + '」。<span class="muted">（' + esc(v.context) + '）</span></li>').join('') + '</ol><p class="src">正文不據此改；僅列出供參考。</p>' : '') +
+      (w.buyi_glyph ? '<p class="src">繁體選字與補遺本不同：' + w.buyi_glyph.map((g) => '「' + esc(g.ours) + '」補遺作「' + esc(g.buyi) + '」（' + esc(g.context) + '）').join('；') + '。待審。</p>' : '') +
       '</article>' +
       '<section class="meta"><dl>' +
       '<dt>編號</dt><dd>' + w.id + '</dd>' +
       '<dt>詞牌</dt><dd><a href="#/ci?cipai=' + encodeURIComponent(w.cipai) + '">' + esc(w.cipai) + '</a></dd>' +
       '<dt>繫年</dt><dd>' + yearInfo + '</dd>' +
       '<dt>地點</dt><dd>' + placeInfo + '</dd>' +
-      '<dt>底本</dt><dd>chinese-poetry · ' + esc(w.source.path) + ' 第 ' + (w.source.index + 1) + ' 條</dd>' +
+      '<dt>底本</dt><dd>' + (w.buyi ? '<a href="' + esc(w.source.url) + '">' + esc(w.source.dataset) + '</a>' : 'chinese-poetry · ' + esc(w.source.path) + ' 第 ' + (w.source.index + 1) + ' 條') + '</dd>' +
       '<dt>校本</dt><dd>' + (w.source2 ? 'Werneror/Poetry · ' + esc(w.source2.file) + ' 第 ' + w.source2.row + ' 行 · 題作「' + esc(w.source2.title) + '」' : '<span class="muted">未收</span>') + '</dd>' +
       (w.zhu && w.zhu.note ? '<dt>朱本案語</dt><dd class="small">' + esc(w.zhu.note) + '<br><span class="muted">朱祖謀《東坡樂府》' + esc(w.zhu.vol) + '，原書無標點</span></dd>' : '') +
       '<dt>字形</dt><dd class="muted">' + esc(w.glyph_note) + '</dd>' +
@@ -215,7 +219,7 @@
     }
     const note = kind === 'shi'
       ? '底本 chinese-poetry 全宋詩，校本 Werneror/Poetry；異文待主人審閱。'
-      : '照錄維基文庫《東坡全集》四庫全書本（卷三十三至一百十五，無標點）；單源，待以第二來源校對。';
+      : '照錄維基文庫《東坡全集》四庫全書本（卷三十三至一百十五），標點據有標點本逐字對齊；另收該本補遺中四庫本未收者（標「補遺」）。單源，待以第二來源校對。';
     app.innerHTML = '<h1>' + (kind === 'shi' ? '東坡詩' : '東坡文') + '</h1><p class="muted small">' + note + '</p>' +
       '<div class="toolbar"><input type="search" id="q" placeholder="搜尋題目、正文" value="' + esc(params.get('q') || '') + '">' + catSel +
       '<label><input type="checkbox" id="yo"> 只看已繫年</label>' +
@@ -229,6 +233,7 @@
       document.getElementById('list').innerHTML = items.slice(0, limit).map((w) =>
         '<li><span class="wid">' + w.id + '</span><span class="wt"><a href="#/' + kind + '/' + w.id + '">' + esc(w.title) + '</a>' +
         (w.category ? '<span class="tag">' + esc(w.category) + '</span>' : '') +
+        (w.buyi ? '<span class="tag">補遺</span>' : '') +
         (w.variants && w.variants.length ? '<span class="tag warn">異文 ' + w.variants.length + '</span>' : '') +
         (w.year ? '<span class="tag">' + w.year + '</span>' : '') + '</span></li>').join('');
       document.getElementById('more').hidden = items.length <= limit;
@@ -260,21 +265,26 @@
     const prev = DATA[kind][idx - 1], next = DATA[kind][idx + 1];
     const yearInfo = (w.year
       ? '<a href="#/year/' + w.year + '">' + w.year + '（' + esc(DATA.yearMap[w.year].era) + '）</a>' + (w.year_disputed ? '<span class="tag warn">存疑</span>' : '') +
-        (w.year_basis ? ' <span class="muted small">據' + esc(w.year_basis) + '</span>' : '')
+        (w.year_basis ? ' <span class="src">據' + esc(w.year_basis) + '</span>' : '')
       : '<span class="muted">' + (w.year_range ? '約 ' + w.year_range.join('–') + ' 年間（未定）' : '待繫年') + '</span>') +
-      (w.year_note ? '<br><span class="muted small">' + esc(w.year_note) + '</span>' : '') +
+      (w.year_note ? '<br><span class="src">' + esc(w.year_note) + '</span>' : '') +
       (w.year_alt && w.year_alt.length ? '<br><span class="muted small">另說：' + w.year_alt.map((a) => '<a href="#/year/' + a.year + '">' + a.year + '</a>（' + esc(a.note) + '）').join('；') + '</span>' : '');
     let variants = '';
     if (w.variants && w.variants.length) {
       variants = '<h2>異文 <span class="muted small">（' + esc(w.variants_status) + '）</span></h2><div class="table-wrap"><table><tr><th>底本</th><th>校本</th><th>上下文（底本）</th></tr>' +
         w.variants.map((v) => '<tr><td>' + (esc(v.base) || '（無）') + '</td><td>' + (esc(v.other) || '（無）') + '</td><td class="var-ctx">' + variantCtx(v) + '</td></tr>').join('') + '</table></div>';
     }
-    const src = kind === 'shi'
+    const src = w.buyi
+      ? '<a href="' + esc(w.source.url) + '">' + esc(w.source.dataset) + '</a>'
+      : kind === 'shi'
       ? 'chinese-poetry · ' + esc(w.source.path) + ' 第 ' + (w.source.index + 1) + ' 條'
       : '<a href="' + esc(w.source.url) + '">' + esc(w.source.dataset) + ' ' + esc(w.source.vol) + '</a>';
     app.innerHTML = '<article class="poem"><h1>' + esc(w.title) + (w.title_inferred ? '<span class="tag warn">篇題待審</span>' : '') + '</h1>' +
       (w.subtitle ? '<p class="preface">' + esc(w.subtitle) + '</p>' : '') +
-      (kind === 'wen'
+      (w.attribution_note ? '<p class="small"><span class="tag warn">作者存疑</span> 原頁題注：' + esc(w.attribution_note) + '</p>' : '') +
+      (kind === 'wen' && w.buyi
+        ? '<div class="text prose-text">' + w.text.map((l) => '<p>' + esc(l) + '</p>').join('') + '</div><p class="small muted">補遺篇目，四庫本未收；正文與標點照錄維基文庫原頁。</p>'
+        : kind === 'wen'
         ? (w.text_punct
           ? '<div class="view-toggle small"><a href="#" data-v="p" class="on">標點本</a> · <a href="#" data-v="o">四庫原式（無標點）</a></div>' +
             '<div class="text prose-text" data-view="p">' + w.text_punct.map((l) => '<p>' + esc(l) + '</p>').join('') + '</div>' +
@@ -286,6 +296,7 @@
       (w.category ? '<dt>文體</dt><dd><a href="#/wen?cat=' + encodeURIComponent(w.category) + '">' + esc(w.category) + '</a></dd>' : '') +
       '<dt>繫年</dt><dd>' + yearInfo + '</dd><dt>出處</dt><dd>' + src + '</dd>' +
       '<dt>校本</dt><dd>' + (w.source2 ? 'Werneror/Poetry · ' + esc(w.source2.file) + ' 第 ' + w.source2.row + ' 行' : '<span class="muted">' + esc(w.variants_status) + '</span>') + '</dd>' +
+      (w.notes ? '<dt>原注</dt><dd class="small">' + esc(w.notes) + '</dd>' : '') +
       '<dt>字形</dt><dd class="muted">' + esc(w.glyph_note) + (w.missing_chars ? '；四庫本缺字 ' + w.missing_chars + ' 處以□標示' : '') + '</dd></dl></section>' + variants +
       '<nav class="pager"><span>' + (prev ? '<a href="#/' + kind + '/' + prev.id + '">← ' + esc(prev.title) + '</a>' : '') + '</span>' +
       '<span>' + (next ? '<a href="#/' + kind + '/' + next.id + '">' + esc(next.title) + ' →</a>' : '') + '</span></nav>';
@@ -312,7 +323,7 @@
       const ev = typeof e === 'string' ? { text: e } : e;
       const cls = ev.status === '已核' ? 'ok' : ev.status === '有出入' ? 'warn' : 'none';
       return '<li>' + esc(ev.text) + (ev.status ? '<span class="tag st-' + cls + '">' + esc(ev.status) + '</span>' : '') +
-        (full && (ev.note || (ev.sources && ev.sources.length)) ? '<br><span class="muted small">' + esc(ev.note || '') + (ev.sources && ev.sources.length ? '（' + ev.sources.map(esc).join('；') + '）' : '') + '</span>' : '') + '</li>';
+        (full && (ev.note || (ev.sources && ev.sources.length)) ? '<br><span class="src">' + esc(ev.note || '') + (ev.sources && ev.sources.length ? '（' + ev.sources.map(esc).join('；') + '）' : '') + '</span>' : '') + '</li>';
     }).join('') + '</ul>';
     if (works.length) html += '<div class="small">詞作：' + works.map((w) => '<a href="#/ci/' + w.id + '">' + esc(w.title) + '</a>').join('、') + '</div>';
     if (full) {
@@ -320,8 +331,8 @@
         const ws = (DATA[k] || []).filter((w) => w.year === t.year);
         if (ws.length) html += '<div class="small">' + KINDS[k] + '：' + ws.map((w) => '<a href="#/' + k + '/' + w.id + '">' + esc(w.title) + '</a>').join('、') + '</div>';
       });
-      if (t.wang) html += '<div class="refs wang"><b>王宗稷《東坡先生年譜》</b>' + t.wang.text.map((p) => '<p class="prose-text">' + esc(p) + '</p>').join('') + '<div class="small muted">——<a href="' + esc(t.wang.url) + '">' + esc(t.wang.source) + '</a>；原文無標點，照錄</div></div>';
-      if (t.refs && t.refs.length) html += '<div class="refs small"><b>史料摘句</b><ul>' + t.refs.map((r) => '<li>' + esc(r.text) + ' <span class="muted">——<a href="' + esc(r.url) + '">' + esc(r.source) + '</a></span></li>').join('') + '</ul></div>';
+      if (t.wang) html += '<div class="refs wang"><b>王宗稷《東坡先生年譜》</b>' + t.wang.text.map((p) => '<p class="prose-text">' + esc(p) + '</p>').join('') + '<div class="src">——<a href="' + esc(t.wang.url) + '">' + esc(t.wang.source) + '</a>；原文無標點，照錄</div></div>';
+      if (t.refs && t.refs.length) html += '<div class="refs small"><b>史料摘句</b><ul>' + t.refs.map((r) => '<li>' + esc(r.text) + ' <span class="src">——<a href="' + esc(r.url) + '">' + esc(r.source) + '</a></span></li>').join('') + '</ul></div>';
     } else if (t.refs && t.refs.length) {
       html += '<div class="small muted">史料摘句 ' + t.refs.length + ' 條</div>';
     }
@@ -383,6 +394,7 @@
       '<li>底本：<a href="https://github.com/chinese-poetry/chinese-poetry">chinese-poetry</a>「宋词」，MIT 許可。</li>' +
       '<li>校本：<a href="https://github.com/Werneror/Poetry">Werneror/Poetry</a>「宋」，MIT 許可；小序亦取自此本題目欄。</li>' +
       '<li>詩：底本 chinese-poetry「全唐诗」目錄下之宋詩數據（作者「蘇軾」，繁體，MIT）；校本 Werneror/Poetry。異文待主人審閱。</li>' +
+      '<li>補遺：維基文庫<a href="https://zh.wikisource.org/wiki/%E6%9D%B1%E5%9D%A1%E5%85%A8%E9%9B%86">《東坡全集》</a>目錄卷一百十五之後的「補遺」（四庫本未收），與本站已有作品比對去重後，分入詩、詞、文；正文、標點照錄原頁。繫年依題中或篇首篇末紀年，或篇中所言地名（只限年表中僅居留一段時期之地，暫繫居留首年），各注依據；目錄連到消歧義頁的 33 條未收。比對結果見 reports/buyi.json、reports/ci_buyi_compare.csv。</li>' +
       '<li>文、奏議、書信、題跋等：<a href="https://zh.wikisource.org/wiki/%E6%9D%B1%E5%9D%A1%E5%85%A8%E9%9B%86_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)">維基文庫《東坡全集》四庫全書本</a>卷三十三至一百十五，照錄原文；標點據維基文庫<a href="https://zh.wikisource.org/wiki/%E6%9D%B1%E5%9D%A1%E5%85%A8%E9%9B%86">《東坡全集》有標點本</a>逐字對齊移入，正文用字不改；未有原標記的篇題由程式推斷，標「篇題待審」。</li>' +
       '<li>年表史料摘句：《宋史》卷三百三十八〈蘇軾傳〉（維基文庫點校本）、維基百科〈蘇軾〉（CC BY-SA 4.0），只摘原句，逐條附出處。</li>' +
       '<li>行跡與人物：底圖 <a href="https://www.naturalearthdata.com/">Natural Earth</a> 1:50m（公有領域）；今地座標、人物簡介取維基百科各條目（CC BY-SA 4.0）；居留年份、人物出處由本站年表、王宗稷《年譜》、詞題序機械計算與檢索。</li>' +
@@ -443,7 +455,7 @@
     if (!p) return renderNotFound();
     setTitle(p.name); setNav('people');
     let html = '<h1>' + esc(p.name) + (p.years ? ' <span class="muted small">' + esc(p.years) + '</span>' : '') + '</h1>';
-    if (p.bio) html += '<blockquote class="bio">' + esc(p.bio.text) + '<div class="small muted">——<a href="' + esc(p.bio.url) + '">' + esc(p.bio.source) + '</a>（' + esc(p.bio.license) + '）</div></blockquote>';
+    if (p.bio) html += '<blockquote class="bio">' + esc(p.bio.text) + '<div class="src">——<a href="' + esc(p.bio.url) + '">' + esc(p.bio.source) + '</a>（' + esc(p.bio.license) + '）</div></blockquote>';
     else html += '<p class="small muted">' + esc(p.bio_note || '') + '</p>';
     html += '<p class="small muted">檢索詞：' + p.keys.map(esc).join('、') + '</p>';
     const groups = { '年表': [], '王譜': [], '詞': [] };

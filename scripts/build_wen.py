@@ -95,8 +95,10 @@ def parse_vol(vol):
 def main():
     out, n = [], 0
     for vol in range(33, 116):
-        cat = category(vol)
         for w in parse_vol(vol):
+            cat = category(vol)
+            if vol == 115 and re.search(r'[閤閣][一二三四五六七八九]首$', w['title']):
+                cat = '帖子詞'  # 卷一百十五卷首的春帖子詞、端午帖子詞：五言、七言絕句，貼於宮中門帳；其後賀詞語、教坊詞為樂語
             n += 1
             head = w['title'] + ''.join(w['paras'])[:80]
             year, note = year_from_text(T2S.convert(head))

@@ -101,6 +101,8 @@ def main():
     for kind in ['shi', 'wen']:
         p = os.path.join(ROOT, 'data', kind + '.json')
         works = json.load(open(p, encoding='utf8'))
+        buyi = [w for w in works if w.get('buyi')]  # 補遺篇目由 build_buyi.py 另行繫年，此處不動
+        works = [w for w in works if not w.get('buyi')]
         groups = {}  # 同一核心篇名下不同的「組」（其一、其二……算同一組）
         for w in works:
             groups.setdefault(core(w['title']), set()).add(re.sub(r'\s*其[一二三四五六七八九十]+$', '', w['title']))
@@ -150,7 +152,7 @@ def main():
                         w['year_note'] = f'底本編次在〈{a}〉（{y1}）與〈{b}〉（{y2}）之間，約作於 {y1}–{y2} 年間'
                         w['year_basis'] = None
                         c['區間'] += 1
-        json.dump(works, open(p, 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
+        json.dump(works + buyi, open(p, 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
         stats[kind] = c
         print(kind, c, '已繫年', sum(1 for w in works if w.get('year')), '/', len(works),
               '存疑', sum(1 for w in works if w.get('year') and w.get('year_disputed')))
