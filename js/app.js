@@ -65,12 +65,6 @@
 
     app.innerHTML =
       '<section class="hero"><h1>吟嘯且徐行</h1>' + epigraph + '</section>' +
-      '<div class="stats">' +
-      '<div class="stat"><b>' + DATA.ci.length + '</b><span>東坡詞</span></div>' +
-      '<div class="stat"><b>' + DATA.timeline.length + '</b><span>年表（1037–1101）</span></div>' +
-      '<div class="stat"><b>' + DATA.places.length + '</b><span>行跡地點</span></div>' +
-      '<div class="stat"><b>' + variantCount + '</b><span>異文（已審定）</span></div>' +
-      '</div>' +
       '<h2>一生行跡</h2><p class="muted small">每一格為一年，顏色表示該年所在之地。點擊進入該年。</p>' +
       '<div class="lifebar">' + bar + '</div>' +
       '<div class="lifebar-axis"><span>1037 眉山</span><span>1080 黃州</span><span>1101 常州</span></div>' +
