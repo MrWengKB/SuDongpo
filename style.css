@@ -175,3 +175,5 @@ th { color: var(--muted); font-weight: 400; }
 .tag.st-ok { color: #333; border-color: #bbb; }
 .tag.st-warn { color: #000; border-color: #000; font-weight: 600; }
 .tag.st-none { color: #888; border-style: dashed; }
+.wang { margin: .8rem 0; }
+.wang p { margin: .4rem 0; line-height: 1.9; letter-spacing: .02em; }
