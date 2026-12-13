@@ -26,6 +26,10 @@ def load_variants():
             if big5(a) and big5(b) and nchar(a) != nchar(b):
                 continue
             pairs.add((a, b)); pairs.add((b, a))
+    # 舊字形（康熙字典體，朱本等舊刻常見）與今通行字形
+    OLD = '淸清 靑青 飮飲 尙尚 鄕鄉 郞郎 敎教 竝並 幷并 眞真 卽即 旣既 衆眾 羣群 爲為 僞偽 寍寧 甯寧 綫線 閒間 囘回 迴回 呑吞 産產 說説 爭争 黃黄 硏研 姸妍 㝡最 敍敘 敘叙 蔕蒂 歎嘆 晉晋 綠緑 錄録 黑黒 溫温 蘂蕊 蕋蕊 牀床 醖醞 淚泪 兎兔 冦寇 觧解 槩概 恠怪'
+    for pr in OLD.split():
+        pairs |= {(pr[0], pr[1]), (pr[1], pr[0])}
     for a, b in ('巳已', '己已', '己巳', '茍苟', '鴈雁', '踈疏', '戸戶', '缾瓶'):
         pairs |= {(a, b), (b, a)}
     return pairs

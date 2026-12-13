@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """列出四庫本《東坡全集》所無、正文不能以四庫本為準的作品，交主人決定底本：
-詞（四庫本全集不收詞）、補遺篇目、四庫本卷一至三十二找不到的詩。輸出 reports/non_siku_works.csv。"""
+補遺篇目（詞已另定底本，不列）、四庫本卷一至三十二找不到的詩。輸出 reports/non_siku_works.csv。"""
 import csv, json, os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -10,6 +10,8 @@ def main():
     for kind, label in (('ci', '詞'), ('shi', '詩'), ('wen', '文')):
         for w in json.load(open(os.path.join(ROOT, 'data', kind + '.json'), encoding='utf8')):
             if kind == 'wen' and not w.get('buyi'):
+                continue
+            if kind == 'ci':  # 詞已定：朱本，朱本所無依次補遺、全宋詞（主人 2026-12-13）
                 continue
             if kind == 'shi' and w.get('siku'):
                 continue
