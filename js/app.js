@@ -63,14 +63,18 @@
     DATA.timeline.forEach((t) => t.place.forEach((p) => { if (used.indexOf(p) < 0) used.push(p); }));
     const legend = used.map((p) => '<span><i style="background:' + PLACE_COLORS[p] + '"></i>' + esc(placeName(p)) + '</span>').join('');
 
+    const tlCount = (st) => DATA.timeline.reduce((n, t) => n + t.events.filter((e) => e.status === st).length, 0);
     app.innerHTML =
       '' +
       '<h2>一生行跡</h2><p class="muted small">每一格為一年，顏色表示該年所在之地。點擊進入該年。</p>' +
       '<div class="lifebar">' + bar + '</div>' +
       '<div class="legend">' + legend + '</div>' +
       '<h2>建設進度</h2><ul class="small">' +
-      '<li>第一版（進行中）：東坡詞 ' + DATA.ci.length + ' 首已導入，異文已審定（從校本），簡繁字形已初步覆核；' + DATA.ci.filter((w) => w.year).length + ' 首已據朱祖謀編年本繫年；年表骨架已建立，事件待逐條核對。</li>' +
-      '<li>第二版：行跡地圖與人物頁。</li><li>第三版：詩。第四版：文。</li></ul>';
+      '<li><b>詞</b>（完成）：' + DATA.ci.length + ' 首，兩本對校，異文從校本並附校記；簡繁字形已初步覆核；' + DATA.ci.filter((w) => w.year).length + ' 首據朱祖謀《東坡樂府》編年本繫年。</li>' +
+      '<li><b>詩</b>（已導入，待審）：2,824 首，兩本對校；1,208 處異文待主人審定；繫年待補。</li>' +
+      '<li><b>文</b>（已導入，待審）：2,583 篇（奏議、尺牘、書、題跋、志林、制誥等），據《東坡全集》四庫本；217 篇篇題為推定，待審；尚缺第二校本。</li>' +
+      '<li><b>年表</b>（核查中）：已與《宋史》本傳、維基百科、朱本詞序、王宗稷《東坡先生年譜》及兩種網友年譜逐條核查——已核 ' + tlCount('已核') + '、有出入 ' + tlCount('有出入') + '、未見 ' + tlCount('未見於所據史料') + '；各年頁面附王譜原文與史料摘句。其餘待依孔凡禮《蘇軾年譜》核定。</li>' +
+      '<li><b>待建</b>：行跡地圖、人物頁。</li></ul>';
   }
 
   /* ---------- 詞作列表 ---------- */
