@@ -136,3 +136,11 @@ body { background: #f3f1e8 url("img/bamboo-bg.jpg") center / cover fixed no-repe
 main, .site-header, .site-footer { background: rgba(250, 248, 240, .86); }
 main { border-radius: 4px; }
 @media (max-width: 560px) { body { background-attachment: scroll; } main, .site-header, .site-footer { background: rgba(250, 248, 240, .92); } }
+
+/* 手機：筆畫加粗、字色加深、字號略大 */
+@media (max-width: 560px) {
+  :root { font-size: 17px; --ink: #14201a; --muted: #4f5e55; }
+  body { font-weight: 500; -webkit-font-smoothing: antialiased; }
+  .poem .text { font-size: 1.18rem; font-weight: 600; }
+  .poem .preface, .meta, .small { font-weight: 500; }
+}
