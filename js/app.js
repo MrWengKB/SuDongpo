@@ -258,7 +258,12 @@
     const w = DATA[kind][idx];
     setTitle(w.title); setNav(kind);
     const prev = DATA[kind][idx - 1], next = DATA[kind][idx + 1];
-    const yearInfo = w.year ? '<a href="#/year/' + w.year + '">' + w.year + '（' + esc(DATA.yearMap[w.year].era) + '）</a><br><span class="muted small">' + esc(w.year_note || '') + '</span>' : '<span class="muted">待繫年</span>';
+    const yearInfo = (w.year
+      ? '<a href="#/year/' + w.year + '">' + w.year + '（' + esc(DATA.yearMap[w.year].era) + '）</a>' + (w.year_disputed ? '<span class="tag warn">存疑</span>' : '') +
+        (w.year_basis ? ' <span class="muted small">據' + esc(w.year_basis) + '</span>' : '')
+      : '<span class="muted">' + (w.year_range ? '約 ' + w.year_range.join('–') + ' 年間（未定）' : '待繫年') + '</span>') +
+      (w.year_note ? '<br><span class="muted small">' + esc(w.year_note) + '</span>' : '') +
+      (w.year_alt && w.year_alt.length ? '<br><span class="muted small">另說：' + w.year_alt.map((a) => '<a href="#/year/' + a.year + '">' + a.year + '</a>（' + esc(a.note) + '）').join('；') + '</span>' : '');
     let variants = '';
     if (w.variants && w.variants.length) {
       variants = '<h2>異文 <span class="muted small">（' + esc(w.variants_status) + '）</span></h2><div class="table-wrap"><table><tr><th>底本</th><th>校本</th><th>上下文（底本）</th></tr>' +
