@@ -123,6 +123,24 @@ def year_from_text(s):
     return None, None
 
 
+def apply_variants(paragraphs, ops):
+    """把主人審定為「從校本」的異文寫入正文；標點與分行沿用底本。"""
+    raw = '\n'.join(paragraphs)
+    chars = list(raw)
+    idx = [i for i, ch in enumerate(chars) if not PUNCT.match(ch)]
+    for v in sorted(ops, key=lambda v: v['pos'], reverse=True):
+        i1, n = v['pos'], len(v['base_s'])
+        if n:
+            pos = [idx[k] for k in range(i1, i1 + n)]
+            for k in reversed(pos[1:]):
+                del chars[k]
+            chars[pos[0]] = v['other_s']
+        else:  # insert
+            at = idx[i1] if i1 < len(idx) else idx[-1] + 1
+            chars.insert(at, v['other_s'])
+    return ''.join(chars).split('\n')
+
+
 def load_base():
     rows = []
     files = sorted(glob.glob(os.path.join(RAW, 'chinese-poetry', '宋词', 'ci.song.*.json')),
@@ -159,6 +177,8 @@ def diff(a, b):
 
 
 def main():
+    decisions = json.load(open(os.path.join(ROOT, 'scripts', 'review_decisions.json'), encoding='utf8'))
+    vdec, gdec = decisions['ci_variants'], decisions['ci_glyph_review']
     base = load_base()
     second = load_second()
     sec_index = [(strip(r['内容']), f, i, r) for f, i, r in second]
@@ -201,15 +221,39 @@ def main():
                 'title': t(title2), 'similarity': round(best_r, 3),
             }
             var = diff(key, match[0])
-            for v in var:
+            bname = decisions['source_names']['chinese-poetry']
+            follow = f'此處從{decisions["source_names"]["Werneror/Poetry"]}'
+            b2 = match[0]
+            sm_ops = [op for op in difflib.SequenceMatcher(None, key, b2, autojunk=False).get_opcodes() if op[0] != 'equal']
+            for v, (op, i1, i2, j1, j2) in zip(var, sm_ops):
+                v['decision'] = vdec['default']
+                if v['base'] == v['other']:
+                    v['note'] = None  # 僅簡體字形不同，繁體一致，不出校記
+                elif op == 'replace':
+                    v['note'] = f'「{v["other"]}」，{bname}作「{v["base"]}」，{follow}。'
+                else:  # 增刪：帶前後各二字
+                    adopted_ctx = t(b2[max(0, j1 - 2):j2 + 2])
+                    base_ctx = t(key[max(0, i1 - 2):i2 + 2])
+                    v['note'] = f'「{adopted_ctx}」，{bname}作「{base_ctx}」，{follow}。'
                 variant_rows.append({
                     'id': wid, 'cipai': t(cipai), 'type': v['type'],
                     'base': v['base_s'], 'other': v['other_s'],
                     'base_t': v['base'], 'other_t': v['other'],
-                    'context': v['context'],
+                    'context': v['context'], 'decision': v['decision'],
                 })
 
-        first_line = re.split(r'[，。、；？！]', raw_text)[0]
+        text_note = None
+        if var and any(v['type'] != 'replace' for v in var):
+            # 有增刪、移位者，標點無法沿用底本，改用校本全文（含標點），按句末標點分行
+            adopted = [x for x in re.split(r'(?<=[。？！])', match[3]['内容'].strip()) if x]
+            text_note = '有增刪異文，正文用校本全文（含標點）'
+        elif var:
+            adopted = apply_variants(paragraphs, var)
+            text_note = '異文從校本，標點、分行從底本'
+        else:
+            adopted = list(paragraphs)
+        assert strip(''.join(adopted)) == (match[0] if match and var else key), wid
+        first_line = re.split(r'[，。、；？！]', ''.join(adopted))[0]
         year, year_note = year_from_text(preface_raw)
         fragment = cipai == '失调名' or len(key) < 20 or '□' in raw_text
 
@@ -220,9 +264,12 @@ def main():
             'title': f'{t(cipai)}（{t(first_line)}）',
             'preface': t(preface_raw, True),
             '_preface_raw': preface_raw,
-            'text': [t(p) for p in paragraphs],
+            'text': [t(p) for p in adopted],
+            'text_adopted_s': adopted,
+            'text_base': [t(p) for p in paragraphs] if var else None,
+            'text_note': text_note,
             'text_original': paragraphs,
-            'glyph_note': '繁體由 OpenCC s2t 自簡體底本機械轉換並經上下文規則校正，待校',
+            'glyph_note': f'繁體由 OpenCC s2tw 自簡體機械轉換並經上下文規則校正；{gdec["by"]}{gdec["result"]}（{gdec["date"]}）',
             'glyph_review': sum(len(glyph_flags(x)) for x in paragraphs + ([preface_raw] if preface_raw else [])),
             'year': year,
             'year_note': year_note,
@@ -234,7 +281,8 @@ def main():
             'source': {'dataset': 'chinese-poetry', 'path': f'宋词/{fname}', 'index': idx},
             'source2': second_src,
             'variants': var,
-            'variants_status': '待主人審閱' if var else ('無異文' if match else '第二來源未收'),
+            'variants_status': (f'{vdec["by"]}審定：{vdec["default"]}（{vdec["date"]}）' if var
+                                else ('無異文' if match else '第二來源未收')),
             'notes': None,
             'notes_status': None,
         })
@@ -245,19 +293,19 @@ def main():
         w = csv.DictWriter(f, fieldnames=['id', 'cipai', 'type', 'base', 'other', 'base_t', 'other_t', 'context', 'decision'])
         w.writeheader()
         for r in variant_rows:
-            w.writerow({**r, 'decision': ''})
+            w.writerow(r)
 
     with open(os.path.join(ROOT, 'reports', 'ci_glyph_review.csv'), 'w', encoding='utf-8-sig', newline='') as f:
         w = csv.writer(f)
         w.writerow(['id', 'field', 'char_simplified', 'char_traditional', 'context_simplified', 'context_traditional', 'ok'])
         for wk in works:
             srcs = [('preface', wk['_preface_raw'])] if wk['_preface_raw'] else []
-            srcs += [('text', p) for p in wk['text_original']]
+            srcs += [('text', p) for p in wk['text_adopted_s']]
             for field, src in srcs:
                 out = t(src, field == 'preface')
                 for i in glyph_flags(src):
                     w.writerow([wk['id'], field, src[i], out[i] if len(out) == len(src) else '?',
-                                src[max(0, i - 4):i + 5], out[max(0, i - 4):i + 5], ''])
+                                src[max(0, i - 4):i + 5], out[max(0, i - 4):i + 5], gdec['result']])
     for wk in works:
         del wk['_preface_raw']
     with open(os.path.join(ROOT, 'data', 'ci.json'), 'w', encoding='utf8') as f:

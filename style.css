@@ -126,3 +126,7 @@ th { color: var(--muted); font-weight: 400; }
   .meta dl { grid-template-columns: 5em 1fr; }
   .tl-year { grid-template-columns: 4.6rem 1fr; }
 }
+
+.views button.on { color: var(--ink); font-weight: 600; }
+.jiaoji { margin: 1.2rem 0 0; padding-left: 1.6em; font-size: .85rem; color: var(--muted); line-height: 1.8; border-top: 1px dashed var(--line); padding-top: .8rem; }
+.jiaoji li::marker { color: var(--seal); }

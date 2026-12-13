@@ -69,14 +69,14 @@
       '<div class="stat"><b>' + DATA.ci.length + '</b><span>東坡詞</span></div>' +
       '<div class="stat"><b>' + DATA.timeline.length + '</b><span>年表（1037–1101）</span></div>' +
       '<div class="stat"><b>' + DATA.places.length + '</b><span>行跡地點</span></div>' +
-      '<div class="stat"><b>' + variantCount + '</b><span>待審異文</span></div>' +
+      '<div class="stat"><b>' + variantCount + '</b><span>異文（已審定）</span></div>' +
       '</div>' +
       '<h2>一生行跡</h2><p class="muted small">每一格為一年，顏色表示該年所在之地。點擊進入該年。</p>' +
       '<div class="lifebar">' + bar + '</div>' +
       '<div class="lifebar-axis"><span>1037 眉山</span><span>1080 黃州</span><span>1101 常州</span></div>' +
       '<div class="legend">' + legend + '</div>' +
       '<h2>建設進度</h2><ul class="small">' +
-      '<li>第一版（進行中）：東坡詞 ' + DATA.ci.length + ' 首已導入，異文表待審；年表骨架已建立，事件待逐條核對。</li>' +
+      '<li>第一版（進行中）：東坡詞 ' + DATA.ci.length + ' 首已導入，異文已審定（從校本），簡繁字形已初步覆核；年表骨架已建立，事件待逐條核對。</li>' +
       '<li>第二版：行跡地圖與人物頁。</li><li>第三版：詩。第四版：文。</li></ul>';
   }
 
@@ -153,15 +153,21 @@
       : '<span class="muted">待考</span>';
     let variants = '';
     if (w.variants && w.variants.length) {
-      variants = '<h2>異文 <span class="muted small">（' + esc(w.variants_status) + '）</span></h2><div class="table-wrap"><table><tr><th>底本</th><th>校本</th><th>上下文（底本）</th></tr>' +
+      variants = '<h2>異文 <span class="muted small">（' + esc(w.variants_status) + '）</span></h2><div class="table-wrap"><table><tr><th>底本</th><th>校本（已採）</th><th>上下文（底本）</th></tr>' +
         w.variants.map((v) => '<tr><td>' + vcell(v.base, v.base_s, v) + '</td><td>' + vcell(v.other, v.other_s, v) + '</td><td class="var-ctx">' + variantCtx(v) + '</td></tr>').join('') +
-        '</table></div><p class="muted small">異文據底本、校本原字形（簡體）比對，此處顯示繁體；只記錄，不取捨。</p>';
+        '</table></div><p class="muted small">異文據底本、校本原字形（簡體）比對，此處顯示繁體。</p>';
     }
     app.innerHTML =
       '<article class="poem"><h1>' + esc(w.title) + tags(w) + '</h1>' +
       (w.preface ? '<p class="preface">' + esc(w.preface) + '</p>' : '') +
       '<div class="text" id="text">' + w.text.map((l) => '<p>' + esc(l) + '</p>').join('') + '</div>' +
-      '<p class="small"><button class="link" id="toggle">顯示底本原字形</button></p>' +
+      '<p class="small views">' + [['text', '定本']].concat(w.text_base ? [['text_base', '底本']] : []).concat([['text_adopted_s', '簡體原字形']])
+        .map((v, i) => '<button class="link' + (i ? '' : ' on') + '" data-view="' + v[0] + '">' + v[1] + '</button>').join(' · ') +
+      (w.text_note ? '<br><span class="muted">' + esc(w.text_note) + '</span>' : '') + '</p>' +
+      (function () {
+        const notes = (w.variants || []).filter((v) => v.note);
+        return notes.length ? '<ol class="jiaoji">' + notes.map((v) => '<li>' + esc(v.note) + '</li>').join('') + '</ol>' : '';
+      })() +
       '</article>' +
       '<section class="meta"><dl>' +
       '<dt>編號</dt><dd>' + w.id + '</dd>' +
@@ -175,15 +181,13 @@
       '</dl></section>' + variants +
       '<nav class="pager"><span>' + (prev ? '<a href="#/ci/' + prev.id + '">← ' + esc(prev.title) + '</a>' : '') + '</span>' +
       '<span>' + (next ? '<a href="#/ci/' + next.id + '">' + esc(next.title) + ' →</a>' : '') + '</span></nav>';
-    let original = false;
-    document.getElementById('toggle').addEventListener('click', function () {
-      original = !original;
-      const lines = original ? w.text_original : w.text;
+    document.querySelectorAll('[data-view]').forEach((btn) => btn.addEventListener('click', function () {
+      const key = this.dataset.view;
       const box = document.getElementById('text');
-      box.classList.toggle('original', original);
-      box.innerHTML = lines.map((l) => '<p>' + esc(l) + '</p>').join('');
-      this.textContent = original ? '顯示繁體' : '顯示底本原字形';
-    });
+      box.classList.toggle('original', key !== 'text');
+      box.innerHTML = w[key].map((l) => '<p>' + esc(l) + '</p>').join('');
+      document.querySelectorAll('[data-view]').forEach((b) => b.classList.toggle('on', b === this));
+    }));
   }
 
   /* ---------- 年表 ---------- */
@@ -232,8 +236,8 @@
     DATA.ci.forEach((w) => (w.variants || []).forEach((v) => rows.push([w, v])));
     const works = DATA.ci.filter((w) => w.variants && w.variants.length).length;
     app.innerHTML = '<h1>異文表</h1>' +
-      '<p class="small">底本 chinese-poetry 與校本 Werneror/Poetry 逐字比對（不計標點；繁體轉換後字形相同者附註原字形），共 <b>' + rows.length + '</b> 條，涉及 ' + works + ' 首。異文只記錄，不自動取捨，待主人審定。可下載 <a href="reports/ci_variants.csv">CSV</a> 填寫「decision」欄。</p>' +
-      '<div class="table-wrap"><table><tr><th>作品</th><th>底本</th><th>校本</th><th>上下文</th></tr>' +
+      '<p class="small">底本 chinese-poetry 與校本 Werneror/Poetry 逐字比對（不計標點；繁體轉換後字形相同者附註原字形），共 <b>' + rows.length + '</b> 條，涉及 ' + works + ' 首。2026-12-13 主人審定：全部從校本，已寫入定本；單篇頁可切換查看底本。下載 <a href="reports/ci_variants.csv">CSV</a>。</p>' +
+      '<div class="table-wrap"><table><tr><th>作品</th><th>底本</th><th>校本（已採）</th><th>上下文</th></tr>' +
       rows.map(([w, v]) => '<tr><td><a href="#/ci/' + w.id + '">' + esc(w.title) + '</a></td><td>' + vcell(v.base, v.base_s, v) + '</td><td>' + vcell(v.other, v.other_s, v) + '</td><td class="var-ctx">' + variantCtx(v) + '</td></tr>').join('') +
       '</table></div>';
   }
@@ -248,7 +252,9 @@
       '<li><b>雙源校對</b>：每批作品至少與兩個來源比對，差異逐條記入異文表，交主人判斷。</li>' +
       '<li><b>來源可追溯</b>：每篇作品記錄所據數據集與條目；每條繫年記錄依據。</li>' +
       '<li><b>存疑從寬</b>：繫年、真偽有爭議者標注存疑，不強行定論。</li></ul>' +
-      '<h2>字形</h2><p>兩個數據源皆為簡體。本站以 OpenCC（臺灣通行字形，不轉換詞彙）機械轉為繁體，並對「云／雲」「余／餘」「里／裡」等一字多形者加上下文規則；仍可能有誤，每篇可切換查看底本原字形。待覆核字形的位置列於 <a href="reports/ci_glyph_review.csv">字形覆核表</a>。</p>' +
+      '<h2>字形</h2><p>兩個數據源皆為簡體。本站以 OpenCC（臺灣通行字形，不轉換詞彙）機械轉為繁體，並對「云／雲」「余／餘」「里／裡」等一字多形者加上下文規則；轉換結果已經主人初步核查（2026-12-13），覆核位置列於 <a href="reports/ci_glyph_review.csv">字形覆核表</a>；每篇可切換查看簡體原字形。</p>' +
+      '<h2>定本與校記</h2><p>正文以底本為基礎，異文經主人審定後全部從校本（2026-12-13）。只有替換的，標點、分行從底本；有增刪或移位的 13 首，正文改用校本全文。每篇可切換查看底本。</p>' +
+      '<p>各本文字不同處，於正文後出校記，格式為「某字，《某集》作某，此處從某本」。底本 chinese-poetry 宋詞數據錄自唐圭璋編《全宋詞》，校記稱《全宋詞》；校本 Werneror/Poetry 未說明所據版本，暫稱「校本」。僅簡繁字形不同而繁體一致者（如「闲／閒」）不出校記，仍見於異文表。</p>' +
       '<h2>繫年</h2><p>目前僅對題序中明載年號紀年或干支者推定年份（干支推定者標「待審」），其餘待依孔凡禮《蘇軾年譜》、各家《東坡樂府》箋注逐首繫年。</p>' +
       '<h2>數據來源</h2><ul>' +
       '<li>底本：<a href="https://github.com/chinese-poetry/chinese-poetry">chinese-poetry</a>「宋词」，MIT 許可。</li>' +

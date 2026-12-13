@@ -1,0 +1,18 @@
+{
+  "ci_variants": {
+    "default": "從校本",
+    "by": "主人",
+    "date": "2026-12-13",
+    "note": "異文表全部按校本（Werneror/Poetry）"
+  },
+  "ci_glyph_review": {
+    "result": "初步核查無誤",
+    "by": "主人",
+    "date": "2026-12-13"
+  },
+  "source_names": {
+    "chinese-poetry": "《全宋詞》",
+    "Werneror/Poetry": "校本"
+  },
+  "source_names_note": "chinese-poetry 宋词數據自稱錄自唐圭璋編《全宋詞》；Werneror/Poetry 未說明所據版本，暫稱「校本」"
+}
