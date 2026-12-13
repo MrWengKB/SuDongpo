@@ -67,8 +67,9 @@ write('異文_詞.md', summary('詞', '朱祖謀《東坡樂府》（古騰堡�
 shi = [w for w in json.load(open('data/shi.json')) if w.get('jiaoji')]
 shi.sort(key=lambda w: vnum((w.get('siku') or {}).get('vol')))
 groups = collections.OrderedDict()
-for w in shi: groups.setdefault('卷' + cnum(vnum(w['siku']['vol'])), []).append(w)
-write('異文_詩.md', summary('詩', '四庫全書本《東坡全集》（維基文庫）', shi) + body(groups.items()))
+for w in shi:
+    groups.setdefault('卷' + cnum(vnum(w['siku']['vol'])) if w.get('siku') else '四庫本未收，以《東坡全集》補遺為底本', []).append(w)
+write('異文_詩.md', summary('詩', '四庫全書本《東坡全集》（維基文庫）；四庫本未收者以維基文庫《東坡全集》補遺為底本', shi) + body(groups.items()))
 # 文：按卷分檔
 wen = [w for w in json.load(open('data/wen.json')) if w.get('jiaoji')]
 wen.sort(key=lambda w: vnum(w.get('vol')))
