@@ -64,7 +64,7 @@
     const legend = used.map((p) => '<span><i style="background:' + PLACE_COLORS[p] + '"></i>' + esc(placeName(p)) + '</span>').join('');
 
     app.innerHTML =
-      '<section class="hero"><h1>吟嘯且徐行</h1>' + epigraph + '</section>' +
+      '' +
       '<h2>一生行跡</h2><p class="muted small">每一格為一年，顏色表示該年所在之地。點擊進入該年。</p>' +
       '<div class="lifebar">' + bar + '</div>' +
       '<div class="lifebar-axis"><span>1037 眉山</span><span>1080 黃州</span><span>1101 常州</span></div>' +
