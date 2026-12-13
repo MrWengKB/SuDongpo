@@ -72,8 +72,8 @@
       '<div class="legend">' + legend + '</div>' +
       '<h2>建設進度</h2><ul class="small">' +
       '<li><b>詞</b>（完成）：' + DATA.ci.length + ' 首。其中 ' + DATA.ci.filter((w) => !w.buyi).length + ' 首兩本對校，異文從校本並附校記，簡繁字形已初步覆核；' + DATA.ci.filter((w) => w.buyi).length + ' 首據維基文庫《東坡全集》補遺新增（單源，待審）；並以補遺繁體本比對 297 首，改正轉換選字 6 處，列異文校記 366 條（194 首）。' + DATA.ci.filter((w) => w.year).length + ' 首已繫年（朱祖謀《東坡樂府》編年本等）。</li>' +
-      '<li><b>詩</b>（已導入，待審）：2,824 首，兩本對校；1,208 處異文待主人審定。另據維基文庫《東坡全集》補遺新增 1 首（單源；補遺 149 首中 140 首本站已收）。繫年 402 首（題目紀年、王宗稷《年譜》、底本編次），另 1,783 首據編次得年份區間。</li>' +
-      '<li><b>文</b>（已導入，待審）：2,583 篇，據《東坡全集》四庫本；217 篇篇題為推定，待審；尚缺第二校本。繫年 285 篇（篇首、篇末紀年及王譜）。另據維基文庫《東坡全集》補遺新增 1023 篇（四庫本未收，主要是尺牘、題跋；照錄原頁標點），其中 171 篇已繫年（紀年或地名推定，各注依據）。標點：據維基文庫《東坡全集》有標點本（與四庫本同卷次）及志林等單篇，2,415 篇已逐字對齊加標點，可切換回四庫原式；其餘 168 篇暫無標點。</li>' +
+      '<li><b>詩</b>（已導入，待審）：2,824 首。以四庫本《東坡全集》為準（主人 2026-12-13 決定）：2,511 首已改以四庫本為底本，標點據全宋詩對齊；全宋詩、Werneror/Poetry 的不同文字列為校記 3,199 條（1,544 首），格式「某本又作……」。四庫本未見的 313 首暫以全宋詩為底本，列入待定清單。另據補遺新增 1 首。繫年 402 首（題目紀年、王宗稷《年譜》、底本編次），另 1,783 首據編次得年份區間。</li>' +
+      '<li><b>文</b>（已導入，待審）：2,583 篇，據《東坡全集》四庫本；217 篇篇題為推定，待審；繫年 285 篇（篇首、篇末紀年及王譜）。另據維基文庫《東坡全集》補遺新增 1023 篇（四庫本未收，主要是尺牘、題跋；照錄原頁標點），其中 171 篇已繫年（紀年或地名推定，各注依據）。標點：據維基文庫《東坡全集》有標點本（與四庫本同卷次）及志林等單篇，2,416 篇已逐字對齊加標點，可切換回四庫原式；該本及《東坡志林》文字與四庫本不同處列為校記 6,220 條（1,595 篇），正文從四庫本。</li>' +
       '<li><b>年表</b>（核查中）：已與《宋史》本傳、維基百科、朱本詞序、王宗稷《東坡先生年譜》及兩種網友年譜逐條核查——已核 ' + tlCount('已核') + '、有出入 ' + tlCount('有出入') + '、未見 ' + tlCount('未見於所據史料') + '；各年頁面附王譜原文與史料摘句。其餘待依孔凡禮《蘇軾年譜》核定。</li>' +
       '<li><b>行跡與人物</b>（第一版）：<a href="#/map">行跡地圖</a>按年表標出 ' + DATA.places.length + ' 處地點；<a href="#/people">人物頁</a> ' + DATA.people.length + ' 人，簡介引維基百科，並列出年表、王譜、詞題序中的出處。</li></ul>';
   }
@@ -218,12 +218,12 @@
       catSel = '<select id="cat"><option value="">全部文體</option>' + Object.keys(cats).map((c) => '<option value="' + esc(c) + '">' + esc(c) + '（' + cats[c] + '）</option>').join('') + '</select>';
     }
     const note = kind === 'shi'
-      ? '底本 chinese-poetry 全宋詩，校本 Werneror/Poetry；異文待主人審閱。'
+      ? '以四庫本《東坡全集》為底本（卷一至三十二），標點據全宋詩；全宋詩、Werneror/Poetry 異文列為校記。四庫本未見者暫以全宋詩為底本。'
       : '照錄維基文庫《東坡全集》四庫全書本（卷三十三至一百十五），標點據有標點本逐字對齊；另收該本補遺中四庫本未收者（標「補遺」）。單源，待以第二來源校對。';
     app.innerHTML = '<h1>' + (kind === 'shi' ? '東坡詩' : '東坡文') + '</h1><p class="muted small">' + note + '</p>' +
       '<div class="toolbar"><input type="search" id="q" placeholder="搜尋題目、正文" value="' + esc(params.get('q') || '') + '">' + catSel +
       '<label><input type="checkbox" id="yo"> 只看已繫年</label>' +
-      (kind === 'shi' ? '<label><input type="checkbox" id="vo"> 只看有異文</label>' : '') +
+      '<label><input type="checkbox" id="vo"> 只看有校記</label>' +
       '</div><p class="count" id="count"></p><ul class="work-list" id="list"></ul><p><button class="link" id="more" hidden>顯示更多</button></p>';
     const q = document.getElementById('q'), cat = document.getElementById('cat');
     const yo = document.getElementById('yo'), vo = document.getElementById('vo');
@@ -234,7 +234,7 @@
         '<li><span class="wid">' + w.id + '</span><span class="wt"><a href="#/' + kind + '/' + w.id + '">' + esc(w.title) + '</a>' +
         (w.category ? '<span class="tag">' + esc(w.category) + '</span>' : '') +
         (w.buyi ? '<span class="tag">補遺</span>' : '') +
-        (w.variants && w.variants.length ? '<span class="tag warn">異文 ' + w.variants.length + '</span>' : '') +
+        (w.jiaoji && w.jiaoji.length ? '<span class="tag">校記 ' + w.jiaoji.length + '</span>' : '') +
         (w.year ? '<span class="tag">' + w.year + '</span>' : '') + '</span></li>').join('');
       document.getElementById('more').hidden = items.length <= limit;
     }
@@ -243,7 +243,7 @@
       items = list.filter((w) => {
         if (cat && cat.value && w.category !== cat.value) return false;
         if (yo.checked && !w.year) return false;
-        if (vo && vo.checked && !(w.variants && w.variants.length)) return false;
+        if (vo && vo.checked && !(w.jiaoji && w.jiaoji.length)) return false;
         return !term || (w.title + w.text.join('')).indexOf(term) >= 0;
       });
       limit = 200;
@@ -270,12 +270,14 @@
       (w.year_note ? '<br><span class="src">' + esc(w.year_note) + '</span>' : '') +
       (w.year_alt && w.year_alt.length ? '<br><span class="muted small">另說：' + w.year_alt.map((a) => '<a href="#/year/' + a.year + '">' + a.year + '</a>（' + esc(a.note) + '）').join('；') + '</span>' : '');
     let variants = '';
-    if (w.variants && w.variants.length) {
+    if (false) {
       variants = '<h2>異文 <span class="muted small">（' + esc(w.variants_status) + '）</span></h2><div class="table-wrap"><table><tr><th>底本</th><th>校本</th><th>上下文（底本）</th></tr>' +
         w.variants.map((v) => '<tr><td>' + (esc(v.base) || '（無）') + '</td><td>' + (esc(v.other) || '（無）') + '</td><td class="var-ctx">' + variantCtx(v) + '</td></tr>').join('') + '</table></div>';
     }
     const src = w.buyi
       ? '<a href="' + esc(w.source.url) + '">' + esc(w.source.dataset) + '</a>'
+      : w.source_main
+      ? '<a href="' + esc(w.source_main.url) + '">' + esc(w.source_main.dataset) + ' ' + esc(w.source_main.vol) + '</a>；標點據 chinese-poetry · ' + esc(w.source.path)
       : kind === 'shi'
       ? 'chinese-poetry · ' + esc(w.source.path) + ' 第 ' + (w.source.index + 1) + ' 條'
       : '<a href="' + esc(w.source.url) + '">' + esc(w.source.dataset) + ' ' + esc(w.source.vol) + '</a>';
@@ -291,11 +293,19 @@
             '<div class="text prose-text" data-view="o" hidden>' + w.text.map((l) => '<p>' + esc(l) + '</p>').join('') + '</div>' +
             '<p class="small muted">標點據' + w.punct.sources.map((x) => '<a href="' + esc(x.url) + '">' + esc(x.name) + '</a>').join('、') + '逐字對齊移入，覆蓋本篇 ' + Math.round(w.punct.coverage * 100) + '% 的字；正文用字照四庫本。兩本字有出入或未覆蓋處，標點可能缺漏。</p>'
           : '<div class="text prose-text">' + w.text.map((l) => '<p>' + esc(l) + '</p>').join('') + '</div><p class="small muted"><span class="tag warn">無標點</span> 尚無可據的標點本，照四庫本原式不加標點。</p>')
-        : '<div class="text">' + w.text.map((l) => '<p>' + esc(l) + '</p>').join('') + '</div>') + '</article>' +
+        : w.siku
+        ? '<div class="view-toggle small"><a href="#" data-v="p" class="on">四庫本（加標點）</a> · <a href="#" data-v="o">四庫原式</a> · <a href="#" data-v="q">全宋詩本</a></div>' +
+          '<div class="text" data-view="p">' + w.text.map((l) => '<p>' + esc(l) + '</p>').join('') + '</div>' +
+          '<div class="text prose-text" data-view="o" hidden><p>' + esc(w.siku.raw) + '</p></div>' +
+          '<div class="text" data-view="q" hidden>' + w.text_qss.map((l) => '<p>' + esc(l) + '</p>').join('') + '</div>' +
+          '<p class="src">正文照錄四庫本《東坡全集》' + esc(w.siku.vol) + '，標點、分行據全宋詩對齊移入。</p>'
+        : '<div class="text">' + w.text.map((l) => '<p>' + esc(l) + '</p>').join('') + '</div>' +
+          (kind === 'shi' && !w.buyi ? '<p class="src">四庫本《東坡全集》卷一至三十二未見此詩，暫以全宋詩為底本。</p>' : '')) +
+      jiaojiHtml(w) + '</article>' +
       '<section class="meta"><dl><dt>編號</dt><dd>' + w.id + '</dd>' +
       (w.category ? '<dt>文體</dt><dd><a href="#/wen?cat=' + encodeURIComponent(w.category) + '">' + esc(w.category) + '</a></dd>' : '') +
       '<dt>繫年</dt><dd>' + yearInfo + '</dd><dt>出處</dt><dd>' + src + '</dd>' +
-      '<dt>校本</dt><dd>' + (w.source2 ? 'Werneror/Poetry · ' + esc(w.source2.file) + ' 第 ' + w.source2.row + ' 行' : '<span class="muted">' + esc(w.variants_status) + '</span>') + '</dd>' +
+      '<dt>他本</dt><dd>' + (kind === 'shi' && !w.buyi ? '《全宋詩》（chinese-poetry）' + (w.source2 ? '；Werneror/Poetry · ' + esc(w.source2.file) + ' 第 ' + w.source2.row + ' 行' : '') : kind === 'wen' && w.punct ? w.punct.sources.map((x) => esc(x.name)).join('、') : '<span class="muted">' + esc(w.variants_status) + '</span>') + '</dd>' +
       (w.notes ? '<dt>原注</dt><dd class="small">' + esc(w.notes) + '</dd>' : '') +
       '<dt>字形</dt><dd class="muted">' + esc(w.glyph_note) + (w.missing_chars ? '；四庫本缺字 ' + w.missing_chars + ' 處以□標示' : '') + '</dd></dl></section>' + variants +
       '<nav class="pager"><span>' + (prev ? '<a href="#/' + kind + '/' + prev.id + '">← ' + esc(prev.title) + '</a>' : '') + '</span>' +
@@ -305,6 +315,13 @@
       app.querySelectorAll('.view-toggle a').forEach((b) => b.classList.toggle('on', b === a));
       app.querySelectorAll('[data-view]').forEach((d) => { d.hidden = d.dataset.view !== a.dataset.v; });
     }));
+  }
+
+  function jiaojiHtml(w) {
+    if (!w.jiaoji || !w.jiaoji.length) return '';
+    return '<h2 class="small">校記</h2><ol class="jiaoji">' + w.jiaoji.map((j) => '<li>' + esc(j.context) + '：' +
+      j.sources.map(esc).join('、') + (j.other ? '又作「' + esc(j.other) + '」' : '無「' + esc(j.siku) + '」') + (j.siku ? '' : '（四庫本無此字）') + '。</li>').join('') +
+      '</ol><p class="src">以四庫本為準；〔〕內為四庫本文字，他本異文列出備考（同字異體不出校）。</p>';
   }
 
   /* ---------- 年表 ---------- */
@@ -383,12 +400,12 @@
       '<p>「吟嘯且徐行」是蘇軾（蘇東坡，1037–1101）作品全集與年表網站，目標是收錄其存世全部作品，並將每篇作品掛在可瀏覽的年表上，按年份、地點、人物互相關聯。網站名出自〈定風波·莫聽穿林打葉聲〉。</p>' +
       '<h2>原則</h2><ul>' +
       '<li><b>原文零生成</b>：所有原文由腳本自數據源導入，不由人工智能手打、補字或修正。疑誤只標記，不逕改。</li>' +
-      '<li><b>雙源校對</b>：每批作品至少與兩個來源比對，差異逐條記入異文表，交主人判斷。</li>' +
+      '<li><b>以四庫本為準</b>：四庫本《東坡全集》所有的作品，正文一律從四庫本；他本文字不同處於篇末出校記「《某集》又作……」（主人 2026-12-13 決定）。四庫本所無者（詞、補遺等）另列清單待定。</li>' +
       '<li><b>來源可追溯</b>：每篇作品記錄所據數據集與條目；每條繫年記錄依據。</li>' +
       '<li><b>存疑從寬</b>：繫年、真偽有爭議者標注存疑，不強行定論。</li></ul>' +
       '<h2>字形</h2><p>兩個數據源皆為簡體。本站以 OpenCC（臺灣通行字形，不轉換詞彙）機械轉為繁體，並對「云／雲」「余／餘」「里／裡」等一字多形者加上下文規則；轉換結果已經主人初步核查（2026-12-13），覆核位置列於 <a href="reports/ci_glyph_review.csv">字形覆核表</a>；每篇可切換查看簡體原字形。</p>' +
-      '<h2>定本與校記</h2><p>正文以底本為基礎，異文經主人審定後全部從校本（2026-12-13）。只有替換的，標點、分行從底本；有增刪或移位的 13 首，正文改用校本全文。每篇可切換查看底本。</p>' +
-      '<p>各本文字不同處，於正文後出校記，格式為「某字，《某集》作某，此處從某本」。底本 chinese-poetry 宋詞數據錄自唐圭璋編《全宋詞》，校記稱《全宋詞》；校本 Werneror/Poetry 未說明所據版本，暫稱「校本」。僅簡繁字形不同而繁體一致者（如「闲／閒」）不出校記，仍見於異文表。</p>' +
+      '<h2>定本與校記</h2><p><b>詩、文</b>：以四庫本《東坡全集》為準（主人 2026-12-13 決定），正文照錄四庫本，他本（全宋詩、Werneror/Poetry、維基文庫標點本、《東坡志林》等）文字不同處列為篇末校記「某本又作……」，同字異體不出校；四庫本未見之詩暫以全宋詩為底本，另列清單待定。</p><p><b>詞</b>（四庫本全集不收）：正文以底本為基礎，異文經主人審定後全部從校本（2026-12-13）。只有替換的，標點、分行從底本；有增刪或移位的 13 首，正文改用校本全文。每篇可切換查看底本。</p>' +
+      '<p>各本文字不同處，於正文後出校記，格式為「某字，《某集》作某，此處從某本」。底本 chinese-poetry 宋詞數據錄自唐圭璋編《全宋詞》，校記稱《全宋詞》；校本 Werneror/Poetry 未說明所據版本，暫稱「校本」。僅簡繁字形不同而繁體一致者（如「闲／閒」）不出校記，列於 <a href="reports/ci_variants.csv">ci_variants.csv</a>。</p>' +
       '<h2>繫年</h2><p>繫年以朱祖謀《東坡樂府》編年本（彊村叢書本，據 Project Gutenberg 電子本）為主要依據：卷一、卷二編年，卷三不編年。朱本案語只載一個年份者逕採；案語涉及幾個年份者，取與題序或朱本前後編次相合者，標「存疑」並列出另說；無案語者據朱本編次繫年。題序中明載年號、干支者，與朱本互相參證。其餘待依孔凡禮《蘇軾年譜》等補繫。</p>' +
       '<h2>數據來源</h2><ul>' +
       '<li>底本：<a href="https://github.com/chinese-poetry/chinese-poetry">chinese-poetry</a>「宋词」，MIT 許可。</li>' +
@@ -486,7 +503,7 @@
     else if (parts[0] === 'map') renderMap(parts[1]);
     else if (parts[0] === 'people' && parts[1]) renderPerson(parts[1]);
     else if (parts[0] === 'people') renderPeople();
-    else if (parts[0] === 'variants') renderVariants();
+    else if (parts[0] === 'variants') { location.hash = '#/about'; }
     else if (parts[0] === 'about') renderAbout();
     else renderNotFound();
     if (typeof gtag === 'function') gtag('event', 'page_view', { page_path: '/' + path });

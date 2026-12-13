@@ -36,7 +36,26 @@ def category(vol):
     return next(c for a, b, c in CATEGORY if a <= vol <= b)
 
 
+_SK = None
+
+
+def skchars():
+    """維基文庫 Module:SKchar 的字表（raw/skchar/，取自維基文庫資料庫轉儲）：四庫本罕用字形編號 → 本字（字庫有此字時）。"""
+    global _SK
+    if _SK is None:
+        _SK = {}
+        f = os.path.join(os.path.dirname(RAW), 'skchar', 'Module_SKchar.txt')
+        if os.path.exists(f):
+            for k, v in re.findall(r"\['(\d+)'\]=\{([^}]*)\}", open(f, encoding='utf8').read()):
+                m = re.match(r'\s*"([^"]+)"', v)
+                if m:
+                    _SK[k] = m.group(1)
+    return _SK
+
+
 def clean(line, notes_paren=True):
+    # SKchar：字表有本字的換成本字；沒有的（字庫無此字形）仍以□標示，計為缺字
+    line = re.sub(r'\{\{SKchar\|(\d+)\}\}', lambda m: skchars().get(m.group(1), m.group(0)), line)
     missing = len(re.findall(r'\{\{SKchar\|[^}]*\}\}', line))
     line = re.sub(r'\{\{SKchar\|[^}]*\}\}', '□', line)
     line = re.sub(r'\{\{YL\|([^}|]*)\}\}', r'\1', line)

@@ -14,7 +14,7 @@ from build_dating_shiwen import VAR
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 T2S = opencc.OpenCC('t2s')
-PUN = set('，。、；：？！「」『』（）《》〈〉…—·')
+PUN = set('，。、；：？！「」『』（）《》〈〉…—·．')
 MIN_RATIO = 0.85
 
 
@@ -24,6 +24,7 @@ def nchar(c):
 
 def clean_wiki(s):
     s = re.sub(r'<!--.*?-->', '', s, flags=re.S)
+    s = re.sub(r'-\{([^{}]*)\}-', r'\1', s)  # 繁簡轉換標記
     m = re.search(r'<onlyinclude>(.*?)</onlyinclude>', s, re.S)
     if m:  # 只取正文，不取頁末題記、注
         s = m.group(1)
@@ -99,6 +100,24 @@ def seg_inserts(work_text, src):
             covered.add(oc[i1 + d][0])
             if j1 + d in after:
                 ins[oc[i1 + d][0]] = after[j1 + d]
+    # 異文：首尾對上的範圍內，兩本不同且不只是同字異體之處
+    from variants_util import same
+    ops = sm.get_opcodes()
+    eqs = [k for k, op in enumerate(ops) if op[0] == 'equal']
+    dif = []
+    if eqs:
+        for tag, i1, i2, j1, j2 in ops[eqs[0]:eqs[-1] + 1]:
+            if tag == 'equal':
+                continue
+            x = ''.join(work_text[oc[i][0]] for i in range(i1, i2))
+            y = ''.join(src[sc[j][0]] for j in range(j1, j2))
+            if same(x, y):
+                continue
+            p0 = oc[i1][0] if i1 < len(oc) else len(work_text)
+            p1 = oc[i2 - 1][0] + 1 if i2 > i1 else p0
+            ctx = work_text[max(0, p0 - 6):p0].replace('\n', '') + '〔' + x + '〕' + work_text[p1:p1 + 6].replace('\n', '')
+            dif.append({'siku': x, 'other': y, 'context': ctx})
+    seg_inserts.last_diffs = dif
     return ins, matched / max(1, len(b)), covered
 
 
@@ -109,7 +128,8 @@ def grams(s, n=3):
 def main():
     segs = segments()
     p = os.path.join(ROOT, 'data', 'wen.json')
-    works = json.load(open(p, encoding='utf8'))
+    allw = json.load(open(p, encoding='utf8'))
+    works = [w for w in allw if not w.get('buyi')]  # 補遺篇目照錄原頁標點，不在此處理
     wtext = ['\n'.join(w['text']) for w in works]
     wplain = [''.join(c for _, c in norm_chars(t)) for t in wtext]
     gidx = {}
@@ -135,20 +155,24 @@ def main():
         for i, _ in sorted(cnt.items(), key=lambda x: -x[1])[:5]:
             ins, cov, covered = seg_inserts(wtext[i], src)
             if not best or cov > best[1]:
-                best = (i, cov, ins, covered)
+                best = (i, cov, ins, covered, seg_inserts.last_diffs)
         ok = best and best[1] >= MIN_RATIO
         report.append({'source': name, 'collection': seg_title, 'match': works[best[0]]['id'] if ok else None,
                        'title': works[best[0]]['title'] if best else None, 'coverage': round(best[1], 3) if best else 0})
         if ok:
-            per.setdefault(best[0], []).append((best[2], best[3], name, seg_title))
+            per.setdefault(best[0], []).append((best[2], best[3], name, seg_title, best[4]))
     n = 0
     for i, w in enumerate(works):
-        w['text_punct'], w['punct'] = None, None
+        w['text_punct'], w['punct'], w['jiaoji'] = None, None, None
         if i not in per:
             continue
-        ins, covered, srcs = {}, set(), []
-        for a, c, name, seg_title in per[i]:
+        ins, covered, srcs, jj = {}, set(), [], []
+        for a, c, name, seg_title, dif in per[i]:
             ins.update(a); covered |= c; srcs.append((name, seg_title))
+            coll = '《東坡全集》維基文庫標點本' if seg_title.startswith('東坡全集') else ('《東坡志林》' if '志林' in seg_title else '維基文庫〈' + name + '〉')
+            for d in dif:
+                jj.append({**d, 'sources': [coll]})
+        w['jiaoji'] = jj or None
         t = wtext[i]
         out = []
         for k, ch in enumerate(t):
@@ -162,7 +186,7 @@ def main():
                                    'url': 'https://zh.wikisource.org/wiki/' + nm} for nm, st in srcs],
                       'coverage': round(len(covered) / max(1, nchars), 3)}
         n += 1
-    json.dump(works, open(p, 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
+    json.dump(works + [w for w in allw if w.get('buyi')], open(p, 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
     json.dump(report, open(os.path.join(ROOT, 'reports', 'punct_sources.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)
     print('標點來源段數', len(report), '；對上', sum(1 for r in report if r['match']), '；文加標點', n, '/', len(works))
 
