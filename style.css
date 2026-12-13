@@ -135,7 +135,7 @@ th { color: var(--muted); font-weight: 400; }
 body { background: #f3f1e8 url("img/bamboo-bg.jpg") center / cover fixed no-repeat; }
 main, .site-header, .site-footer { background: rgba(250, 248, 240, .50); }
 main { border-radius: 4px; }
-@media (max-width: 560px) { body { background-attachment: scroll; } main, .site-header, .site-footer { background: rgba(250, 248, 240, .92); } }
+@media (max-width: 560px) { body { background-attachment: scroll; } main, .site-header, .site-footer { background: rgba(250, 248, 240, .50); } }
 
 /* 手機：筆畫加粗、字色加深、字號略大 */
 @media (max-width: 560px) {
