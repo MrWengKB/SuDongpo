@@ -27,6 +27,10 @@
 
 兩個來源皆為簡體。繁體由 OpenCC `s2tw`（臺灣通行字形，不轉換詞彙）機械轉換，並以上下文規則處理「云／雲」「余／餘」「里／裡」等一字多形；原字形保存在 `text_original`，含一對多字的位置列於 `reports/ci_glyph_review.csv` 供覆核。
 
+## 網站圖標
+
+`favicon.svg` 的「蘇」字為蘇軾手書，取自〈祭黃幾道文〉卷（元祐二年，1087）中「蘇軾」之「蘇」，圖源 [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E8%8B%8F%E8%BD%BC_%E6%A5%B7%E4%B9%A6%E7%A5%AD%E9%BB%84%E5%B9%BE%E9%81%93%E6%96%87%E5%8D%B7.jpg)（公有領域），以 potrace 描摹為向量。
+
 ## 目錄
 
 ```

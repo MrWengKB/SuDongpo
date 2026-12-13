@@ -266,6 +266,7 @@
       '<h2>數據來源</h2><ul>' +
       '<li>底本：<a href="https://github.com/chinese-poetry/chinese-poetry">chinese-poetry</a>「宋词」，MIT 許可。</li>' +
       '<li>校本：<a href="https://github.com/Werneror/Poetry">Werneror/Poetry</a>「宋」，MIT 許可；小序亦取自此本題目欄。</li>' +
+      '<li>網站圖標「蘇」字：蘇軾手書，取自〈祭黃幾道文〉卷（元祐二年，1087，臺北故宮博物院藏），圖源 <a href="https://commons.wikimedia.org/wiki/File:%E8%8B%8F%E8%BD%BC_%E6%A5%B7%E4%B9%A6%E7%A5%AD%E9%BB%84%E5%B9%BE%E9%81%93%E6%96%87%E5%8D%B7.jpg">Wikimedia Commons</a>，公有領域；經描摹為向量圖。</li>' +
       '<li>校勘與繫年參考：中華書局《蘇軾詩集》《蘇軾文集》、孔凡禮《蘇軾年譜》等。僅引事實與出處，不錄其注釋校記。</li></ul>' +
       '</div>';
   }
