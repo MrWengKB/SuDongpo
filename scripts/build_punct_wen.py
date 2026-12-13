@@ -2,7 +2,8 @@
 """文的標點：把維基文庫有標點本（raw/punct/）的標點按字對齊移到四庫本正文上。不自行斷句。
 
 做法：兩本去標點、轉簡、統一常見異體後，以 difflib 逐字比對；只在兩本相同的字（或等長替換的異體字）之後移入標點。
-四庫本整篇與來源相似度不足 0.85 者不採用，保持無標點並標記。正文用字一律照四庫本，不從來源改字。
+每段來源先以三字組找出四庫本中最可能包含它的篇（志林各條、選本單篇可能只是四庫本某篇的一部分），
+對齊後來源有八成五以上的字對得上才採用；一篇可由幾段來源合成，未覆蓋的部分保持無標點。正文用字一律照四庫本，不從來源改字。
 輸出：data/wen.json 每篇加 text_punct（有標點各段，無則 null）、punct（來源、相似度、覆蓋率）。
 執行順序：build_wen.py、build_dating_shiwen.py 之後。
 """
@@ -23,9 +24,13 @@ def nchar(c):
 
 def clean_wiki(s):
     s = re.sub(r'<!--.*?-->', '', s, flags=re.S)
+    m = re.search(r'<onlyinclude>(.*?)</onlyinclude>', s, re.S)
+    if m:  # 只取正文，不取頁末題記、注
+        s = m.group(1)
+    s = re.sub(r'\{\{\*\|[^{}]*\}\}', '', s)  # 校注
     s = re.sub(r'<ref[^>]*/>|<ref[^>]*>.*?</ref>', '', s, flags=re.S)
     for _ in range(3):
-        s = re.sub(r'\{\{(?:YL|PN|專名號|書名號|ruby|\*)\|([^{}|]*)[^{}]*\}\}', r'\1', s)
+        s = re.sub(r'\{\{(?:YL|PN|專名號|書名號|ProperNoun|WavyBookMark|另|ruby|lang|r)\|([^{}|]*)[^{}]*\}\}', r'\1', s)
         s = re.sub(r'\{\{[^{}]*\}\}', '', s)
     s = re.sub(r'\[\[(?:[^|\]]*\|)?([^\]]*)\]\]', r'\1', s)
     s = re.sub(r"'{2,}|<[^>]+>", '', s)
@@ -58,81 +63,91 @@ def strip_p(s):
     return [(i, c) for i, c in enumerate(s) if c not in PUN and not c.isspace()]
 
 
-def transfer(ours_paras, src):
-    ours = '\n'.join(ours_paras)
-    oc = [(i, c) for i, c in enumerate(ours) if c != '\n']
-    sc = strip_p(src)
-    a = [nchar(c) for _, c in oc]
-    b = [nchar(c) for _, c in sc]
+def norm_chars(s):
+    return [(i, nchar(c)) for i, c in enumerate(s) if c not in PUN and not c.isspace()]
+
+
+def seg_inserts(work_text, src):
+    """把一段來源（可能只對應四庫本某篇的一部分）對齊到該篇，回傳 (插入表, 來源覆蓋率, 該篇被覆蓋的字位)。"""
+    oc = norm_chars(work_text)
+    sc = norm_chars(src)
+    a = [c for _, c in oc]
+    b = [c for _, c in sc]
     sm = difflib.SequenceMatcher(None, a, b, autojunk=False)
-    ratio = sm.ratio()
-    # 來源中每個字後面跟的標點
     after = {}
     for k, (pos, _) in enumerate(sc):
         nxt = sc[k + 1][0] if k + 1 < len(sc) else len(src)
         p = ''.join(ch for ch in src[pos + 1:nxt] if ch in PUN)
         if p:
             after[k] = p
-    before0 = ''.join(ch for ch in src[:sc[0][0]] if ch in PUN) if sc else ''
-    ins = {}
-    matched = 0
-    for tag, i1, i2, j1, j2 in sm.get_opcodes():
-        if tag == 'equal' or (tag == 'replace' and i2 - i1 == j2 - j1):  # 等長替換多為異體字，逐字對應
-            matched += i2 - i1 if tag == 'equal' else 0
-            for d in range(i2 - i1):
-                if j1 + d in after:
-                    ins[oc[i1 + d][0]] = after[j1 + d]
-    out = []
-    for i, c in enumerate(ours):
-        if i == 0 and before0 and sm.get_opcodes()[0][0] == 'equal':
-            out.append(before0)
-        out.append(c)
-        if i in ins:
-            out.append(ins[i])
-    return ''.join(out).split('\n'), ratio, matched / max(1, len(oc))
+    ins, covered, matched = {}, set(), 0
+    blocks = [op for op in sm.get_opcodes() if op[0] == 'equal' or (op[0] == 'replace' and op[2] - op[1] == op[4] - op[3])]
+    for tag, i1, i2, j1, j2 in blocks:
+        matched += j2 - j1  # 相同字及等長替換（多為異體）
+        for d in range(i2 - i1):
+            covered.add(oc[i1 + d][0])
+            if j1 + d in after:
+                ins[oc[i1 + d][0]] = after[j1 + d]
+    return ins, matched / max(1, len(b)), covered
 
 
-def best_source(w, segs, index):
-    ours = ''.join(nchar(c) for c in ''.join(w['text']))
-    if len(ours) < 8:
-        return None
-    probe = {ours[k:k + 6] for k in range(0, max(1, len(ours) - 6), max(1, len(ours) // 12))}
-    cands = {i for g in probe for i in index.get(g, ())}
-    best = None
-    for i in cands:
-        src = segs[i][2]
-        s_plain = ''.join(c for _, c in strip_p(src))
-        if not (0.6 < len(s_plain) / len(ours) < 1.6):
-            continue
-        r = difflib.SequenceMatcher(None, ours, ''.join(nchar(c) for c in s_plain), autojunk=False).ratio()
-        if not best or r > best[0]:
-            best = (r, i)
-    return best
+def grams(s, n=3):
+    return {s[k:k + n] for k in range(len(s) - n + 1)}
 
 
 def main():
     segs = segments()
-    index = {}
-    for i, (_, _, txt) in enumerate(segs):
-        plain = ''.join(nchar(c) for _, c in strip_p(txt))
-        for k in range(len(plain) - 5):
-            index.setdefault(plain[k:k + 6], set()).add(i)
     p = os.path.join(ROOT, 'data', 'wen.json')
     works = json.load(open(p, encoding='utf8'))
-    n = 0
-    for w in works:
-        w['text_punct'], w['punct'] = None, None
-        b = best_source(w, segs, index)
-        if not b or b[0] < MIN_RATIO:
+    wtext = ['\n'.join(w['text']) for w in works]
+    wplain = [''.join(c for _, c in norm_chars(t)) for t in wtext]
+    gidx = {}
+    for i, t in enumerate(wplain):
+        for g in grams(t):
+            gidx.setdefault(g, set()).add(i)
+    per = {}  # 篇 -> [(插入表, 覆蓋字位, 來源)]
+    report = []
+    for name, seg_title, src in segs:
+        sp = ''.join(c for _, c in norm_chars(src))
+        if len(sp) < 10:
             continue
-        src_name, seg_title, src = segs[b[1]]
-        paras, ratio, cover = transfer(w['text'], src)
-        w['text_punct'] = paras
-        w['punct'] = {'source': '維基文庫〈' + src_name + '〉' + ('（' + seg_title + '）' if seg_title != src_name else ''),
-                      'url': 'https://zh.wikisource.org/wiki/' + src_name, 'ratio': round(ratio, 3), 'coverage': round(cover, 3)}
+        cnt = {}
+        for g in grams(sp):
+            for i in gidx.get(g, ()):
+                cnt[i] = cnt.get(i, 0) + 1
+        best = None
+        for i, _ in sorted(cnt.items(), key=lambda x: -x[1])[:5]:
+            ins, cov, covered = seg_inserts(wtext[i], src)
+            if not best or cov > best[1]:
+                best = (i, cov, ins, covered)
+        ok = best and best[1] >= MIN_RATIO
+        report.append({'source': name, 'collection': seg_title, 'match': works[best[0]]['id'] if ok else None,
+                       'title': works[best[0]]['title'] if best else None, 'coverage': round(best[1], 3) if best else 0})
+        if ok:
+            per.setdefault(best[0], []).append((best[2], best[3], name, seg_title))
+    n = 0
+    for i, w in enumerate(works):
+        w['text_punct'], w['punct'] = None, None
+        if i not in per:
+            continue
+        ins, covered, srcs = {}, set(), []
+        for a, c, name, seg_title in per[i]:
+            ins.update(a); covered |= c; srcs.append((name, seg_title))
+        t = wtext[i]
+        out = []
+        for k, ch in enumerate(t):
+            out.append(ch)
+            if k in ins:
+                out.append(ins[k])
+        nchars = len([c for c in t if c != '\n'])
+        w['text_punct'] = ''.join(out).split('\n')
+        w['punct'] = {'sources': [{'name': '維基文庫〈' + nm + '〉' + ('（' + st + '）' if st != nm else ''),
+                                   'url': 'https://zh.wikisource.org/wiki/' + nm} for nm, st in srcs],
+                      'coverage': round(len(covered) / max(1, nchars), 3)}
         n += 1
     json.dump(works, open(p, 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
-    print('標點來源段數', len(segs), '；文加標點', n, '/', len(works))
+    json.dump(report, open(os.path.join(ROOT, 'reports', 'punct_sources.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)
+    print('標點來源段數', len(report), '；對上', sum(1 for r in report if r['match']), '；文加標點', n, '/', len(works))
 
 
 if __name__ == '__main__':

@@ -72,7 +72,7 @@
       '<h2>建設進度</h2><ul class="small">' +
       '<li><b>詞</b>（完成）：' + DATA.ci.length + ' 首，兩本對校，異文從校本並附校記；簡繁字形已初步覆核；' + DATA.ci.filter((w) => w.year).length + ' 首據朱祖謀《東坡樂府》編年本繫年。</li>' +
       '<li><b>詩</b>（已導入，待審）：2,824 首，兩本對校；1,208 處異文待主人審定。繫年 402 首（題目紀年、王宗稷《年譜》、底本編次），另 1,783 首據編次得年份區間。</li>' +
-      '<li><b>文</b>（已導入，待審）：2,583 篇，據《東坡全集》四庫本；217 篇篇題為推定，待審；尚缺第二校本。繫年 285 篇（篇首、篇末紀年及王譜）。標點：維基文庫有標點本可據者 30 篇已對齊加標點，其餘照四庫本無標點。</li>' +
+      '<li><b>文</b>（已導入，待審）：2,583 篇，據《東坡全集》四庫本；217 篇篇題為推定，待審；尚缺第二校本。繫年 285 篇（篇首、篇末紀年及王譜）。標點：維基文庫有標點本可據者 57 篇已對齊加標點，其餘照四庫本無標點。</li>' +
       '<li><b>年表</b>（核查中）：已與《宋史》本傳、維基百科、朱本詞序、王宗稷《東坡先生年譜》及兩種網友年譜逐條核查——已核 ' + tlCount('已核') + '、有出入 ' + tlCount('有出入') + '、未見 ' + tlCount('未見於所據史料') + '；各年頁面附王譜原文與史料摘句。其餘待依孔凡禮《蘇軾年譜》核定。</li>' +
       '<li><b>行跡與人物</b>（第一版）：<a href="#/map">行跡地圖</a>按年表標出 ' + DATA.places.length + ' 處地點；<a href="#/people">人物頁</a> ' + DATA.people.length + ' 人，簡介引維基百科，並列出年表、王譜、詞題序中的出處。</li></ul>';
   }
@@ -279,7 +279,7 @@
           ? '<div class="view-toggle small"><a href="#" data-v="p" class="on">標點本</a> · <a href="#" data-v="o">四庫原式（無標點）</a></div>' +
             '<div class="text prose-text" data-view="p">' + w.text_punct.map((l) => '<p>' + esc(l) + '</p>').join('') + '</div>' +
             '<div class="text prose-text" data-view="o" hidden>' + w.text.map((l) => '<p>' + esc(l) + '</p>').join('') + '</div>' +
-            '<p class="small muted">標點據<a href="' + esc(w.punct.url) + '">' + esc(w.punct.source) + '</a>逐字對齊移入（兩本相似度 ' + Math.round(w.punct.ratio * 100) + '%）；正文用字照四庫本。兩本字有出入處，標點可能缺漏。</p>'
+            '<p class="small muted">標點據' + w.punct.sources.map((x) => '<a href="' + esc(x.url) + '">' + esc(x.name) + '</a>').join('、') + '逐字對齊移入，覆蓋本篇 ' + Math.round(w.punct.coverage * 100) + '% 的字；正文用字照四庫本。兩本字有出入或未覆蓋處，標點可能缺漏。</p>'
           : '<div class="text prose-text">' + w.text.map((l) => '<p>' + esc(l) + '</p>').join('') + '</div><p class="small muted"><span class="tag warn">無標點</span> 尚無可據的標點本，照四庫本原式不加標點。</p>')
         : '<div class="text">' + w.text.map((l) => '<p>' + esc(l) + '</p>').join('') + '</div>') + '</article>' +
       '<section class="meta"><dl><dt>編號</dt><dd>' + w.id + '</dd>' +

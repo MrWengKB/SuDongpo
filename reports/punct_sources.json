@@ -1,0 +1,1780 @@
+[
+ {
+  "source": "酒子賦（并引）",
+  "collection": "酒子賦（并引）",
+  "match": "wen-0016",
+  "title": "穉酒賦",
+  "coverage": 1.0
+ },
+ {
+  "source": "前赤壁賦",
+  "collection": "前赤壁賦",
+  "match": "wen-0010",
+  "title": "赤壁賦",
+  "coverage": 0.871
+ },
+ {
+  "source": "後赤壁賦",
+  "collection": "後赤壁賦",
+  "match": "wen-0011",
+  "title": "後赤壁賦",
+  "coverage": 1.0
+ },
+ {
+  "source": "黠鼠賦",
+  "collection": "黠鼠賦",
+  "match": "wen-0021",
+  "title": "黠䑕賦",
+  "coverage": 0.997
+ },
+ {
+  "source": "後杞菊賦（並敘）",
+  "collection": "後杞菊賦（並敘）",
+  "match": "wen-0008",
+  "title": "後杞菊賦",
+  "coverage": 0.946
+ },
+ {
+  "source": "剛說",
+  "collection": "剛說",
+  "match": "wen-1588",
+  "title": "剛説",
+  "coverage": 0.996
+ },
+ {
+  "source": "日喻",
+  "collection": "日喻",
+  "match": "wen-1994",
+  "title": "日喻",
+  "coverage": 0.997
+ },
+ {
+  "source": "留侯論 (蘇軾)",
+  "collection": "留侯論 (蘇軾)",
+  "match": "wen-0164",
+  "title": "留侯論",
+  "coverage": 0.997
+ },
+ {
+  "source": "范增論",
+  "collection": "范增論",
+  "match": "wen-2039",
+  "title": "論古",
+  "coverage": 0.996
+ },
+ {
+  "source": "鼂錯論",
+  "collection": "鼂錯論",
+  "match": "wen-0166",
+  "title": "鼂錯論",
+  "coverage": 0.941
+ },
+ {
+  "source": "賈誼論",
+  "collection": "賈誼論",
+  "match": "wen-0165",
+  "title": "賈誼論",
+  "coverage": 0.988
+ },
+ {
+  "source": "諸葛亮論",
+  "collection": "諸葛亮論",
+  "match": "wen-0169",
+  "title": "諸葛亮論",
+  "coverage": 0.997
+ },
+ {
+  "source": "喜雨亭記",
+  "collection": "喜雨亭記",
+  "match": "wen-0050",
+  "title": "喜雨亭記",
+  "coverage": 0.997
+ },
+ {
+  "source": "教戰守策",
+  "collection": "教戰守策",
+  "match": "wen-0200",
+  "title": "䇿别十一",
+  "coverage": 1.0
+ },
+ {
+  "source": "方山子傳",
+  "collection": "方山子傳",
+  "match": "wen-0109",
+  "title": "方山子傳",
+  "coverage": 0.864
+ },
+ {
+  "source": "石鐘山記",
+  "collection": "石鐘山記",
+  "match": "wen-0083",
+  "title": "石鐘山記",
+  "coverage": 1.0
+ },
+ {
+  "source": "超然臺記",
+  "collection": "超然臺記",
+  "match": "wen-0062",
+  "title": "超然臺記",
+  "coverage": 1.0
+ },
+ {
+  "source": "放鶴亭記",
+  "collection": "放鶴亭記",
+  "match": "wen-0071",
+  "title": "放鶴亭記",
+  "coverage": 1.0
+ },
+ {
+  "source": "三槐堂銘",
+  "collection": "三槐堂銘",
+  "match": "wen-1855",
+  "title": "三槐堂銘",
+  "coverage": 1.0
+ },
+ {
+  "source": "凌虛臺記",
+  "collection": "凌虛臺記",
+  "match": "wen-0052",
+  "title": "凌虛臺記",
+  "coverage": 0.995
+ },
+ {
+  "source": "寶繪堂記",
+  "collection": "寶繪堂記",
+  "match": "wen-0067",
+  "title": "寳繪堂記",
+  "coverage": 0.996
+ },
+ {
+  "source": "遊定惠院記",
+  "collection": "遊定惠院記",
+  "match": null,
+  "title": "亭堂",
+  "coverage": 0.093
+ },
+ {
+  "source": "上梅直講書",
+  "collection": "上梅直講書",
+  "match": "wen-0640",
+  "title": "上梅直講書",
+  "coverage": 0.996
+ },
+ {
+  "source": "上富丞相書",
+  "collection": "上富丞相書",
+  "match": "wen-0642",
+  "title": "上富丞相書",
+  "coverage": 1.0
+ },
+ {
+  "source": "記承天寺夜遊",
+  "collection": "記承天寺夜遊",
+  "match": "wen-2011",
+  "title": "記游",
+  "coverage": 0.867
+ },
+ {
+  "source": "省試刑賞忠厚之至論",
+  "collection": "省試刑賞忠厚之至論",
+  "match": "wen-0118",
+  "title": "省試刑賞忠厚之至論",
+  "coverage": 0.998
+ },
+ {
+  "source": "潮州韓文公廟碑",
+  "collection": "潮州韓文公廟碑",
+  "match": "wen-1518",
+  "title": "潮州韓文公廟碑",
+  "coverage": 0.995
+ },
+ {
+  "source": "百步洪二首并敘",
+  "collection": "百步洪二首并敘",
+  "match": null,
+  "title": "王定國詩集敘",
+  "coverage": 0.108
+ },
+ {
+  "source": "乞校正陸贄奏議上進劄子",
+  "collection": "乞校正陸贄奏議上進劄子",
+  "match": "wen-0385",
+  "title": "乞校正陸贄奏議上進劄子",
+  "coverage": 1.0
+ },
+ {
+  "source": "省費用策",
+  "collection": "省費用策",
+  "match": "wen-0202",
+  "title": "䇿别十三",
+  "coverage": 0.897
+ },
+ {
+  "source": "賀蔣發運啟",
+  "collection": "賀蔣發運啟",
+  "match": "wen-0567",
+  "title": "賀蔣發運啓",
+  "coverage": 1.0
+ },
+ {
+  "source": "記遊白水巖",
+  "collection": "記遊白水巖",
+  "match": "wen-2011",
+  "title": "記游",
+  "coverage": 0.926
+ },
+ {
+  "source": "試筆自書",
+  "collection": "試筆自書",
+  "match": null,
+  "title": "記游",
+  "coverage": 0.188
+ },
+ {
+  "source": "與姪孫元老",
+  "collection": "與姪孫元老",
+  "match": "wen-1414",
+  "title": "與元老姪孫四首（又）",
+  "coverage": 0.95
+ },
+ {
+  "source": "書合浦舟行",
+  "collection": "書合浦舟行",
+  "match": "wen-2011",
+  "title": "記游",
+  "coverage": 0.928
+ },
+ {
+  "source": "記先夫人不殘烏鴉",
+  "collection": "記先夫人不殘烏鴉",
+  "match": null,
+  "title": "論綱稍欠折利害狀",
+  "coverage": 0.17
+ },
+ {
+  "source": "{{Header|title=東坡志林|times=北宋|author=蘇軾|notes=《東坡志林》五卷，宋蘇軾撰。陳振孫《書錄解題》載東坡《手澤》三卷，注曰今俗本大全集中所謂《志林》者也。今觀所載諸條，多自署年月者，又有署讀某書書此者，又有泛稱昨日今日不知何時者，蓋軾隨手所記，本非著作，亦無書名，其後人裒而錄之，命曰《手澤》，而刊軾集者不欲以父書目之，故題曰《志林》耳。中如張睢陽生猶罵賊，嚼齒穿齦，顏平原死不忘君，握拳穿掌四語，據《東坡外紀》，乃軾謫儋耳時，醉至姜秀才家，值姜外出，就其母索紙所書，今亦在卷中，自為一條，不復別贅一語，是亦蒐輯墨蹟之一證矣。此本五卷，較振孫所紀多二卷，蓋其卷帙亦皆後人所分，故多寡各隨其意也。 }}",
+  "collection": "序",
+  "match": null,
+  "title": "御試制科䇿",
+  "coverage": 0.202
+ },
+ {
+  "source": "{{Header|title=東坡志林|times=北宋|author=蘇軾|notes=《東坡志林》五卷，宋蘇軾撰。陳振孫《書錄解題》載東坡《手澤》三卷，注曰今俗本大全集中所謂《志林》者也。今觀所載諸條，多自署年月者，又有署讀某書書此者，又有泛稱昨日今日不知何時者，蓋軾隨手所記，本非著作，亦無書名，其後人裒而錄之，命曰《手澤》，而刊軾集者不欲以父書目之，故題曰《志林》耳。中如張睢陽生猶罵賊，嚼齒穿齦，顏平原死不忘君，握拳穿掌四語，據《東坡外紀》，乃軾謫儋耳時，醉至姜秀才家，值姜外出，就其母索紙所書，今亦在卷中，自為一條，不復別贅一語，是亦蒐輯墨蹟之一證矣。此本五卷，較振孫所紀多二卷，蓋其卷帙亦皆後人所分，故多寡各隨其意也。 }}",
+  "collection": "目录",
+  "match": null,
+  "title": "䇿别十六",
+  "coverage": 0.086
+ },
+ {
+  "source": "東坡志林/卷一",
+  "collection": "疾病",
+  "match": null,
+  "title": null,
+  "coverage": 0
+ },
+ {
+  "source": "東坡志林/卷一",
+  "collection": "夢寐",
+  "match": null,
+  "title": "夢寐",
+  "coverage": 0.417
+ },
+ {
+  "source": "東坡志林/卷一",
+  "collection": "命分",
+  "match": null,
+  "title": "命分",
+  "coverage": 0.571
+ },
+ {
+  "source": "東坡志林/卷二",
+  "collection": "祭祀",
+  "match": null,
+  "title": "祭祀",
+  "coverage": 0.538
+ },
+ {
+  "source": "東坡志林/卷二",
+  "collection": "時事",
+  "match": null,
+  "title": null,
+  "coverage": 0
+ },
+ {
+  "source": "東坡志林/卷三",
+  "collection": "異事",
+  "match": null,
+  "title": "異事",
+  "coverage": 0.732
+ },
+ {
+  "source": "東坡志林/卷三",
+  "collection": "朱炎學禪",
+  "match": "wen-2027",
+  "title": "異事",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷三",
+  "collection": "故南華長老重辯師逸事",
+  "match": "wen-2027",
+  "title": "異事",
+  "coverage": 0.997
+ },
+ {
+  "source": "東坡志林/卷三",
+  "collection": "冢中棄兒吸蟾氣",
+  "match": "wen-2027",
+  "title": "異事",
+  "coverage": 0.995
+ },
+ {
+  "source": "東坡志林/卷三",
+  "collection": "石普見奴為祟",
+  "match": "wen-2027",
+  "title": "異事",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷三",
+  "collection": "陳昱被冥吏誤追",
+  "match": "wen-2027",
+  "title": "異事",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷三",
+  "collection": "記異",
+  "match": "wen-2027",
+  "title": "異事",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷三",
+  "collection": "豬母佛",
+  "match": "wen-2027",
+  "title": "異事",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷三",
+  "collection": "王翊夢鹿剖桃核而得雄黃",
+  "match": "wen-2027",
+  "title": "異事",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷三",
+  "collection": "徐則不傳晉王廣道",
+  "match": "wen-2027",
+  "title": "異事",
+  "coverage": 0.994
+ },
+ {
+  "source": "東坡志林/卷三",
+  "collection": "先夫人不許發藏",
+  "match": "wen-2027",
+  "title": "異事",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷三",
+  "collection": "太白山舊封公爵",
+  "match": "wen-2027",
+  "title": "異事",
+  "coverage": 0.995
+ },
+ {
+  "source": "東坡志林/卷三",
+  "collection": "記范蜀公遺事",
+  "match": "wen-2027",
+  "title": "異事",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷三",
+  "collection": "記張憨子",
+  "match": "wen-2027",
+  "title": "異事",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷三",
+  "collection": "記女仙",
+  "match": "wen-2027",
+  "title": "異事",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷三",
+  "collection": "池魚踴起",
+  "match": "wen-2027",
+  "title": "異事",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷三",
+  "collection": "孫抃見異人",
+  "match": "wen-2027",
+  "title": "異事",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷三",
+  "collection": "修身曆",
+  "match": "wen-2027",
+  "title": "異事",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷三",
+  "collection": "技術",
+  "match": null,
+  "title": "技術",
+  "coverage": 0.81
+ },
+ {
+  "source": "東坡志林/卷三",
+  "collection": "醫生",
+  "match": "wen-2028",
+  "title": "技術",
+  "coverage": 0.986
+ },
+ {
+  "source": "東坡志林/卷三",
+  "collection": "論醫和語",
+  "match": "wen-2028",
+  "title": "技術",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷三",
+  "collection": "記與歐公語",
+  "match": "wen-2028",
+  "title": "技術",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷三",
+  "collection": "參寥求醫",
+  "match": "wen-2028",
+  "title": "技術",
+  "coverage": 0.991
+ },
+ {
+  "source": "東坡志林/卷三",
+  "collection": "王元龍治大風方",
+  "match": "wen-2028",
+  "title": "技術",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷三",
+  "collection": "延年術",
+  "match": "wen-2028",
+  "title": "技術",
+  "coverage": 0.992
+ },
+ {
+  "source": "東坡志林/卷三",
+  "collection": "單驤孫兆",
+  "match": "wen-2028",
+  "title": "技術",
+  "coverage": 0.859
+ },
+ {
+  "source": "東坡志林/卷三",
+  "collection": "僧相歐陽公",
+  "match": "wen-2028",
+  "title": "技術",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷三",
+  "collection": "記真君籤",
+  "match": "wen-2028",
+  "title": "技術",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷三",
+  "collection": "信道智法說",
+  "match": "wen-2028",
+  "title": "技術",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷三",
+  "collection": "記筮卦",
+  "match": "wen-2028",
+  "title": "技術",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷三",
+  "collection": "費孝先卦影",
+  "match": "wen-2028",
+  "title": "技術",
+  "coverage": 0.994
+ },
+ {
+  "source": "東坡志林/卷三",
+  "collection": "記天心正法呪",
+  "match": "wen-2028",
+  "title": "技術",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷三",
+  "collection": "辯五星聚東井",
+  "match": "wen-2028",
+  "title": "技術",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷三",
+  "collection": "論貧士",
+  "match": null,
+  "title": "四民",
+  "coverage": 0.839
+ },
+ {
+  "source": "東坡志林/卷三",
+  "collection": "梁賈說",
+  "match": "wen-2029",
+  "title": "四民",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷三",
+  "collection": "梁工說",
+  "match": "wen-2029",
+  "title": "四民",
+  "coverage": 0.997
+ },
+ {
+  "source": "東坡志林/卷三",
+  "collection": "女妾",
+  "match": "wen-2030",
+  "title": "女妾",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷三",
+  "collection": "賈氏五不可",
+  "match": "wen-2030",
+  "title": "女妾",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷三",
+  "collection": "賈婆婆薦昌朝",
+  "match": "wen-2030",
+  "title": "女妾",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷三",
+  "collection": "石崇家婢",
+  "match": "wen-2030",
+  "title": "女妾",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷三",
+  "collection": "賊盜",
+  "match": null,
+  "title": "賊盜",
+  "coverage": 0.818
+ },
+ {
+  "source": "東坡志林/卷三",
+  "collection": "盜不劫幸秀才酒",
+  "match": "wen-2031",
+  "title": "賊盜",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷三",
+  "collection": "梁上君子",
+  "match": "wen-2031",
+  "title": "賊盜",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷三",
+  "collection": "夷狄",
+  "match": "wen-2032",
+  "title": "外域",
+  "coverage": 0.882
+ },
+ {
+  "source": "東坡志林/卷三",
+  "collection": "曹瑋語王鬷元昊為中國患",
+  "match": "wen-2032",
+  "title": "外域",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷三",
+  "collection": "高麗",
+  "match": "wen-2032",
+  "title": "外域",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷三",
+  "collection": "高麗公案",
+  "match": "wen-2032",
+  "title": "外域",
+  "coverage": 0.944
+ },
+ {
+  "source": "東坡志林/卷四",
+  "collection": "古跡",
+  "match": "wen-2033",
+  "title": "古迹",
+  "coverage": 0.85
+ },
+ {
+  "source": "東坡志林/卷四",
+  "collection": "鐵墓厄臺",
+  "match": "wen-2033",
+  "title": "古迹",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷四",
+  "collection": "黃州隋永安郡",
+  "match": "wen-2033",
+  "title": "古迹",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷四",
+  "collection": "漢講堂",
+  "match": "wen-2033",
+  "title": "古迹",
+  "coverage": 0.947
+ },
+ {
+  "source": "東坡志林/卷四",
+  "collection": "記樊山",
+  "match": "wen-2033",
+  "title": "古迹",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷四",
+  "collection": "赤壁洞穴",
+  "match": "wen-2033",
+  "title": "古迹",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷四",
+  "collection": "辯真玉",
+  "match": "wen-2034",
+  "title": "玉石",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷四",
+  "collection": "紅絲石",
+  "match": "wen-2034",
+  "title": "玉石",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷四",
+  "collection": "井河",
+  "match": "wen-2035",
+  "title": "井河",
+  "coverage": 0.9
+ },
+ {
+  "source": "東坡志林/卷四",
+  "collection": "筒井用水韝法",
+  "match": "wen-2035",
+  "title": "井河",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷四",
+  "collection": "汴河斗門",
+  "match": "wen-2035",
+  "title": "井河",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷四",
+  "collection": "卜居",
+  "match": null,
+  "title": "卜居",
+  "coverage": 0.842
+ },
+ {
+  "source": "東坡志林/卷四",
+  "collection": "太行卜居",
+  "match": "wen-2036",
+  "title": "卜居",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷四",
+  "collection": "范蜀公呼我卜鄰",
+  "match": "wen-2036",
+  "title": "卜居",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷四",
+  "collection": "合江樓下戲",
+  "match": "wen-2036",
+  "title": "卜居",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷四",
+  "collection": "名西閣",
+  "match": "wen-2036",
+  "title": "卜居",
+  "coverage": 0.985
+ },
+ {
+  "source": "東坡志林/卷四",
+  "collection": "亭堂",
+  "match": null,
+  "title": "亭堂",
+  "coverage": 0.667
+ },
+ {
+  "source": "東坡志林/卷四",
+  "collection": "臨臯閑題",
+  "match": "wen-2037",
+  "title": "亭堂",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷四",
+  "collection": "名容安亭",
+  "match": "wen-2037",
+  "title": "亭堂",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷四",
+  "collection": "陳氏草堂",
+  "match": "wen-2037",
+  "title": "亭堂",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷四",
+  "collection": "雪堂問潘邠老",
+  "match": "wen-2037",
+  "title": "亭堂",
+  "coverage": 0.997
+ },
+ {
+  "source": "東坡志林/卷四",
+  "collection": "人物",
+  "match": null,
+  "title": "人物",
+  "coverage": 0.787
+ },
+ {
+  "source": "東坡志林/卷四",
+  "collection": "堯舜之事",
+  "match": "wen-2038",
+  "title": "人物",
+  "coverage": 0.992
+ },
+ {
+  "source": "東坡志林/卷四",
+  "collection": "論漢高祖羹頡侯事",
+  "match": "wen-2038",
+  "title": "人物",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷四",
+  "collection": "武帝踞廁見衞青",
+  "match": "wen-2038",
+  "title": "人物",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷四",
+  "collection": "元帝詔與論孝經小異",
+  "match": "wen-2038",
+  "title": "人物",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷四",
+  "collection": "跋李主詞",
+  "match": "wen-2038",
+  "title": "人物",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷四",
+  "collection": "真宗仁宗之信任",
+  "match": "wen-2038",
+  "title": "人物",
+  "coverage": 0.991
+ },
+ {
+  "source": "東坡志林/卷四",
+  "collection": "孔子誅少正卯",
+  "match": "wen-2038",
+  "title": "人物",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷四",
+  "collection": "戲書顏回事",
+  "match": "wen-2038",
+  "title": "人物",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷四",
+  "collection": "辯荀卿言青出於藍",
+  "match": "wen-2038",
+  "title": "人物",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷四",
+  "collection": "顏蠋巧於安貧",
+  "match": "wen-2038",
+  "title": "人物",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷四",
+  "collection": "張儀欺楚商於地",
+  "match": "wen-2038",
+  "title": "人物",
+  "coverage": 0.993
+ },
+ {
+  "source": "東坡志林/卷四",
+  "collection": "趙堯設計代周昌",
+  "match": "wen-2038",
+  "title": "人物",
+  "coverage": 0.993
+ },
+ {
+  "source": "東坡志林/卷四",
+  "collection": "黃霸以鶡為神爵",
+  "match": "wen-2038",
+  "title": "人物",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷四",
+  "collection": "王嘉輕減法律事見梁統傳",
+  "match": "wen-2038",
+  "title": "人物",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷四",
+  "collection": "李邦直言周瑜",
+  "match": "wen-2038",
+  "title": "人物",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷四",
+  "collection": "勃遜之",
+  "match": "wen-2038",
+  "title": "人物",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷四",
+  "collection": "劉聰吳中高士二事",
+  "match": "wen-2038",
+  "title": "人物",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷四",
+  "collection": "郤超出與桓溫密謀書以解父",
+  "match": "wen-2038",
+  "title": "人物",
+  "coverage": 0.993
+ },
+ {
+  "source": "東坡志林/卷四",
+  "collection": "論桓範陳宮",
+  "match": "wen-2038",
+  "title": "人物",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷四",
+  "collection": "錄溫嶠問郭文語",
+  "match": "wen-2038",
+  "title": "人物",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷四",
+  "collection": "劉伯倫",
+  "match": "wen-2038",
+  "title": "人物",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷四",
+  "collection": "房琯陳濤斜事",
+  "match": "wen-2038",
+  "title": "人物",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷四",
+  "collection": "張華鷦鷯賦",
+  "match": "wen-2038",
+  "title": "人物",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷四",
+  "collection": "王濟王愷",
+  "match": "wen-2038",
+  "title": "人物",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷四",
+  "collection": "王夷甫",
+  "match": "wen-2038",
+  "title": "人物",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡志林/卷四",
+  "collection": "衞瓘欲廢晉惠帝",
+  "match": "wen-2038",
+  "title": "人物",
+  "coverage": 0.99
+ },
+ {
+  "source": "東坡志林/卷四",
+  "collection": "裴頠對武帝",
+  "match": "wen-2038",
+  "title": "人物",
+  "coverage": 0.981
+ },
+ {
+  "source": "東坡志林/卷四",
+  "collection": "劉凝之沈麟士",
+  "match": "wen-2038",
+  "title": "人物",
+  "coverage": 0.988
+ },
+ {
+  "source": "東坡志林/卷四",
+  "collection": "柳宗元敢為誕妄",
+  "match": "wen-2038",
+  "title": "人物",
+  "coverage": 0.94
+ },
+ {
+  "source": "東坡志林/卷五",
+  "collection": "論古",
+  "match": null,
+  "title": "論古",
+  "coverage": 0.455
+ },
+ {
+  "source": "記過合浦",
+  "collection": "東坡志林",
+  "match": "wen-2011",
+  "title": "記游",
+  "coverage": 0.994
+ },
+ {
+  "source": "逸人遊浙東",
+  "collection": "東坡志林",
+  "match": "wen-2011",
+  "title": "記游",
+  "coverage": 0.992
+ },
+ {
+  "source": "記承天寺夜遊",
+  "collection": "東坡志林",
+  "match": "wen-2011",
+  "title": "記游",
+  "coverage": 0.867
+ },
+ {
+  "source": "遊沙湖",
+  "collection": "東坡志林",
+  "match": "wen-2011",
+  "title": "記游",
+  "coverage": 0.915
+ },
+ {
+  "source": "記遊松江",
+  "collection": "東坡志林",
+  "match": "wen-2011",
+  "title": "記游",
+  "coverage": 1.0
+ },
+ {
+  "source": "遊白水書付過",
+  "collection": "東坡志林",
+  "match": "wen-2011",
+  "title": "記游",
+  "coverage": 0.993
+ },
+ {
+  "source": "記遊盧山",
+  "collection": "東坡志林",
+  "match": "wen-2011",
+  "title": "記游",
+  "coverage": 1.0
+ },
+ {
+  "source": "記遊松風亭",
+  "collection": "東坡志林",
+  "match": "wen-2011",
+  "title": "記游",
+  "coverage": 1.0
+ },
+ {
+  "source": "儋耳夜書",
+  "collection": "東坡志林",
+  "match": "wen-2011",
+  "title": "記游",
+  "coverage": 0.972
+ },
+ {
+  "source": "憶王子立",
+  "collection": "東坡志林",
+  "match": "wen-2011",
+  "title": "記游",
+  "coverage": 1.0
+ },
+ {
+  "source": "黎潃子",
+  "collection": "東坡志林",
+  "match": "wen-2011",
+  "title": "記游",
+  "coverage": 1.0
+ },
+ {
+  "source": "記劉原父語",
+  "collection": "東坡志林",
+  "match": "wen-2011",
+  "title": "記游",
+  "coverage": 1.0
+ },
+ {
+  "source": "廣武嘆",
+  "collection": "東坡志林",
+  "match": "wen-2012",
+  "title": "懐古",
+  "coverage": 1.0
+ },
+ {
+  "source": "塗巷小兒聽說三國語",
+  "collection": "東坡志林",
+  "match": "wen-2012",
+  "title": "懐古",
+  "coverage": 1.0
+ },
+ {
+  "source": "養生說",
+  "collection": "東坡志林",
+  "match": "wen-2013",
+  "title": "修養",
+  "coverage": 1.0
+ },
+ {
+  "source": "論雨井水",
+  "collection": "東坡志林",
+  "match": "wen-2013",
+  "title": "修養",
+  "coverage": 1.0
+ },
+ {
+  "source": "論修養帖寄子由",
+  "collection": "東坡志林",
+  "match": "wen-2013",
+  "title": "修養",
+  "coverage": 1.0
+ },
+ {
+  "source": "導引語",
+  "collection": "東坡志林",
+  "match": "wen-2013",
+  "title": "修養",
+  "coverage": 1.0
+ },
+ {
+  "source": "錄趙貧子語",
+  "collection": "東坡志林",
+  "match": "wen-2013",
+  "title": "修養",
+  "coverage": 1.0
+ },
+ {
+  "source": "養生難在去慾",
+  "collection": "東坡志林",
+  "match": "wen-2013",
+  "title": "修養",
+  "coverage": 1.0
+ },
+ {
+  "source": "陽丹訣",
+  "collection": "東坡志林",
+  "match": "wen-2013",
+  "title": "修養",
+  "coverage": 0.994
+ },
+ {
+  "source": "陰丹訣",
+  "collection": "東坡志林",
+  "match": "wen-2013",
+  "title": "修養",
+  "coverage": 0.994
+ },
+ {
+  "source": "樂天燒丹",
+  "collection": "東坡志林",
+  "match": "wen-2013",
+  "title": "修養",
+  "coverage": 0.987
+ },
+ {
+  "source": "贈張鶚",
+  "collection": "東坡志林",
+  "match": "wen-2013",
+  "title": "修養",
+  "coverage": 0.973
+ },
+ {
+  "source": "記三養",
+  "collection": "東坡志林",
+  "match": "wen-2013",
+  "title": "修養",
+  "coverage": 1.0
+ },
+ {
+  "source": "謝魯元翰寄㬉肚餅",
+  "collection": "東坡志林",
+  "match": "wen-2013",
+  "title": "修養",
+  "coverage": 1.0
+ },
+ {
+  "source": "辟穀說",
+  "collection": "東坡志林",
+  "match": "wen-2013",
+  "title": "修養",
+  "coverage": 1.0
+ },
+ {
+  "source": "記服絹",
+  "collection": "東坡志林",
+  "match": "wen-2013",
+  "title": "修養",
+  "coverage": 1.0
+ },
+ {
+  "source": "記養黃中",
+  "collection": "東坡志林",
+  "match": "wen-2013",
+  "title": "修養",
+  "coverage": 1.0
+ },
+ {
+  "source": "子瞻患赤眼",
+  "collection": "東坡志林",
+  "match": "wen-2014",
+  "title": "疾病",
+  "coverage": 1.0
+ },
+ {
+  "source": "治眼齒",
+  "collection": "東坡志林",
+  "match": "wen-2014",
+  "title": "疾病",
+  "coverage": 0.989
+ },
+ {
+  "source": "龐安常耳聵",
+  "collection": "東坡志林",
+  "match": null,
+  "title": "趙清獻公神道碑",
+  "coverage": 0.512
+ },
+ {
+  "source": "記夢參寥茶詩",
+  "collection": "東坡志林",
+  "match": "wen-2015",
+  "title": "夢寐",
+  "coverage": 1.0
+ },
+ {
+  "source": "記夢賦詩",
+  "collection": "東坡志林",
+  "match": "wen-2015",
+  "title": "夢寐",
+  "coverage": 1.0
+ },
+ {
+  "source": "記子由夢",
+  "collection": "東坡志林",
+  "match": "wen-2015",
+  "title": "夢寐",
+  "coverage": 1.0
+ },
+ {
+  "source": "記子由夢塔",
+  "collection": "東坡志林",
+  "match": "wen-2015",
+  "title": "夢寐",
+  "coverage": 1.0
+ },
+ {
+  "source": "夢中作祭春牛文",
+  "collection": "東坡志林",
+  "match": "wen-2015",
+  "title": "夢寐",
+  "coverage": 1.0
+ },
+ {
+  "source": "夢中論左傳",
+  "collection": "東坡志林",
+  "match": "wen-2015",
+  "title": "夢寐",
+  "coverage": 1.0
+ },
+ {
+  "source": "夢中作靴銘",
+  "collection": "東坡志林",
+  "match": "wen-2015",
+  "title": "夢寐",
+  "coverage": 1.0
+ },
+ {
+  "source": "記夢 (蘇軾)",
+  "collection": "東坡志林",
+  "match": "wen-2015",
+  "title": "夢寐",
+  "coverage": 1.0
+ },
+ {
+  "source": "夢南軒",
+  "collection": "東坡志林",
+  "match": "wen-2015",
+  "title": "夢寐",
+  "coverage": 1.0
+ },
+ {
+  "source": "措大喫飯",
+  "collection": "東坡志林",
+  "match": "wen-2015",
+  "title": "夢寐",
+  "coverage": 0.988
+ },
+ {
+  "source": "題李巖老",
+  "collection": "東坡志林",
+  "match": "wen-2015",
+  "title": "夢寐",
+  "coverage": 1.0
+ },
+ {
+  "source": "記六一語",
+  "collection": "東坡志林",
+  "match": "wen-2016",
+  "title": "學問",
+  "coverage": 1.0
+ },
+ {
+  "source": "退之平生多得謗譽",
+  "collection": "東坡志林",
+  "match": "wen-2017",
+  "title": "命分",
+  "coverage": 1.0
+ },
+ {
+  "source": "馬夢得同歲",
+  "collection": "東坡志林",
+  "match": "wen-2017",
+  "title": "命分",
+  "coverage": 1.0
+ },
+ {
+  "source": "人生有定分",
+  "collection": "東坡志林",
+  "match": "wen-2017",
+  "title": "命分",
+  "coverage": 1.0
+ },
+ {
+  "source": "別子開",
+  "collection": "東坡志林",
+  "match": "wen-2018",
+  "title": "送别",
+  "coverage": 1.0
+ },
+ {
+  "source": "曇秀相別",
+  "collection": "東坡志林",
+  "match": "wen-2018",
+  "title": "送别",
+  "coverage": 1.0
+ },
+ {
+  "source": "別王子直",
+  "collection": "東坡志林",
+  "match": "wen-2018",
+  "title": "送别",
+  "coverage": 1.0
+ },
+ {
+  "source": "別石塔",
+  "collection": "東坡志林",
+  "match": "wen-2018",
+  "title": "送别",
+  "coverage": 1.0
+ },
+ {
+  "source": "別姜君",
+  "collection": "東坡志林",
+  "match": "wen-2018",
+  "title": "送别",
+  "coverage": 1.0
+ },
+ {
+  "source": "別文甫子辯",
+  "collection": "東坡志林",
+  "match": "wen-2018",
+  "title": "送别",
+  "coverage": 1.0
+ },
+ {
+  "source": "八蠟三代之戲禮",
+  "collection": "東坡志林",
+  "match": "wen-2019",
+  "title": "祭祀",
+  "coverage": 1.0
+ },
+ {
+  "source": "記朝斗",
+  "collection": "東坡志林",
+  "match": "wen-2019",
+  "title": "祭祀",
+  "coverage": 1.0
+ },
+ {
+  "source": "匈奴全兵",
+  "collection": "東坡志林",
+  "match": "wen-2020",
+  "title": "兵略",
+  "coverage": 1.0
+ },
+ {
+  "source": "唐村老人語",
+  "collection": "東坡志林",
+  "match": "wen-2021",
+  "title": "時事",
+  "coverage": 1.0
+ },
+ {
+  "source": "記告訐事",
+  "collection": "東坡志林",
+  "match": "wen-2021",
+  "title": "時事",
+  "coverage": 1.0
+ },
+ {
+  "source": "記講筵",
+  "collection": "東坡志林",
+  "match": "wen-2022",
+  "title": "官職",
+  "coverage": 1.0
+ },
+ {
+  "source": "禁同省往來",
+  "collection": "東坡志林",
+  "match": "wen-2022",
+  "title": "官職",
+  "coverage": 1.0
+ },
+ {
+  "source": "記盛度誥詞",
+  "collection": "東坡志林",
+  "match": "wen-2022",
+  "title": "官職",
+  "coverage": 1.0
+ },
+ {
+  "source": "張平叔制詞",
+  "collection": "東坡志林",
+  "match": "wen-2022",
+  "title": "官職",
+  "coverage": 1.0
+ },
+ {
+  "source": "請廣陵",
+  "collection": "東坡志林",
+  "match": "wen-2023",
+  "title": "致仕",
+  "coverage": 1.0
+ },
+ {
+  "source": "買田求歸",
+  "collection": "東坡志林",
+  "match": "wen-2023",
+  "title": "致仕",
+  "coverage": 1.0
+ },
+ {
+  "source": "賀下不賀上",
+  "collection": "東坡志林",
+  "match": "wen-2023",
+  "title": "致仕",
+  "coverage": 1.0
+ },
+ {
+  "source": "書楊樸事",
+  "collection": "東坡志林",
+  "match": "wen-2024",
+  "title": "隱逸",
+  "coverage": 0.993
+ },
+ {
+  "source": "白雲居士",
+  "collection": "東坡志林",
+  "match": "wen-2024",
+  "title": "隱逸",
+  "coverage": 1.0
+ },
+ {
+  "source": "讀壇經",
+  "collection": "東坡志林",
+  "match": "wen-2025",
+  "title": "釋道",
+  "coverage": 1.0
+ },
+ {
+  "source": "改觀音咒",
+  "collection": "東坡志林",
+  "match": "wen-2025",
+  "title": "釋道",
+  "coverage": 1.0
+ },
+ {
+  "source": "誦經帖",
+  "collection": "東坡志林",
+  "match": "wen-2025",
+  "title": "釋道",
+  "coverage": 0.97
+ },
+ {
+  "source": "誦金剛經帖",
+  "collection": "東坡志林",
+  "match": "wen-2025",
+  "title": "釋道",
+  "coverage": 0.991
+ },
+ {
+  "source": "僧伽何國人",
+  "collection": "東坡志林",
+  "match": "wen-2025",
+  "title": "釋道",
+  "coverage": 0.994
+ },
+ {
+  "source": "袁宏論佛說",
+  "collection": "東坡志林",
+  "match": "wen-2025",
+  "title": "釋道",
+  "coverage": 1.0
+ },
+ {
+  "source": "贈邵道士",
+  "collection": "東坡志林",
+  "match": "wen-2025",
+  "title": "釋道",
+  "coverage": 1.0
+ },
+ {
+  "source": "書李若之事",
+  "collection": "東坡志林",
+  "match": "wen-2025",
+  "title": "釋道",
+  "coverage": 0.982
+ },
+ {
+  "source": "記蘇佛兒語",
+  "collection": "東坡志林",
+  "match": "wen-2025",
+  "title": "釋道",
+  "coverage": 1.0
+ },
+ {
+  "source": "記道人戲語",
+  "collection": "東坡志林",
+  "match": "wen-2025",
+  "title": "釋道",
+  "coverage": 0.986
+ },
+ {
+  "source": "陸道士能詩",
+  "collection": "東坡志林",
+  "match": "wen-2025",
+  "title": "釋道",
+  "coverage": 0.972
+ },
+ {
+  "source": "朱氏子出家",
+  "collection": "東坡志林",
+  "match": "wen-2025",
+  "title": "釋道",
+  "coverage": 1.0
+ },
+ {
+  "source": "壽禪師放生",
+  "collection": "東坡志林",
+  "match": "wen-2025",
+  "title": "釋道",
+  "coverage": 1.0
+ },
+ {
+  "source": "僧正兼州博士",
+  "collection": "東坡志林",
+  "match": "wen-2025",
+  "title": "釋道",
+  "coverage": 1.0
+ },
+ {
+  "source": "卓契順禪話",
+  "collection": "東坡志林",
+  "match": "wen-2025",
+  "title": "釋道",
+  "coverage": 1.0
+ },
+ {
+  "source": "僧文葷食名",
+  "collection": "東坡志林",
+  "match": "wen-2025",
+  "title": "釋道",
+  "coverage": 0.979
+ },
+ {
+  "source": "本秀非浮圖之福",
+  "collection": "東坡志林",
+  "match": "wen-2025",
+  "title": "釋道",
+  "coverage": 1.0
+ },
+ {
+  "source": "付僧惠誠游吳中代書十二",
+  "collection": "東坡志林",
+  "match": "wen-2025",
+  "title": "釋道",
+  "coverage": 0.997
+ },
+ {
+  "source": "王烈石髓",
+  "collection": "東坡志林",
+  "match": "wen-2026",
+  "title": "異事",
+  "coverage": 1.0
+ },
+ {
+  "source": "記道人問真",
+  "collection": "東坡志林",
+  "match": "wen-2026",
+  "title": "異事",
+  "coverage": 1.0
+ },
+ {
+  "source": "記劉夢得有詩記羅浮山",
+  "collection": "東坡志林",
+  "match": "wen-2026",
+  "title": "異事",
+  "coverage": 1.0
+ },
+ {
+  "source": "記羅浮異境",
+  "collection": "東坡志林",
+  "match": "wen-2026",
+  "title": "異事",
+  "coverage": 1.0
+ },
+ {
+  "source": "東坡昇仙",
+  "collection": "東坡志林",
+  "match": "wen-2026",
+  "title": "異事",
+  "coverage": 0.995
+ },
+ {
+  "source": "黃僕射",
+  "collection": "東坡志林",
+  "match": "wen-2026",
+  "title": "異事",
+  "coverage": 0.986
+ },
+ {
+  "source": "沖退處士",
+  "collection": "東坡志林",
+  "match": "wen-2026",
+  "title": "異事",
+  "coverage": 1.0
+ },
+ {
+  "source": "臞仙帖",
+  "collection": "東坡志林",
+  "match": "wen-2026",
+  "title": "異事",
+  "coverage": 1.0
+ },
+ {
+  "source": "記鬼",
+  "collection": "東坡志林",
+  "match": "wen-2026",
+  "title": "異事",
+  "coverage": 1.0
+ },
+ {
+  "source": "李氏子再生說冥閒事",
+  "collection": "東坡志林",
+  "match": "wen-2026",
+  "title": "異事",
+  "coverage": 1.0
+ },
+ {
+  "source": "道士張易簡",
+  "collection": "東坡志林",
+  "match": "wen-2026",
+  "title": "異事",
+  "coverage": 1.0
+ },
+ {
+  "source": "辯附語",
+  "collection": "東坡志林",
+  "match": "wen-2026",
+  "title": "異事",
+  "coverage": 0.992
+ },
+ {
+  "source": "三老語",
+  "collection": "東坡志林",
+  "match": "wen-2026",
+  "title": "異事",
+  "coverage": 1.0
+ },
+ {
+  "source": "桃花悟道",
+  "collection": "東坡志林",
+  "match": "wen-2026",
+  "title": "異事",
+  "coverage": 1.0
+ },
+ {
+  "source": "爾朱道士煉朱砂丹",
+  "collection": "東坡志林",
+  "match": "wen-2026",
+  "title": "異事",
+  "coverage": 1.0
+ },
+ {
+  "source": "武王非聖人",
+  "collection": "東坡志林",
+  "match": "wen-2039",
+  "title": "論古",
+  "coverage": 0.999
+ },
+ {
+  "source": "周東遷失計",
+  "collection": "東坡志林",
+  "match": "wen-2039",
+  "title": "論古",
+  "coverage": 1.0
+ },
+ {
+  "source": "秦拙取楚",
+  "collection": "東坡志林",
+  "match": "wen-2039",
+  "title": "論古",
+  "coverage": 0.995
+ },
+ {
+  "source": "秦廢封建",
+  "collection": "東坡志林",
+  "match": "wen-2039",
+  "title": "論古",
+  "coverage": 0.999
+ },
+ {
+  "source": "論子胥種蠡",
+  "collection": "東坡志林",
+  "match": "wen-2039",
+  "title": "論古",
+  "coverage": 0.991
+ },
+ {
+  "source": "論魯三桓",
+  "collection": "東坡志林",
+  "match": "wen-2039",
+  "title": "論古",
+  "coverage": 0.999
+ },
+ {
+  "source": "司馬遷二大罪",
+  "collection": "東坡志林",
+  "match": "wen-2039",
+  "title": "論古",
+  "coverage": 0.995
+ },
+ {
+  "source": "遊士失職之禍",
+  "collection": "東坡志林",
+  "match": "wen-2039",
+  "title": "論古",
+  "coverage": 0.999
+ },
+ {
+  "source": "趙高李斯",
+  "collection": "東坡志林",
+  "match": "wen-2039",
+  "title": "論古",
+  "coverage": 0.998
+ },
+ {
+  "source": "攝主",
+  "collection": "東坡志林",
+  "match": "wen-2039",
+  "title": "論古",
+  "coverage": 0.997
+ },
+ {
+  "source": "隱公不幸",
+  "collection": "東坡志林",
+  "match": "wen-2039",
+  "title": "論古",
+  "coverage": 0.981
+ },
+ {
+  "source": "七德八戒",
+  "collection": "東坡志林",
+  "match": "wen-2039",
+  "title": "論古",
+  "coverage": 1.0
+ }
+]
