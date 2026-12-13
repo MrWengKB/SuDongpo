@@ -2,7 +2,7 @@
 import json, re, collections, os, sys
 OUT = sys.argv[1] if len(sys.argv) > 1 else 'reports'
 SHORT = {'《東坡全集》補遺（維基文庫）': '《東坡全集》補遺', '《全宋詞》（chinese-poetry 數據）': '《全宋詞》',
-         '《全宋詩》（chinese-poetry 數據）': '《全宋詩》', 'Werneror/Poetry 本': 'Werneror 本',
+         '《全宋詩》（chinese-poetry 數據）': '《全宋詩》', 'Werneror/Poetry 本': 'Werneror/Poetry 本',
          '《東坡全集》維基文庫標點本': '維基文庫標點本《東坡全集》'}
 CN = '〇一二三四五六七八九'
 def cnum(n):
@@ -15,7 +15,7 @@ def cnum(n):
     return r + ('〇' + CN[m] if m < 10 else ('一' if m < 20 else '') + cnum(m) if m >= 10 else '')
 def vnum(v):
     m = re.search(r'\d+', v or ''); return int(m.group()) if m else 9999
-def src(ss): return '、'.join(SHORT.get(s, s) for s in ss)
+def src(ss): return '、'.join(SHORT.get(s, re.sub(r'^維基文庫〈(.*)〉$', r'維基文庫本〈\1〉', s)) for s in ss)
 def clip(t, n=24):
     return t if len(t) <= n else t[:12] + '……' + t[-6:] + f'（共 {len(t)} 字）'
 def line(j):

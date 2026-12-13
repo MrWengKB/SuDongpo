@@ -177,8 +177,6 @@
         const notes = (w.variants || []).filter((v) => v.note);
         return notes.length ? '<ol class="jiaoji">' + notes.map((v) => '<li>' + esc(v.note) + '</li>').join('') + '</ol>' : '';
       })() +
-      (w.buyi_jiao ? '<h2 class="small">補遺本異文</h2><ol class="jiaoji">' + w.buyi_jiao.items.map((v) => '<li>「' + esc(v.ours || '（無）') + '」，<a href="' + esc(w.buyi_jiao.url) + '">' + esc(w.buyi_jiao.source) + '</a>作「' + esc(v.buyi || '（無）') + '」。<span class="muted">（' + esc(v.context) + '）</span></li>').join('') + '</ol><p class="src">正文不據此改；僅列出供參考。</p>' : '') +
-      (w.buyi_glyph ? '<p class="src">繁體選字與補遺本不同：' + w.buyi_glyph.map((g) => '「' + esc(g.ours) + '」補遺作「' + esc(g.buyi) + '」（' + esc(g.context) + '）').join('；') + '。待審。</p>' : '') +
       '</article>' +
       '<section class="meta"><dl>' +
       '<dt>編號</dt><dd>' + w.id + '</dd>' +
@@ -281,7 +279,7 @@
     const src = w.buyi
       ? '<a href="' + esc(w.source.url) + '">' + esc(w.source.dataset) + '</a>'
       : w.buyi_base
-      ? '<a href="' + esc(w.source_main.url) + '">' + esc(w.source_main.dataset) + '〈' + esc(w.buyi_base.page) + '〉</a>（正文、標點照錄原頁）；校本 chinese-poetry · ' + esc(w.source.path)
+      ? '<a href="' + esc(w.source_main.url) + '">' + esc(w.source_main.dataset) + '〈' + esc(w.buyi_base.page) + '〉</a>（正文、標點照錄原頁）；《全宋詩》據 chinese-poetry · ' + esc(w.source.path)
       : w.source_main
       ? '<a href="' + esc(w.source_main.url) + '">' + esc(w.source_main.dataset) + ' ' + esc(w.source_main.vol) + '</a>；標點據 chinese-poetry · ' + esc(w.source.path)
       : kind === 'shi'
@@ -330,10 +328,13 @@
     }));
   }
 
+  const JJ_NAME = { '《全宋詩》（chinese-poetry 數據）': '《全宋詩》', '《全宋詞》（chinese-poetry 數據）': '《全宋詞》',
+    '《東坡全集》補遺（維基文庫）': '《東坡全集》補遺', 'Werneror/Poetry 本': 'Werneror/Poetry 本', '《東坡全集》維基文庫標點本': '維基文庫標點本《東坡全集》' };
+  function jjName(s) { return JJ_NAME[s] || s.replace(/^維基文庫〈(.*)〉$/, '維基文庫本〈$1〉'); }
   function jiaojiHtml(w) {
     if (!w.jiaoji || !w.jiaoji.length) return '';
     return '<h2 class="small">校記</h2><ol class="jiaoji">' + w.jiaoji.map((j) => '<li>' + esc(j.context) + '：' +
-      j.sources.map(esc).join('、') + (j.other ? '又作「' + esc(j.other) + '」' : '無「' + esc(j.siku) + '」') + (j.siku ? '' : '（底本無此字）') + '。</li>').join('') +
+      j.sources.map((x) => esc(jjName(x))).join('、') + (j.other ? '又作「' + esc(j.other) + '」' : '無「' + esc(j.siku) + '」') + (j.siku ? '' : '（底本無此字）') + '。</li>').join('') +
       '</ol><p class="src">以底本為準；〔〕內為底本文字，他本異文列出備考（同字異體不出校）。</p>';
   }
 
@@ -424,13 +425,13 @@
       '<li><b>來源可追溯</b>：每篇作品記錄所據數據集與條目；每條繫年記錄依據。</li>' +
       '<li><b>存疑從寬</b>：繫年、真偽有爭議者標注存疑，不強行定論。</li></ul>' +
       '<h2>字形</h2><p>詩、文以四庫本《東坡全集》、詞以朱祖謀《東坡樂府》為底本，照錄底本字形（含舊字形、異體），不經簡繁轉換。補遺篇目照錄維基文庫原頁字形。</p>' +
-      '<h2>定本與校記</h2><p><b>詩、文</b>：以四庫本《東坡全集》為準（主人 2026-12-13 決定），正文照錄四庫本，他本（全宋詩、Werneror/Poetry、維基文庫標點本、《東坡志林》等）文字不同處列為篇末校記「某本又作……」，同字異體不出校；四庫本未見之詩暫以全宋詩為底本，另列清單待定。</p><p><b>詞</b>（四庫本全集不收）：以朱祖謀《東坡樂府》為準，朱本所無者依次以維基文庫《東坡全集》補遺、全宋詞為底本（主人 2026-12-13 決定）；他本異文作校記。以下為此前的處理記錄：正文曾以全宋詞為基礎，異文從校本。只有替換的，標點、分行從底本；有增刪或移位的 13 首，正文改用校本全文。每篇可切換查看底本。</p>' +
-      '<p>各本文字不同處，於正文後出校記，格式為「某字，《某集》作某，此處從某本」。底本 chinese-poetry 宋詞數據錄自唐圭璋編《全宋詞》，校記稱《全宋詞》；校本 Werneror/Poetry 未說明所據版本，暫稱「校本」。僅簡繁字形不同而繁體一致者（如「闲／閒」）不出校記，列於 <a href="reports/ci_variants.csv">ci_variants.csv</a>。</p>' +
+      '<h2>定本與校記</h2><p><b>詩、文</b>：以四庫本《東坡全集》為準（主人 2026-12-13 決定），正文照錄四庫本，他本（全宋詩、Werneror/Poetry、維基文庫標點本、《東坡志林》等）文字不同處列為篇末校記「《某集》又作……」，同字異體不出校。底本次序（主人 2026-12-13 定）：朱本《東坡樂府》→ 四庫本《東坡全集》→ 維基文庫《東坡全集》補遺 →《全宋詞》→《全宋詩》，每篇皆有所本。</p><p><b>詞</b>（四庫本全集不收）：以朱祖謀《東坡樂府》為準，朱本所無者依次以維基文庫《東坡全集》補遺、全宋詞為底本（主人 2026-12-13 決定）；他本異文作校記。每篇可切換查看《全宋詞》本。</p>' +
+      '<p>各本文字不同處，於正文後出校記，格式為「……底本上下文……：《某集》又作某」。chinese-poetry 宋詞、宋詩數據錄自唐圭璋編《全宋詞》、北京大學《全宋詩》，校記即稱《全宋詞》《全宋詩》；Werneror/Poetry 未說明所據版本，徑稱「Werneror/Poetry 本」。同字異體不出校。</p>' +
       '<h2>繫年</h2><p>繫年以朱祖謀《東坡樂府》編年本（彊村叢書本，據 Project Gutenberg 電子本）為主要依據：卷一、卷二編年，卷三不編年。朱本案語只載一個年份者逕採；案語涉及幾個年份者，取與題序或朱本前後編次相合者，標「存疑」並列出另說；無案語者據朱本編次繫年。題序中明載年號、干支者，與朱本互相參證。其餘待依孔凡禮《蘇軾年譜》等補繫。</p>' +
       '<h2>數據來源</h2><ul>' +
-      '<li>底本：<a href="https://github.com/chinese-poetry/chinese-poetry">chinese-poetry</a>「宋词」，MIT 許可。</li>' +
-      '<li>校本：<a href="https://github.com/Werneror/Poetry">Werneror/Poetry</a>「宋」，MIT 許可；小序亦取自此本題目欄。</li>' +
-      '<li>詩：底本 chinese-poetry「全唐诗」目錄下之宋詩數據（作者「蘇軾」，繁體，MIT）；校本 Werneror/Poetry。異文待主人審閱。</li>' +
+      '<li>《全宋詞》《全宋詩》：<a href="https://github.com/chinese-poetry/chinese-poetry">chinese-poetry</a>「宋词」及「全唐诗」目錄下之宋詩數據，MIT 許可。</li>' +
+      '<li>Werneror/Poetry 本：<a href="https://github.com/Werneror/Poetry">Werneror/Poetry</a>「宋」，MIT 許可。</li>' +
+      
       '<li>補遺：維基文庫<a href="https://zh.wikisource.org/wiki/%E6%9D%B1%E5%9D%A1%E5%85%A8%E9%9B%86">《東坡全集》</a>目錄卷一百十五之後的「補遺」（四庫本未收），與本站已有作品比對去重後，分入詩、詞、文；正文、標點照錄原頁。繫年依題中或篇首篇末紀年，或篇中所言地名（只限年表中僅居留一段時期之地，暫繫居留首年），各注依據；目錄連到消歧義頁的 33 條未收。比對結果見 reports/buyi.json、reports/ci_buyi_compare.csv。</li>' +
       '<li>文、奏議、書信、題跋等：<a href="https://zh.wikisource.org/wiki/%E6%9D%B1%E5%9D%A1%E5%85%A8%E9%9B%86_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)">維基文庫《東坡全集》四庫全書本</a>卷三十三至一百十五，照錄原文；標點據維基文庫<a href="https://zh.wikisource.org/wiki/%E6%9D%B1%E5%9D%A1%E5%85%A8%E9%9B%86">《東坡全集》有標點本</a>逐字對齊移入，正文用字不改；未有原標記的篇題由程式推斷，標「篇題待審」。</li>' +
       '<li>年表史料摘句：《宋史》卷三百三十八〈蘇軾傳〉及卷十二至十四本紀（維基文庫點校本）、維基百科（繁體版）〈蘇軾〉（CC BY-SA 4.0），只摘原句，逐條附出處。維基百科繁體版是維基百科自身的繁簡轉換系統所呈現的臺灣正體文字（轉換表由編者維護），非本站轉換；未能取得繁體版的段落，仍以 OpenCC 轉換並標明。</li>' +
