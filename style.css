@@ -1,10 +1,10 @@
 :root {
   --paper: #f3f6ef;
-  --ink: #22302a;
-  --muted: #6b7a70;
-  --line: #d5e0d3;
-  --seal: #3e7a52;
-  --soft: #e3eee0;
+  --ink: #000;
+  --muted: #555;
+  --line: #d0d0d0;
+  --seal: #111;
+  --soft: #e6e6e6;
   --max: 46rem;
   font-size: 17px;
 }
@@ -83,7 +83,7 @@ h2 { font-size: 1.2rem; margin: 2rem 0 .8rem; }
 .work-list .wt { flex: 1; }
 .work-list .wp { color: var(--muted); font-size: .85rem; display: block; line-height: 1.6; }
 .tag { display: inline-block; font-size: .7rem; padding: 0 .4em; border: 1px solid var(--line); border-radius: 2px; color: var(--muted); margin-left: .35em; line-height: 1.6; vertical-align: .1em; }
-.tag.warn { color: var(--seal); border-color: #a9cdb3; }
+.tag.warn { color: var(--seal); border-color: #999; }
 
 /* 單篇 */
 .poem { margin: 1rem 0 2rem; }
@@ -139,8 +139,16 @@ main { border-radius: 4px; }
 
 /* 手機：筆畫加粗、字色加深、字號略大 */
 @media (max-width: 560px) {
-  :root { font-size: 17px; --ink: #14201a; --muted: #4f5e55; }
+  :root { font-size: 17px; --ink: #000; --muted: #444; }
   body { font-weight: 500; -webkit-font-smoothing: antialiased; }
   .poem .text { font-size: 1.18rem; font-weight: 600; }
   .poem .preface, .meta, .small { font-weight: 500; }
 }
+
+/* 依瀏覽器比例切換背景：豎屏用豎版竹圖 */
+@media (orientation: portrait) { body { background-image: url("img/bamboo-bg-portrait.jpg"); } }
+/* 連結為黑色，以底線區分 */
+main a { text-decoration: underline; text-decoration-color: #bbb; text-underline-offset: .2em; }
+main a:hover { text-decoration-color: #111; }
+.site-header nav a.active { color: #000; font-weight: 700; }
+.poem h1, .work-list .wt a { color: #000; }
