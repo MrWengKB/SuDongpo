@@ -291,7 +291,7 @@ th { color: var(--muted); font-weight: 400; }
 .yx-stats { padding-left: 1.2rem; }
 .yx-list { padding-left: 2.4rem; }
 .yx-list li { margin: .25rem 0; }
-.yx-src { color: var(--muted); font-size: .85rem; white-space: nowrap; }
+.yx-src { color: var(--muted); font-size: .85rem; }
 .yx-list mark, .yx-excl mark { background: #e9dfb8; color: inherit; padding: 0 .05em; }
 .yx-excl { margin-top: 2rem; }
 
@@ -304,3 +304,9 @@ th { color: var(--muted); font-weight: 400; }
 .zt-q .src { margin-left: .9rem; }
 .yx-grid b { position: relative; }
 .yx-grid sup { position: absolute; left: 100%; top: -.2em; font-size: .6em; }
+
+/* 長篇題、長句一律可換行（主人 2026-12-14） */
+h1, h2, .wt, .yx-list li, .yx-excl li, .zt-q blockquote, .preface, .title-attached p { overflow-wrap: anywhere; word-break: break-word; }
+.title-attached { margin: .4rem 0 1rem; color: var(--muted); }
+#app { overflow-wrap: anywhere; }
+.meta dd, .sh-dl dd { min-width: 0; }

@@ -305,8 +305,9 @@
       : '<a href="' + esc(w.source.url) + '">' + esc(w.source.dataset) + ' ' + esc(w.source.vol) + '</a>';
     app.innerHTML = '<article class="poem"><h1>' + esc(w.title) + (w.title_inferred ? '<span class="tag warn">篇題待審</span>' : '') + '</h1>' +
       (w.subtitle ? '<p class="preface">' + esc(w.subtitle) + '</p>' : '') +
-      (w.title_qss ? '<p class="src">《全宋詩》題作「' + esc(w.title_qss) + '」。篇題從四庫本。</p>' : '') +
-      (w.title_note ? '<p class="src">' + esc(w.title_note) + '。</p>' : '') +
+      (w.title_qss && w.title_qss !== w.title ? '<p class="src">《全宋詩》題作「' + esc(w.title_qss) + '」。篇題從四庫本。</p>' : '') +
+      (w.title_note ? '<p class="src">' + esc(w.title_note.replace(/。$/, '')) + '。</p>' : '') +
+      (w.title_attached ? '<details class="small title-attached"><summary>四庫本篇題處所連他篇文字</summary><p>' + esc(w.title_attached) + '</p></details>' : '') +
       (w.attribution_note ? '<p class="small"><span class="tag warn">作者存疑</span> 原頁題注：' + esc(w.attribution_note) + '</p>' : '') +
       (kind === 'wen' && w.buyi
         ? '<div class="text prose-text">' + w.text.map((l) => '<p>' + esc(l) + '</p>').join('') + '</div><p class="small muted">補遺篇目，四庫本未收；正文與標點照錄維基文庫原頁。</p>'
