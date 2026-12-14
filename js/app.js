@@ -610,7 +610,7 @@
       '<li>年表核查：宋王宗稷《東坡先生年譜》（《東坡全集》四庫全書本卷首，維基文庫；各年頁面附原文），各條多引蘇軾自序、蘇轍〈墓誌〉為據；與維基百科不合處列為另說。</li>' +
       '<li>年表核查參考：豆瓣小組帖<a href="https://www.douban.com/group/topic/1101122/">〈苏轼年谱〉</a>（網友整理，2006；同文亦見 <a href="https://www.wcai.net/poetry/sudongpo/nianpu2.htm">wcai.net〈苏轼年谱〉</a>）。此本以宋王宗稷《東坡先生年譜》為綱，屬二手資料，僅用其所引蘇軾自序、蘇轍〈墓誌銘〉、王宗稷《年譜》等原始材料核對年月，不錄其文字。</li>' +
       '<li>年表核查參考：伏牛山文化圈研究中心<a href="https://fns.pdsu.edu.cn/info/1062/1655.htm">〈苏轼年谱简编〉</a>（佚名，2010）。二手資料，僅用以核對年月。與維基百科不合處依維基，並注明「某某定為某年」，舊說列為另說。</li>' +
-      '<li>一生行跡圖：李常生製作，見其《蘇軾行蹤考》（2019）。作者於自序說明，此書不另出版，電子檔寄送需要者或掛在各網站上，「任由需要研究者下載並參考使用」（見<a href="https://book.douban.com/subject/34810992/discussion/616414384/">豆瓣所載自序</a>）。本站照原圖轉載，未加改動，並注明作者。</li>' +
+      '<li>行跡頁地圖：李常生《蘇軾行蹤考》（電子書，2019）第一篇〈緒論〉頁 12，圖 01004（圖題〈蘇軾一生行跡圖〉，李常生參考譚其驤《中國歷史地圖集》繪製）。作者於自序說明，此書不另出版，電子檔寄送需要者或掛在各網站上，「任由需要研究者下載並參考使用」（自序見<a href="https://book.douban.com/subject/34810992/discussion/616414384/">豆瓣</a>）。本站照原圖轉載，未加改動，只在圖上加圈標出可點之地。</li>' +
       '<li>年表核查參考：蘇東坡網<a href="https://www.sudongpo.org/nian-biao/">〈苏轼生卒年表〉</a>（YU 撰，2019；據李一冰《蘇東坡新傳》附錄等整理）。二手資料，只作線索：其所記而本站未收者，須在王宗稷《年譜》、蘇軾詩文、《宋史》中找到原文才補入；與原典不合者列為另說，不取。</li>' +
       '<li>年表核查參考：《東坡詩詞月意象研究》附錄一〈蘇軾生平與詩詞月意象作品對照表〉（國立政治大學學位論文，2004）。二手資料，所記月日與原典不合者列為另說，不取。</li>' +
       '<li>書畫目錄：國立故宮博物院「典藏資料檢索」、故宮博物院（北京）藏品資料、各館網頁與報導、張家偉與曹建〈蘇軾書法的公私收藏〉（《中國書畫》2021 年第 8 期）、卞永譽《式古堂書畫彙考》（四庫全書本，維基文庫）；各條所據見<a href="#/shuhua">書畫頁</a>。</li>' +
@@ -883,7 +883,7 @@
     const table = '<table class="small placetable"><tr><th>地名（按初到之年）</th><th>今地</th><th>所在年份</th></tr>' + ps.order.map((id) => { const q = DATA.placeById[id]; return '<tr><td><i class="sw" style="background:' + (PLACE_COLORS[id] || '#ccc') + '"></i><a href="#/map/' + id + '" data-id="' + id + '">' + esc(q.song_name) + '</a></td><td>' + esc(q.modern_name) + '</td><td>' + ps.spans(id) + '</td></tr>'; }).join('') + '</table>';
     app.innerHTML = '<h1>行跡</h1>' +
       '<figure class="xingji"><div class="xingji-box"><div class="xj-inner" id="xjinner"><img id="xjimg" src="img/su-shi-xingji-li-changsheng.jpg" width="1269" height="1524" alt="蘇軾一生行跡圖（李常生參考譚其驤《中國歷史地圖集》繪製）">' + hs + '</div></div>' +
-      '<figcaption class="src">〈蘇軾一生行跡圖〉，李常生參考譚其驤《中國歷史地圖集》繪製（2018），見《蘇軾行蹤考》第一篇〈緒論〉頁 12 圖 01004「蘇軾一生概略行走路線及為官、居住參考圖」（電子書，2019）；出處：<a href="https://book.douban.com/subject/34810992/discussion/616414384/">豆瓣〈李常生：《蘇軾行蹤考》自序〉</a>。作者說明此書電子檔供研究者下載參考使用。圖上加圈之 16 處為本站年表所列居留之地，點圈查看年份與詞作；點圖空白處放大，再點還原。</figcaption></figure>' +
+      '<figcaption class="src">出處：李常生《蘇軾行蹤考》（電子書，2019）第一篇〈緒論〉頁 12，圖 01004「蘇軾一生概略行走路線及為官、居住參考圖」（圖題〈蘇軾一生行跡圖〉；李常生參考譚其驤《中國歷史地圖集》繪製，2018）。作者於<a href="https://book.douban.com/subject/34810992/discussion/616414384/">自序</a>說明，此書電子檔供研究者下載參考使用。圖上加圈之 16 處為本站年表所列居留之地，點圈查看年份與詞作；點圖空白處放大，再點還原。</figcaption></figure>' +
       '<div class="map-panel" id="mappanel">' + placeDetail(sel) + '</div>' + table +
       '<p class="small muted">居留年份由<a href="#/timeline">年表</a>計算；年表各條核查狀態見年表頁。圖中路線、地點以李常生原圖為準。</p>';
     const inner = document.getElementById('xjinner');
