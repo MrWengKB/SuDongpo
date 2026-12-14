@@ -256,7 +256,7 @@ th { color: var(--muted); font-weight: 400; }
 .vbar { display: flex; flex-direction: column; width: 2.4rem; height: 62vh; border-radius: 3px; overflow: visible; flex: 0 0 auto; }
 .vbar a { flex: 1 1 0; min-height: 0; display: block; position: relative; }
 .vbar a:hover { filter: brightness(.85); }
-.vbar a span { position: absolute; right: 100%; top: 50%; transform: translateY(-50%); margin-right: .3rem; font-size: .68rem; color: var(--muted); line-height: 1; }
+.vbar a span { position: absolute; right: 100%; white-space: nowrap; writing-mode: horizontal-tb; top: 50%; transform: translateY(-50%); margin-right: .3rem; font-size: .68rem; color: var(--muted); line-height: 1; }
 .vbar { margin-left: 2.2rem; }
 .vlegend { list-style: none; margin: 0; padding: 0; font-size: .88rem; }
 .vlegend li { margin: 0 0 .32rem; }
@@ -281,6 +281,8 @@ th { color: var(--muted); font-weight: 400; }
   .vbar a span { font-size: .6rem; }
   .lifecol .vlegend { font-size: .72rem; }
   .vlegend .yr { font-size: .66rem; }
+  .vlegend { min-width: 0; }
+  .vlegend li { white-space: normal; }
 }
 
 /* 意象 */
