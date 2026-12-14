@@ -244,3 +244,41 @@ th { color: var(--muted); font-weight: 400; }
 .sh-dl dt { font-weight: bold; margin-top: .4rem; }
 .sh-dl dd { margin: 0 0 0 1.5em; }
 .sh-links li { margin: .2rem 0; }
+
+/* 首頁：左像右行跡 */
+.home { display: flex; gap: 1.6rem; align-items: flex-start; }
+.home .portrait { flex: 0 0 auto; margin: 0; }
+.home .portrait img { display: block; height: 80vh; width: auto; max-width: 100%; }
+.home .portrait figcaption { max-width: 34vh; margin-top: .4rem; }
+.lifecol { flex: 1 1 auto; min-width: 0; }
+.lifecol h2 { margin-top: 0; }
+.vlife { display: flex; gap: 1rem; align-items: stretch; }
+.vbar { display: flex; flex-direction: column; width: 2.4rem; height: 62vh; border-radius: 3px; overflow: visible; flex: 0 0 auto; }
+.vbar a { flex: 1 1 0; min-height: 0; display: block; position: relative; }
+.vbar a:hover { filter: brightness(.85); }
+.vbar a span { position: absolute; right: 100%; top: 50%; transform: translateY(-50%); margin-right: .3rem; font-size: .68rem; color: var(--muted); line-height: 1; }
+.vbar { margin-left: 2.2rem; }
+.vlegend { list-style: none; margin: 0; padding: 0; font-size: .88rem; }
+.vlegend li { margin: 0 0 .32rem; }
+.vlegend i { display: inline-block; width: .8em; height: .8em; border-radius: 2px; margin-right: .4em; vertical-align: -.05em; }
+.vlegend .yr { color: var(--muted); font-size: .8rem; margin-left: .2em; }
+.home .epigraph { color: var(--muted); margin-top: 1rem; }
+.home-foot { margin-top: 1.4rem; text-align: center; }
+@media (max-width: 640px) {
+  .home { flex-direction: column; align-items: center; }
+  .home .portrait img { height: 60vh; }
+  .home .portrait figcaption { max-width: 26vh; }
+  .lifecol { width: 100%; }
+  .vbar { height: 70vh; }
+}
+@media (max-width: 640px) {
+  .vlegend { font-size: .8rem; }
+  .vlegend li { white-space: nowrap; margin-bottom: .5rem; }
+  .vlife { gap: .6rem; }
+}
+@media (max-width: 640px) {
+  .vbar { width: 1.4rem; margin-left: 1.9rem; }
+  .vbar a span { font-size: .6rem; }
+  .lifecol .vlegend { font-size: .72rem; }
+  .vlegend .yr { font-size: .66rem; }
+}

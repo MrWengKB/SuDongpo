@@ -55,28 +55,42 @@
       const line = epi.text.find((l) => l.indexOf('吟嘯且徐行') >= 0) || '';
       epigraph = '<p class="epigraph"><a href="#/ci/' + epi.id + '">' + esc(line) + '</a><br><span class="small">——' + esc(epi.title) + '</span></p>';
     }
-    const variantCount = DATA.ci.reduce((n, w) => n + (w.variants ? w.variants.length : 0), 0);
-    const bar = DATA.timeline.map((t) => {
+    // 每處地點第一次所在的年份
+    const first = {};
+    DATA.timeline.forEach((t) => t.place.forEach((p) => { if (!(p in first)) first[p] = t.year; }));
+    const order = Object.keys(first).sort((a, b) => first[a] - first[b] || 0);
+    const cells = DATA.timeline.map((t) => {
       const p = t.place[t.place.length - 1];
-      return '<a href="#/year/' + t.year + '" title="' + t.year + ' ' + esc(t.era) + ' · ' + esc(placeName(p)) + '" style="background:' + (PLACE_COLORS[p] || '#ccc') + '"></a>';
+      return '<a href="#/year/' + t.year + '" title="' + t.year + ' ' + esc(t.era) + ' · ' + esc(t.place.map(placeName).join('→')) + '" style="background:' + (PLACE_COLORS[p] || '#ccc') + '">' +
+        ((t.year % 10 === 0 && t.year < 1100 && t.year > 1040) || t.year === 1037 || t.year === 1101 ? '<span>' + t.year + '</span>' : '') + '</a>';
     }).join('');
-    const used = [];
-    DATA.timeline.forEach((t) => t.place.forEach((p) => { if (used.indexOf(p) < 0) used.push(p); }));
-    const legend = used.map((p) => '<span><i style="background:' + PLACE_COLORS[p] + '"></i>' + esc(placeName(p)) + '</span>').join('');
-
-    const tlCount = (st) => DATA.timeline.reduce((n, t) => n + t.events.filter((e) => e.status === st).length, 0);
+    const legend = order.map((p) => '<li><i style="background:' + (PLACE_COLORS[p] || '#ccc') + '"></i><a href="#/map/' + p + '">' + esc(placeName(p)) + '</a>' +
+      ' <a class="yr" href="#/year/' + first[p] + '">' + first[p] + '</a></li>').join('');
     app.innerHTML =
-      '' +
-      '<h2>一生行跡</h2><p class="muted small">每一格為一年，顏色表示該年所在之地。點擊進入該年。</p>' +
-      '<div class="lifebar">' + bar + '</div>' +
-      '<div class="legend">' + legend + '</div>' +
-      '<h2>建設進度</h2><ul class="small">' +
-      '<li><b>詞</b>（完成）：' + DATA.ci.length + ' 首。以朱祖謀《東坡樂府》（彊村叢書編年本）為底本 333 首，朱本未收者以維基文庫《東坡全集》補遺為底本 15 首、全宋詞 14 首（主人 2026-12-13 決定）；另據補遺新增 7 首。標點、分行據全宋詞逐字對齊移入；移不進者按同詞牌、同字數的詞補定 1 首，集句〈南鄉子〉1 首尚待補。全宋詞、Werneror/Poetry、補遺本與底本不同處列為「又作」校記 596 條（246 首）；朱本原校語照錄。' + DATA.ci.filter((w) => w.year).length + ' 首已繫年（朱本編年等）。</li>' +
-      '<li><b>詩</b>（已導入，待審）：2,824 首。以四庫本《東坡全集》為準（主人 2026-12-13 決定）：2,519 首已改以四庫本為底本，篇題亦從四庫本（全宋詩題不同者注明）；標點據全宋詩對齊；全宋詩、Werneror/Poetry 的不同文字列為校記 3,195 條（1,545 首），格式「某本又作……」。四庫本未見者依主人所定次序：見於《東坡全集》補遺的 159 首改以補遺為底本（另據補遺新增 1 首），其餘 146 首以《全宋詩》為底本（其中 89 條為只存題目首句的存目）。繫年 419 首（題目紀年、王宗稷《年譜》、底本編次），另 1,766 首據編次得年份區間。</li>' +
-      '<li><b>文</b>（已導入，待審）：2,583 篇，據《東坡全集》四庫本；217 篇篇題為推定，待審；繫年 285 篇（篇首、篇末紀年及王譜）。另據維基文庫《東坡全集》補遺新增 1023 篇（四庫本未收，主要是尺牘、題跋；照錄原頁標點），其中 171 篇已繫年（紀年或地名推定，各注依據）。標點：據維基文庫《東坡全集》有標點本（與四庫本同卷次）及志林等單篇，2,416 篇已逐字對齊加標點，可切換回四庫原式；該本及《東坡志林》文字與四庫本不同處列為校記 6,220 條（1,595 篇），正文從四庫本。</li>' +
-      '<li><b>年表</b>（核查中）：已與《宋史》本傳、維基百科、朱本詞序、王宗稷《東坡先生年譜》及兩種網友年譜逐條核查——已核 ' + tlCount('已核') + '、有出入 ' + tlCount('有出入') + '、未見 ' + tlCount('未見於所據史料') + '；各年頁面附王譜原文與史料摘句。其餘待依孔凡禮《蘇軾年譜》核定。</li>' +
-      '<li><b>書畫</b>（第一版，目錄）：<a href="#/shuhua">書畫目錄</a>列存世墨跡、傳世畫作、刻帖碑刻及《式古堂書畫彙考》著錄篇題，各條注明館藏資料或文章出處；有紀年者連到年表。</li>' +
-      '<li><b>行跡與人物</b>（第一版）：<a href="#/map">行跡地圖</a>按年表標出 ' + DATA.places.length + ' 處地點；<a href="#/people">人物頁</a> ' + DATA.people.length + ' 人，簡介引維基百科，並列出年表、王譜、詞題序中的出處。</li></ul>';
+      '<div class="home">' +
+      '<figure class="portrait"><img src="img/su-shi-zhao-mengfu.jpg" width="750" height="1766" alt="趙孟頫繪蘇軾像">' +
+      '<figcaption class="src">元·趙孟頫繪蘇軾像（〈赤壁二賦〉冊前）。圖：<a href="https://commons.wikimedia.org/wiki/File:Su_shi.jpg">Wikimedia Commons</a>，公有領域。</figcaption></figure>' +
+      '<section class="lifecol"><h2>一生行跡</h2><p class="muted small">每格一年（1037–1101），顏色為該年所在之地；地名按初到之年排列。點擊進入該年。</p>' +
+      '<div class="vlife"><div class="vbar">' + cells + '</div><ol class="vlegend">' + legend + '</ol></div>' +
+      epigraph + '</section></div>' +
+      '<p class="home-foot small"><a href="#/progress">建設進度</a> · <a href="#/about">凡例</a></p>';
+  }
+
+  /* ---------- 建設進度 ---------- */
+  function renderProgress() {
+    setTitle('建設進度'); setNav('');
+    const n = (k, f) => (DATA[k] || []).filter(f).length;
+    const tlCount = (st) => DATA.timeline.reduce((m, t) => m + t.events.filter((e) => e.status === st).length, 0);
+    const fmt = (x) => x.toLocaleString('en-US');
+    app.innerHTML = '<h1>建設進度</h1><ul>' +
+      '<li><b>詞</b>：' + DATA.ci.length + ' 首。底本次序為朱祖謀《東坡樂府》→ 四庫本《東坡全集》→ 維基文庫《東坡全集》補遺 →《全宋詞》→《全宋詩》（主人 2026-12-13 定）：朱本 333 首，補遺 23 首，《全宋詞》14 首；標點據《全宋詞》對齊移入，缺者據同詞牌同字數之詞補。繫年 ' + n('ci', (w) => w.year) + ' 首（朱本編年、案語）。</li>' +
+      '<li><b>詩</b>：' + fmt(DATA.shi ? DATA.shi.length : 2825) + ' 首。四庫本《東坡全集》2,519 首，補遺 160 首，《全宋詩》146 首（其中 89 條為只存題目首句的存目）；篇題從四庫本，《全宋詩》題不同者注明。繫年 419 首。</li>' +
+      '<li><b>文</b>：3,606 篇。四庫本《東坡全集》2,583 篇，補遺 1,023 篇；2,415 篇據有標點本加標點。繫年 465 篇（篇首篇末紀年、地名、王譜）。</li>' +
+      '<li><b>校記</b>：詞 596 條、詩 3,309 條、文 6,168 條，一律作「《某集》又作……」，同字異體不出校。</li>' +
+      '<li><b>年表</b>：1037–1101 逐年，事件 ' + DATA.timeline.reduce((m, t) => m + t.events.length, 0) + ' 條，已核 ' + tlCount('已核') + '、有出入 ' + tlCount('有出入') + '。依據《宋史》本傳與本紀、《續資治通鑑長編》、王宗稷《東坡先生年譜》及蘇軾表狀詩文的紀年與署銜；二手資料只作參照。</li>' +
+      '<li><b>書畫</b>：<a href="#/shuhua">書畫目錄</a>列存世墨跡、傳世畫作、刻帖碑刻及《式古堂書畫彙考》著錄篇題，各條注明出處；有紀年者連到年表。</li>' +
+      '<li><b>行跡與人物</b>：<a href="#/map">行跡地圖</a> ' + DATA.places.length + ' 處地點；<a href="#/people">人物</a> ' + DATA.people.length + ' 人，簡介引維基百科（繁體版）。</li>' +
+      '<li><b>待做</b>：意象與主題；依孔凡禮《蘇軾年譜》等補繫未繫年作品。</li></ul>';
   }
 
   /* ---------- 詞作列表 ---------- */
@@ -563,6 +577,7 @@
       '<li>文、奏議、書信、題跋等：<a href="https://zh.wikisource.org/wiki/%E6%9D%B1%E5%9D%A1%E5%85%A8%E9%9B%86_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)">維基文庫《東坡全集》四庫全書本</a>卷三十三至一百十五，照錄原文；標點據維基文庫<a href="https://zh.wikisource.org/wiki/%E6%9D%B1%E5%9D%A1%E5%85%A8%E9%9B%86">《東坡全集》有標點本</a>逐字對齊移入，正文用字不改；未有原標記的篇題由程式推斷，標「篇題待審」。</li>' +
       '<li>年表史料摘句：《宋史》卷三百三十八〈蘇軾傳〉及卷十二至十四本紀（維基文庫點校本）、維基百科（繁體版）〈蘇軾〉（CC BY-SA 4.0），只摘原句，逐條附出處。維基百科繁體版是維基百科自身的繁簡轉換系統所呈現的臺灣正體文字（轉換表由編者維護），非本站轉換；未能取得繁體版的段落，仍以 OpenCC 轉換並標明。</li>' +
       '<li>年表亦據蘇軾奏議、表狀、書簡中的紀年與署銜（四庫本《東坡全集》）及李燾《續資治通鑑長編》（四庫全書本，維基文庫）核定月份；AI 問答所提線索只作查找方向，均以原典覆核後採用，並引原典為據。</li>' +
+      '<li>首頁畫像：元趙孟頫繪蘇軾像（〈赤壁二賦〉冊前），圖源 <a href="https://commons.wikimedia.org/wiki/File:Su_shi.jpg">Wikimedia Commons</a>，公有領域。</li>' +
       '<li>行跡與人物：底圖 <a href="https://www.naturalearthdata.com/">Natural Earth</a> 1:50m（公有領域）；今地座標、人物簡介取維基百科（繁體版）各條目（CC BY-SA 4.0）；居留年份、人物出處由本站年表、王宗稷《年譜》、詞題序機械計算與檢索。</li>' +
       '<li>年表核查：宋王宗稷《東坡先生年譜》（《東坡全集》四庫全書本卷首，維基文庫；各年頁面附原文），各條多引蘇軾自序、蘇轍〈墓誌〉為據；與維基百科不合處列為另說。</li>' +
       '<li>年表核查參考：豆瓣小組帖<a href="https://www.douban.com/group/topic/1101122/">〈苏轼年谱〉</a>（網友整理，2006；同文亦見 <a href="https://www.wcai.net/poetry/sudongpo/nianpu2.htm">wcai.net〈苏轼年谱〉</a>）。此本以宋王宗稷《東坡先生年譜》為綱，屬二手資料，僅用其所引蘇軾自序、蘇轍〈墓誌銘〉、王宗稷《年譜》等原始材料核對年月，不錄其文字。</li>' +
@@ -659,6 +674,7 @@
     else if (parts[0] === 'people') renderPeople();
     else if (parts[0] === 'variants') { location.hash = '#/about'; }
     else if (parts[0] === 'about') renderAbout();
+    else if (parts[0] === 'progress') renderProgress();
     else renderNotFound();
     if (typeof gtag === 'function') gtag('event', 'page_view', { page_path: '/' + path });
   }
