@@ -89,6 +89,7 @@
       '<li><b>文</b>：3,606 篇。四庫本《東坡全集》2,583 篇，補遺 1,023 篇；2,415 篇據有標點本加標點。繫年 465 篇（篇首篇末紀年、地名、王譜）。</li>' +
       '<li><b>校記</b>：詞 596 條、詩 3,309 條、文 6,168 條，一律作「《某集》又作……」，同字異體不出校。</li>' +
       '<li><b>年表</b>：1037–1101 逐年，事件 ' + DATA.timeline.reduce((m, t) => m + t.events.length, 0) + ' 條，已核 ' + tlCount('已核') + '、有出入 ' + tlCount('有出入') + '。依據《宋史》本傳與本紀、《續資治通鑑長編》、王宗稷《東坡先生年譜》及蘇軾表狀詩文的紀年與署銜；二手資料只作參照。</li>' +
+      '<li><b>時人</b>（2026-12-14）：<a href="#/shiren">時人紀念、評價蘇軾之文</a>，蘇轍墓誌銘與祭文、門人祭文像贊、歐陽修等書信、黃庭堅等題跋，全文自維基文庫四庫全書本截取；另有短評一頁。</li>' +
       '<li><b>書畫</b>：<a href="#/shuhua">書畫目錄</a>列存世墨跡、傳世畫作、刻帖碑刻及《式古堂書畫彙考》著錄篇題，各條注明出處；有紀年者連到年表。</li>' +
       '<li><b>行跡與人物</b>：<a href="#/map">行跡地圖</a> ' + DATA.places.length + ' 處地點；<a href="#/people">人物</a> ' + DATA.people.length + ' 人，簡介引維基百科（繁體版）。</li>' +
       '<li><b>待做</b>：意象與主題；依孔凡禮《蘇軾年譜》等補繫未繫年作品。</li></ul>';
@@ -497,6 +498,13 @@
         (w.status ? '<span class="tag warn">' + esc(w.status) + '</span>' : '') +
         ' <span class="src">' + esc([w.date, w.year_basis].filter(Boolean).join('；')) + '</span></li>').join('') + '</ul></div>';
     }
+    if (DATA.shiren) {
+      const sr = DATA.shiren.pieces.filter((p) => p.years.some((x) => x.year === y));
+      const rm = DATA.shiren.remarks.filter((r) => r.year === y);
+      if (sr.length || rm.length) html += '<div class="refs year-works"><b>時人文字（' + (sr.length + rm.length) + '）</b><ul>' +
+        sr.map((p) => '<li><a href="#/shiren/' + p.id + '">' + esc(p.author) + '〈' + esc(p.title) + '〉</a> <span class="src">' + (p.date && p.date.year === y ? '作於此年' : '篇中紀年') + '</span></li>').join('') +
+        rm.map((r) => '<li><a href="#/shiren" >' + esc(r.who) + '</a> <span class="src">' + esc(r.what) + '（' + esc(r.src.name) + '）</span></li>').join('') + '</ul></div>';
+    }
     return html;
   }
 
@@ -534,7 +542,7 @@
     const t = DATA.yearMap[y];
     if (!t) return renderNotFound();
     app.innerHTML = '<p class="loading">載入中……</p>';
-    await Promise.all([need('shi'), need('wen'), needShuhua()]);
+    await Promise.all([need('shi'), need('wen'), needShuhua(), needShiren()]);
     setTitle(y + ' ' + t.era); setNav('timeline');
     const prev = DATA.yearMap[y - 1], next = DATA.yearMap[y + 1];
     app.innerHTML = '<h1>' + y + ' · ' + esc(t.era) + '</h1>' +
@@ -734,6 +742,92 @@
     }));
   }
 
+  /* ---------- 時人（時人紀念、評價蘇軾之文；數據由 scripts/build_shiren.py 自維基文庫四庫全書本截取） ---------- */
+  async function needShiren() {
+    if (!DATA.shiren) DATA.shiren = await fetch('data/shiren.json').then((r) => r.json());
+    return DATA.shiren;
+  }
+  function srYear(y, inTl) {
+    return inTl ? '<a class="tag" href="#/year/' + y + '">' + y + '</a>' : '<span class="tag">' + y + '</span>';
+  }
+  function srAuthor(a) {
+    const info = DATA.shiren.authors[a];
+    return esc(a) + (info ? ' <span class="muted small">' + esc(info.years) + '，' + esc(info.rel) + '</span>' : '');
+  }
+
+  async function renderShiren() {
+    setTitle('時人'); setNav('shiren');
+    app.innerHTML = '<p class="loading">載入中……</p>';
+    const D = await needShiren();
+    const n = D.pieces.length;
+    let h = '<h1>時人</h1><p>蘇軾同時人紀念、評價他的文字：墓誌、祭文、挽詞、像贊、書信，以及論他書畫詩詞的題跋。「時人」指與蘇軾同時、與他有交往的人，如蘇轍、歐陽修和蘇門諸人；後世之作（宋孝宗的贊與贈官制、《宋史》本傳等）不收。</p>' +
+      '<p class="muted small">全文由腳本自維基文庫所收四庫全書本截取，照錄底本字形，不改字、不補字。四庫本原無標點：維基文庫另有有標點本的（蘇轍〈亡兄子瞻端明墓誌銘〉〈子瞻和陶淵明詩集引〉），按字對齊移入標點，兩本異文出校記；其餘照錄無標點原文，本站不自行斷句。篇中紀年換算為公元，在年表範圍內者連到年表。蘇軾與他們的唱和詩、往來書信數以百計，屬往來而非紀念評價，不收。</p>' +
+      '<ul class="zt-toc small">' + D.groups.map((g) => '<li><a href="#/shiren" data-go="' + g.id + '">' + esc(g.title) + '</a></li>').join('') +
+      '<li><a href="#/shiren" data-go="remarks">短評</a></li></ul>';
+    D.groups.forEach((g) => {
+      const ps = D.pieces.filter((p) => p.group === g.id);
+      h += '<section class="zt" id="sr-' + g.id + '"><h2>' + esc(g.title) + '（' + ps.length + '）</h2><ul class="sr-list">' + ps.map((p) =>
+        '<li><a href="#/shiren/' + p.id + '">〈' + esc(p.title) + '〉</a> <span class="muted small">' + esc(p.author) + ' · ' + esc(p.genre) + ' · ' + p.text.join('').length + ' 字</span>' +
+        (p.text_punct ? '<span class="tag">有標點</span>' : '') +
+        p.years.map((y) => ' ' + srYear(y.year, y.in_timeline)).join('') + '</li>').join('') + '</ul></section>';
+    });
+    h += '<section class="zt" id="sr-remarks"><h2>短評</h2><p class="muted small">原文已佚或只見於史傳的時人言行，照錄所據之書，引文由腳本自原頁截取。《宋史》為元人所修，屬後世記載。</p><ul class="zt-q">' +
+      D.remarks.map((r) => '<li><p class="small"><b>' + srAuthor(r.who) + '</b>　' + esc(r.what) + (r.year ? ' ' + srYear(r.year, r.in_timeline) : '') + '</p>' +
+        '<blockquote>' + esc(r.text) + '</blockquote><div class="src">——<a href="' + esc(r.src.url) + '">' + esc(r.src.name) + '</a></div></li>').join('') + '</ul></section>';
+    h += '<p class="src">共 ' + n + ' 篇、短評 ' + D.remarks.length + ' 條。生成腳本：scripts/build_shiren.py（' + esc(D.generated) + '）。</p>';
+    app.innerHTML = h;
+    app.querySelectorAll('[data-go]').forEach((a) => a.addEventListener('click', (e) => {
+      e.preventDefault();
+      document.getElementById('sr-' + a.dataset.go).scrollIntoView({ behavior: 'smooth' });
+    }));
+  }
+
+  async function renderShirenItem(id) {
+    app.innerHTML = '<p class="loading">載入中……</p>';
+    const D = await needShiren();
+    const i = D.pieces.findIndex((p) => p.id === id);
+    if (i < 0) return renderNotFound();
+    const p = D.pieces[i], prev = D.pieces[i - 1], next = D.pieces[i + 1];
+    const g = D.groups.find((x) => x.id === p.group);
+    setTitle(p.title + ' · ' + p.author); setNav('shiren');
+    const para = (ls) => ls.map((l) => '<p>' + esc(l) + '</p>').join('');
+    let body;
+    if (p.text_punct) {
+      body = '<div class="view-toggle small"><a href="#" data-v="p" class="on">標點本</a> · <a href="#" data-v="o">四庫原式（無標點）</a></div>' +
+        '<div class="text prose-text" data-view="p">' + para(p.text_punct) + '</div>' +
+        '<div class="text prose-text" data-view="o" hidden>' + para(p.text) + '</div>' +
+        '<p class="small muted">標點據<a href="' + esc(p.punct.url) + '">' + esc(p.punct.source) + '</a>逐字對齊移入（兩本相合 ' + Math.round(p.punct.ratio * 100) + '%）；正文用字照四庫本。</p>';
+    } else {
+      body = '<div class="text prose-text">' + para(p.text) + '</div><p class="small muted"><span class="tag warn">無標點</span> 維基文庫未見此篇的有標點本，照四庫本原式不加標點。</p>';
+    }
+    let jj = '';
+    if (p.jiaoji.length) {
+      jj = '<h2 class="small">校記</h2><ol class="jiaoji">' + p.jiaoji.map((j) => '<li>' + esc(j.context) + '：' + esc(j.src.replace(/（.*）$/, '')) +
+        (j.other ? '作「' + esc(j.other) + '」' : '無「' + esc(j.base) + '」') + (j.base ? '' : '（底本無此字）') + '。</li>').join('') +
+        '</ol><p class="src">以四庫本為底本；〔〕內為底本文字，他本異文列出備考（同字異體不出校）。</p>';
+    }
+    const yrs = p.years.length ? p.years.map((y) => srYear(y.year, y.in_timeline)).join(' ') + ' <span class="muted small">（篇中紀年；1101 年以後不在年表範圍）</span>' : '<span class="muted">篇中無紀年</span>';
+    app.innerHTML = '<p class="small muted"><a href="#/shiren">← 時人</a> · ' + esc(g.title) + '</p>' +
+      '<article class="poem"><h1>' + esc(p.title) + '</h1>' +
+      '<p class="muted">' + srAuthor(p.author) + '</p>' +
+      (p.subtitle ? '<p class="preface">' + esc(p.subtitle) + '</p>' : '') +
+      body + jj + '</article>' +
+      '<section class="meta"><dl><dt>作者</dt><dd>' + esc(p.author) + '</dd><dt>文體</dt><dd>' + esc(p.genre) + '</dd>' +
+      '<dt>出處</dt><dd><a href="' + esc(p.source.url) + '">' + esc(p.author) + esc(p.source.book) + esc(p.source.vol) + '</a>（' + esc(p.source.edition) + '）</dd>' +
+      (p.date ? '<dt>寫作</dt><dd>' + srYear(p.date.year, p.date.in_timeline) + ' <span class="src">據' + esc(p.date.basis) + '</span></dd>' : '') +
+      '<dt>年份</dt><dd>' + yrs + '</dd>' +
+      (p.note ? '<dt>說明</dt><dd class="small">' + esc(p.note) + '</dd>' : '') +
+      (p.links.length ? '<dt>相關</dt><dd>' + p.links.map((l) => '<a href="' + l[0] + '">' + esc(l[1]) + '</a>').join('、') + '</dd>' : '') +
+      '<dt>字形</dt><dd class="muted">照錄四庫本字形；四庫本缺字以□標示</dd></dl></section>' +
+      '<nav class="pager"><span>' + (prev ? '<a href="#/shiren/' + prev.id + '">← ' + esc(prev.title) + '</a>' : '') + '</span>' +
+      '<span><a href="#/shiren">全部</a></span><span>' + (next ? '<a href="#/shiren/' + next.id + '">' + esc(next.title) + ' →</a>' : '') + '</span></nav>';
+    app.querySelectorAll('.view-toggle a').forEach((a) => a.addEventListener('click', (e) => {
+      e.preventDefault();
+      app.querySelectorAll('.view-toggle a').forEach((b) => b.classList.toggle('on', b === a));
+      app.querySelectorAll('[data-view]').forEach((d) => { d.hidden = d.dataset.view !== a.dataset.v; });
+    }));
+  }
+
   function renderNotFound() {
     setTitle('找不到頁面'); setNav('');
     app.innerHTML = '<h1>找不到頁面</h1><p><a href="#/">回首頁</a></p>';
@@ -822,6 +916,8 @@
     else if (parts[0] === 'yixiang' && parts[1]) renderYixiangItem(decodeURIComponent(parts[1]));
     else if (parts[0] === 'yixiang') renderYixiang();
     else if (parts[0] === 'zhuti') renderZhuti();
+    else if (parts[0] === 'shiren' && parts[1]) renderShirenItem(parts[1]);
+    else if (parts[0] === 'shiren') renderShiren();
     else renderNotFound();
     if (typeof gtag === 'function') gtag('event', 'page_view', { page_path: '/' + path });
   }

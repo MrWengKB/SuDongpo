@@ -310,3 +310,8 @@ h1, h2, .wt, .yx-list li, .yx-excl li, .zt-q blockquote, .preface, .title-attach
 .title-attached { margin: .4rem 0 1rem; color: var(--muted); }
 #app { overflow-wrap: anywhere; }
 .meta dd, .sh-dl dd { min-width: 0; }
+
+/* 時人 */
+.sr-list { list-style: none; padding: 0; }
+.sr-list li { padding: .3rem 0; border-bottom: 1px dotted #ddd; overflow-wrap: anywhere; }
+.sr-list .tag { margin-left: .3rem; }
