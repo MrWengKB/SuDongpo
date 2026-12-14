@@ -604,6 +604,18 @@
     if (typeof gtag === 'function') gtag('event', 'page_view', { page_path: '/' + path });
   }
 
+  /* 外部連結一律另開新分頁（主人 2026-12-14：館藏等外站開啟很慢，不應離開本站） */
+  function externalLinks(root) {
+    (root || document).querySelectorAll('a[href]').forEach((a) => {
+      if (a.host && a.host !== location.host && /^https?:$/.test(a.protocol)) {
+        a.target = '_blank';
+        a.rel = 'noopener noreferrer';
+      }
+    });
+  }
+  externalLinks(document);
+  new MutationObserver(() => externalLinks(app)).observe(app, { childList: true, subtree: true });
+
   load().then(() => {
     window.addEventListener('hashchange', route);
     route();
