@@ -317,3 +317,12 @@ h1, h2, .wt, .yx-list li, .yx-excl li, .zt-q blockquote, .preface, .title-attach
 .sr-list { list-style: none; padding: 0; }
 .sr-list li { padding: .3rem 0; border-bottom: 1px dotted #ddd; overflow-wrap: anywhere; }
 .sr-list .tag { margin-left: .3rem; }
+
+/* 一生行跡圖 */
+.xingji { margin: 1rem 0; }
+.xingji-box { overflow: auto; max-width: 100%; border: 1px solid var(--line); background: #fff; }
+.xingji-box img { display: block; width: 100%; max-width: 760px; height: auto; margin: 0 auto; cursor: zoom-in; }
+.xingji-box img.zoomed { width: 200%; max-width: none; cursor: zoom-out; }
+.xingji-list { list-style: none; padding: 0; columns: 2 18rem; }
+.xingji-list li { margin: 0 0 .4rem; break-inside: avoid; }
+.xingji-list i { display: inline-block; width: .8em; height: .8em; border-radius: 2px; margin-right: .4em; vertical-align: -.05em; }

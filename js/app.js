@@ -70,13 +70,37 @@
       '<div class="home">' +
       '<figure class="portrait"><img src="img/su-shi-zhao-mengfu.jpg" width="750" height="1766" alt="趙孟頫繪蘇軾像">' +
       '<figcaption class="src">元·趙孟頫繪蘇軾像（〈赤壁二賦〉冊前）。圖：<a href="https://commons.wikimedia.org/wiki/File:Su_shi.jpg">Wikimedia Commons</a>，公有領域。</figcaption></figure>' +
-      '<section class="lifecol"><h2>一生行跡</h2><p class="muted small">每格一年（1037–1101），顏色為該年所在之地；地名按初到之年排列。點擊進入該年。</p>' +
+      '<section class="lifecol"><h2>一生行跡 <a class="small" href="#/xingji">行跡圖</a></h2><p class="muted small">每格一年（1037–1101），顏色為該年所在之地；地名按初到之年排列。點擊進入該年。</p>' +
       '<div class="vlife"><div class="vbar">' + cells + '</div><ol class="vlegend">' + legend + '</ol></div>' +
       epigraph + '</section></div>' +
       '<p class="home-foot small"><a href="#/progress">建設進度</a> · <a href="#/about">凡例</a></p>';
   }
 
   /* ---------- 建設進度 ---------- */
+  /* ---------- 一生行跡圖（李常生製作） ---------- */
+  function renderXingji() {
+    const first = {}, yrs = {};
+    DATA.timeline.forEach((t) => t.place.forEach((p) => {
+      if (!(p in first)) first[p] = t.year;
+      (yrs[p] = yrs[p] || []).push(t.year);
+    }));
+    const order = Object.keys(first).sort((a, b) => first[a] - first[b]);
+    // 連續年份合併為「1071–1074」
+    const spans = (ys) => {
+      const out = [];
+      ys.forEach((y) => { const l = out[out.length - 1]; if (l && y === l[1] + 1) l[1] = y; else out.push([y, y]); });
+      return out.map(([a, b]) => '<a href="#/year/' + a + '">' + a + '</a>' + (b > a ? '–<a href="#/year/' + b + '">' + b + '</a>' : '')).join('、');
+    };
+    document.title = '一生行跡圖 · 吟嘯且徐行';
+    app.innerHTML = '<article><h1>蘇軾一生行跡圖</h1>' +
+      '<figure class="xingji"><div class="xingji-box"><img id="xjimg" src="img/su-shi-xingji-li-changsheng.png" width="502" height="585" alt="蘇軾一生行跡圖（李常生製作）"></div>' +
+      '<figcaption class="src">李常生製作，見《蘇軾行蹤考》（電子書，2019）；出處：<a href="https://book.douban.com/subject/34810992/discussion/616414384/">豆瓣〈李常生：《蘇軾行蹤考》自序〉</a>。作者說明此書電子檔供研究者下載參考使用。點圖放大，再點還原。</figcaption></figure>' +
+      '<h2>所到之地（按初到之年）</h2><ol class="xingji-list">' + order.map((p) => '<li><i style="background:' + (PLACE_COLORS[p] || '#ccc') + '"></i><a href="#/map/' + p + '">' + esc(placeName(p)) + '</a>：' + spans(yrs[p]) + '</li>').join('') + '</ol>' +
+      '<p class="small muted">地名與年份據本站<a href="#/timeline">年表</a>（每年列所在之地）；圖中路線、地點以李常生原圖為準。</p></article>';
+    const img = document.getElementById('xjimg');
+    img.addEventListener('click', () => img.classList.toggle('zoomed'));
+  }
+
   function renderProgress() {
     setTitle('建設進度'); setNav('');
     const n = (k, f) => (DATA[k] || []).filter(f).length;
@@ -594,6 +618,7 @@
       '<li>年表核查：宋王宗稷《東坡先生年譜》（《東坡全集》四庫全書本卷首，維基文庫；各年頁面附原文），各條多引蘇軾自序、蘇轍〈墓誌〉為據；與維基百科不合處列為另說。</li>' +
       '<li>年表核查參考：豆瓣小組帖<a href="https://www.douban.com/group/topic/1101122/">〈苏轼年谱〉</a>（網友整理，2006；同文亦見 <a href="https://www.wcai.net/poetry/sudongpo/nianpu2.htm">wcai.net〈苏轼年谱〉</a>）。此本以宋王宗稷《東坡先生年譜》為綱，屬二手資料，僅用其所引蘇軾自序、蘇轍〈墓誌銘〉、王宗稷《年譜》等原始材料核對年月，不錄其文字。</li>' +
       '<li>年表核查參考：伏牛山文化圈研究中心<a href="https://fns.pdsu.edu.cn/info/1062/1655.htm">〈苏轼年谱简编〉</a>（佚名，2010）。二手資料，僅用以核對年月。與維基百科不合處依維基，並注明「某某定為某年」，舊說列為另說。</li>' +
+      '<li>一生行跡圖：李常生製作，見其《蘇軾行蹤考》（2019）。作者於自序說明，此書不另出版，電子檔寄送需要者或掛在各網站上，「任由需要研究者下載並參考使用」（見<a href="https://book.douban.com/subject/34810992/discussion/616414384/">豆瓣所載自序</a>）。本站照原圖轉載，未加改動，並注明作者。</li>' +
       '<li>年表核查參考：蘇東坡網<a href="https://www.sudongpo.org/nian-biao/">〈苏轼生卒年表〉</a>（YU 撰，2019；據李一冰《蘇東坡新傳》附錄等整理）。二手資料，只作線索：其所記而本站未收者，須在王宗稷《年譜》、蘇軾詩文、《宋史》中找到原文才補入；與原典不合者列為另說，不取。</li>' +
       '<li>年表核查參考：《東坡詩詞月意象研究》附錄一〈蘇軾生平與詩詞月意象作品對照表〉（國立政治大學學位論文，2004）。二手資料，所記月日與原典不合者列為另說，不取。</li>' +
       '<li>書畫目錄：國立故宮博物院「典藏資料檢索」、故宮博物院（北京）藏品資料、各館網頁與報導、張家偉與曹建〈蘇軾書法的公私收藏〉（《中國書畫》2021 年第 8 期）、卞永譽《式古堂書畫彙考》（四庫全書本，維基文庫）；各條所據見<a href="#/shuhua">書畫頁</a>。</li>' +
@@ -917,6 +942,7 @@
     else if (parts[0] === 'variants') { location.hash = '#/about'; }
     else if (parts[0] === 'about') renderAbout();
     else if (parts[0] === 'progress') renderProgress();
+    else if (parts[0] === 'xingji') renderXingji();
     else if (parts[0] === 'yixiang' && parts[1]) renderYixiangItem(decodeURIComponent(parts[1]));
     else if (parts[0] === 'yixiang') renderYixiang();
     else if (parts[0] === 'zhuti') renderZhuti();
