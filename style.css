@@ -282,3 +282,23 @@ th { color: var(--muted); font-weight: 400; }
   .lifecol .vlegend { font-size: .72rem; }
   .vlegend .yr { font-size: .66rem; }
 }
+
+/* 意象 */
+.yx-grid { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(4.6rem, 1fr)); gap: .5rem; }
+.yx-grid a { display: flex; flex-direction: column; align-items: center; padding: .5rem .2rem; border: 1px solid var(--line); border-radius: 3px; background: #fbfdf9; }
+.yx-grid b { font-size: 1.35rem; font-weight: 600; }
+.yx-grid span { font-size: .75rem; color: var(--muted); }
+.yx-stats { padding-left: 1.2rem; }
+.yx-list { padding-left: 2.4rem; }
+.yx-list li { margin: .25rem 0; }
+.yx-src { color: var(--muted); font-size: .85rem; white-space: nowrap; }
+.yx-list mark, .yx-excl mark { background: #e9dfb8; color: inherit; padding: 0 .05em; }
+.yx-excl { margin-top: 2rem; }
+
+/* 主題 */
+.zt-toc { display: flex; flex-wrap: wrap; gap: .3rem 1.2rem; list-style: none; padding: 0; }
+.zt { margin-top: 2rem; }
+.zt-q { list-style: none; padding: 0; }
+.zt-q li { margin: 0 0 1.1rem; }
+.zt-q blockquote { margin: 0; padding: .1rem 0 .1rem .9rem; border-left: 3px solid var(--line); }
+.zt-q .src { margin-left: .9rem; }

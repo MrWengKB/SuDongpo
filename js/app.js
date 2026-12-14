@@ -83,6 +83,7 @@
     const tlCount = (st) => DATA.timeline.reduce((m, t) => m + t.events.filter((e) => e.status === st).length, 0);
     const fmt = (x) => x.toLocaleString('en-US');
     app.innerHTML = '<h1>建設進度</h1><ul>' +
+      '<li><b>意象與主題</b>（2026-12-14）：<a href="#/yixiang">意象</a> 53 個，按統計標準選出，每個列出詩、詞、賦中的全部用例；<a href="#/zhuti">主題</a> 10 個，只彙集古人評論與蘇軾自述的原文，逐字核對，現代學者的論述待補。</li>' +
       '<li><b>詞</b>：' + DATA.ci.length + ' 首。底本次序為朱祖謀《東坡樂府》→ 四庫本《東坡全集》→ 維基文庫《東坡全集》補遺 →《全宋詞》→《全宋詩》（主人 2026-12-13 定）：朱本 333 首，補遺 23 首，《全宋詞》14 首；標點據《全宋詞》對齊移入，缺者據同詞牌同字數之詞補。繫年 ' + n('ci', (w) => w.year) + ' 首（朱本編年、案語）。</li>' +
       '<li><b>詩</b>：' + fmt(DATA.shi ? DATA.shi.length : 2825) + ' 首。四庫本《東坡全集》2,519 首，補遺 160 首，《全宋詩》146 首（其中 89 條為只存題目首句的存目）；篇題從四庫本，《全宋詩》題不同者注明。繫年 419 首。</li>' +
       '<li><b>文</b>：3,606 篇。四庫本《東坡全集》2,583 篇，補遺 1,023 篇；2,415 篇據有標點本加標點。繫年 465 篇（篇首篇末紀年、地名、王譜）。</li>' +
@@ -590,6 +591,146 @@
       '</div>';
   }
 
+  /* ---------- 意象（主人 2026-12-14 定方法；數據由 scripts/build_yixiang.py 生成） ---------- */
+  const YX_GROUPS = {
+    '甲': ['常見意象', '詩詞合計出現 150 次以上。'],
+    '乙': ['特色意象', '出現 30 次以上，且比同代詩人明顯多用（對《全宋詩》或《全宋詞》的對數似然比 G² ≥ 15.13，p < 0.0001）。'],
+    '丙': ['專名', '地名、人名，出現 20 次以上，且明顯多用（G² ≥ 10.83，p < 0.001）。'],
+    '丁': ['編者所選', '不合以上標準，由編者選入。']
+  };
+  const YX_KIND = { ci: '詞', shi: '詩', fu: '賦' };
+  const YX_PATH = { ci: 'ci', shi: 'shi', fu: 'wen' };
+
+  async function needYixiang() {
+    if (!DATA.yixiang) DATA.yixiang = await fetch('data/yixiang.json').then((r) => r.json());
+  }
+
+  function yxRatio(s) {
+    const r = s.qss[2] ? s.qss[1] / s.qss[2] : 0;
+    return '每萬字 ' + s.qss[1].toFixed(1) + ' 次，《全宋詩》其他詩人 ' + s.qss[2].toFixed(1) + ' 次' + (r ? '（' + r.toFixed(2) + ' 倍）' : '');
+  }
+
+  async function renderYixiang() {
+    setTitle('意象'); setNav('yixiang');
+    app.innerHTML = '<p class="loading">載入中……</p>';
+    await needYixiang();
+    const d = DATA.yixiang;
+    let h = '<h1>意象</h1><p>本頁的意象清單由統計決定，不憑印象挑選：數出蘇軾詩詞中每個名物出現的次數，再與同時代詩人比較。每個意象一頁，列出詩、詞、賦中的全部用例，連到原作。</p>';
+    Object.keys(YX_GROUPS).forEach((g) => {
+      const items = d.items.filter((s) => s.group === g);
+      h += '<h2>' + g + '、' + YX_GROUPS[g][0] + '（' + items.length + '）</h2><p class="muted small">' + YX_GROUPS[g][1] + (g === '甲' ? '帶 * 者同時合乎特色意象的標準。' : '') + '</p>' +
+        '<ul class="yx-grid">' + items.map((s) => '<li><a href="#/yixiang/' + encodeURIComponent(s.term) + '"><b>' + esc(s.term) + '</b>' + (g === '甲' && s.distinct ? '*' : '') +
+          '<span>' + s.total + '</span></a></li>').join('') + '</ul>';
+    });
+    h += '<h2>選取方法</h2><ol class="small prose">' +
+      '<li><b>語料</b>：本站詩 ' + d.corpus.shi.toLocaleString('en-US') + ' 首、詞 ' + d.corpus.ci + ' 首的正文（不計篇題、小序、自注）。賦 ' + d.corpus.fu + ' 篇只列用例，不計入選取，因為比較的基線是詩詞。其餘文章（尺牘、奏議等）不收，例如「月」在文中多是紀日。</li>' +
+      '<li><b>比較基線</b>：<a href="https://github.com/chinese-poetry/chinese-poetry">chinese-poetry</a> 數據中的《全宋詩》（除去蘇軾，' + (d.baseline.qss_other_chars / 1e4).toFixed(0) + ' 萬字）和《全宋詞》（除去蘇軾，' + (d.baseline.qsc_other_chars / 1e4).toFixed(0) + ' 萬字）。比較時蘇軾一方也用同一數據中的蘇軾詩詞，使字形系統一致。</li>' +
+      '<li><b>異體合併</b>：四庫本與《全宋詩》字形常不一致（如髙／高、鴈／雁、缾／瓶），以 OpenCC 異體字表和四庫本與《全宋詩》逐字對齊所得的對照，共 ' + d.variant_pairs + ' 字合併計數。</li>' +
+      '<li><b>候選範圍</b>：只收名物，即天象、山水、草木、禽獸、器物飲食、居所、身體，以及地名人名。哪些字算名物，是編者的判斷。全部候選及其數字見 <a href="reports/意象候選統計.csv">意象候選統計.csv</a>，可逐條覆核。時令和時間詞（' + d.time_words.join('、') + '）不收。</li>' +
+      '<li><b>常見意象中剔除</b>：' + Object.entries(d.excluded_A).map(([k, v]) => '「' + esc(k) + '」' + esc(v)).join('；') + '（主人 2026-12-14 定）。</li>' +
+      '<li><b>義項排除</b>：表時間的「正月」「歲月」不算「月」，「風俗」「風度」不算「風」，等等。各頁注明排除規則，排除的例句也列在頁末，可以核對。</li>' +
+      '<li><b>合併</b>：「白髮」併入「髮」。多字詞（扁舟、孤鴻等）包含在單字頁內。</li>' +
+      '<li><b>不做年份分布</b>：已繫年的詩只有約一成半，分布圖會失真（主人 2026-12-14 定）。各用例後如有繫年，附年份，連到年表。</li>' +
+      '<li><b>統計方法</b>：G² 為對數似然比（Dunning 1993），自由度 1 時 10.83 對應 p = 0.001，15.13 對應 p = 0.0001。這只說明「用得比別人多」，不說明好壞或重要與否：「月」「鴻」並不比宋人多用，它們的名氣來自〈水調歌頭〉〈卜算子〉等名篇。</li></ol>' +
+      '<p class="src">生成腳本：scripts/build_yixiang.py（' + esc(d.generated) + '）。主題另見<a href="#/zhuti">主題</a>頁。</p>';
+    app.innerHTML = h;
+  }
+
+  function yxLine(line, pos, len) {
+    const cs = Array.from(line);
+    const mark = new Set();
+    pos.forEach((p) => { for (let i = 0; i < len; i++) mark.add(p + i); });
+    let out = '', open = false;
+    cs.forEach((c, i) => {
+      const m = mark.has(i);
+      if (m && !open) { out += '<mark>'; open = true; }
+      if (!m && open) { out += '</mark>'; open = false; }
+      out += esc(c);
+    });
+    return out + (open ? '</mark>' : '');
+  }
+
+  async function renderYixiangItem(term) {
+    app.innerHTML = '<p class="loading">載入中……</p>';
+    await needYixiang();
+    const d = DATA.yixiang;
+    const i = d.items.findIndex((s) => s.term === term);
+    if (i < 0) return renderNotFound();
+    const s = d.items[i];
+    setTitle(term + ' · 意象'); setNav('yixiang');
+    const x = await fetch('data/yixiang/' + encodeURIComponent(term) + '.json').then((r) => r.json());
+    const len = Array.from(term).length;
+    const kinds = ['ci', 'shi', 'fu'].filter((k) => x.hits[k].length);
+    let h = '<p class="small muted"><a href="#/yixiang">← 意象</a> · ' + s.group + '、' + YX_GROUPS[s.group][0] + ' · ' + esc(s.cat) + '</p>' +
+      '<h1>' + esc(term) + '</h1>' +
+      '<ul class="small yx-stats">' +
+      '<li>詩：' + s.site.shi[0] + ' 次，見於 ' + s.site.shi[1] + ' 首；詞：' + s.site.ci[0] + ' 次，見於 ' + s.site.ci[1] + ' 首；賦：' + s.site.fu[0] + ' 次。</li>' +
+      '<li>與同代比較（詩）：' + yxRatio(s) + '；G² = ' + s.g2 + '。' + (s.distinct ? '<span class="tag">明顯多用</span>' : '') + '</li>' +
+      '<li>與同代比較（詞）：每萬字 ' + s.qsc[1].toFixed(1) + ' 次，《全宋詞》其他詞人 ' + s.qsc[2].toFixed(1) + ' 次；G² = ' + s.ci_g2 + '。</li>' +
+      (x.sense_rule ? '<li>不計：' + esc(x.sense_rule) + '，共 ' + x.excluded.length + ' 例（列於頁末）。</li>' : '') +
+      (x.sub && x.sub.length ? '<li>含「' + x.sub.map(esc).join('」「') + '」。</li>' : '') +
+      '</ul><p class="src">比較數字據 chinese-poetry《全宋詩》《全宋詞》，用例數據本站底本，故兩者次數略有出入。方法見<a href="#/yixiang">意象</a>頁。</p>' +
+      '<div class="toolbar"><input type="search" id="q" placeholder="在用例中搜尋（如「明月」）">' +
+      kinds.map((k) => '<label><input type="checkbox" data-k="' + k + '" checked> ' + YX_KIND[k] + '（' + x.hits[k].length + ' 句）</label>').join('') +
+      '</div><p class="count" id="count"></p><div id="yxl"></div>';
+    if (x.excluded.length) {
+      h += '<details class="small yx-excl"><summary>排除的用例（' + x.excluded.length + '）</summary><ul>' + x.excluded.map((e) =>
+        '<li>' + yxLine(e[3], e[4], len) + ' <a class="muted" href="#/' + YX_PATH[e[0]] + '/' + e[1] + '">〈' + esc(e[2]) + '〉</a></li>').join('') + '</ul></details>';
+    }
+    const prev = d.items[i - 1], next = d.items[i + 1];
+    h += '<nav class="pager"><span>' + (prev ? '<a href="#/yixiang/' + encodeURIComponent(prev.term) + '">← ' + esc(prev.term) + '</a>' : '') + '</span>' +
+      '<span><a href="#/yixiang">全部意象</a></span><span>' + (next ? '<a href="#/yixiang/' + encodeURIComponent(next.term) + '">' + esc(next.term) + ' →</a>' : '') + '</span></nav>';
+    app.innerHTML = h;
+    const q = document.getElementById('q');
+    const boxes = Array.from(app.querySelectorAll('[data-k]'));
+    function update() {
+      const t = q.value.trim();
+      let n = 0;
+      const html = kinds.filter((k) => boxes.find((b) => b.dataset.k === k).checked).map((k) => {
+        const rows = x.hits[k].filter((r) => !t || r[2].indexOf(t) >= 0);
+        n += rows.length;
+        if (!rows.length) return '';
+        return '<h2 class="small">' + YX_KIND[k] + '（' + rows.length + '）</h2><ol class="yx-list">' + rows.map((r) =>
+          '<li><span class="yx-line">' + yxLine(r[2], r[3], len) + '</span> <a class="yx-src" href="#/' + YX_PATH[k] + '/' + r[0] + '">〈' + esc(r[1]) + '〉</a>' +
+          (r[4] && DATA.yearMap[r[4]] ? ' <a class="tag" href="#/year/' + r[4] + '">' + r[4] + '</a>' : '') + '</li>').join('') + '</ol>';
+      }).join('');
+      document.getElementById('count').textContent = '共 ' + n + ' 句';
+      document.getElementById('yxl').innerHTML = html;
+    }
+    q.addEventListener('input', update);
+    boxes.forEach((b) => b.addEventListener('input', update));
+    update();
+  }
+
+  /* ---------- 主題（只彙集有出處的說法；數據由 scripts/build_zhuti.py 生成並逐字核對） ---------- */
+  async function renderZhuti() {
+    setTitle('主題'); setNav('zhuti');
+    app.innerHTML = '<p class="loading">載入中……</p>';
+    if (!DATA.zhuti) DATA.zhuti = await fetch('data/zhuti.json').then((r) => r.json());
+    const KP = { ci: 'ci', shi: 'shi', wen: 'wen' };
+    const wlink = (w) => '<a href="#/' + KP[w.kind] + '/' + w.id + '">〈' + esc(w.title) + '〉</a>' + (w.year && DATA.yearMap[w.year] ? ' <a class="tag" href="#/year/' + w.year + '">' + w.year + '</a>' : '');
+    const th = DATA.zhuti.themes;
+    let h = '<h1>主題</h1><p>本站不自行歸納蘇軾作品的主題，只彙集有出處的說法：古人的評論照錄原文，連到維基文庫原頁；蘇軾自己的話連到本站作品。每條引文都由腳本與所據文本逐字核對過。各主題下只有一句說明，交代這些說法談的是甚麼，不加評斷。</p>' +
+      '<p class="muted small">現代學者的論述，須讀到原書原文才收錄，尚待補充。意象另見<a href="#/yixiang">意象</a>頁。</p>' +
+      '<ul class="zt-toc small">' + th.map((t) => '<li><a href="#/zhuti" data-go="' + t.id + '">' + esc(t.title) + '</a></li>').join('') + '</ul>';
+    th.forEach((t) => {
+      h += '<section class="zt" id="zt-' + t.id + '"><h2>' + esc(t.title) + '</h2><p class="muted small">' + esc(t.intro) + '</p><ul class="zt-q">' +
+        t.quotes.map((q) => '<li><blockquote>' + esc(q.text) + '</blockquote><div class="src">——' +
+          (q.work ? '蘇軾' + wlink(q.work) : '<a href="' + esc(q.src.url) + '">' + esc(q.src.name) + '</a>') +
+          (q.note ? '。' + esc(q.note) : '') + '</div></li>').join('') + '</ul>';
+      if (t.works.length || t.links.length) {
+        h += '<p class="small">相關：' + t.works.map(wlink).concat(t.links.map((l) => '<a href="' + l[0] + '">' + esc(l[1]) + '</a>')).join('、') + '</p>';
+      }
+      h += '</section>';
+    });
+    h += '<p class="src">生成腳本：scripts/build_zhuti.py（' + esc(DATA.zhuti.generated) + '）。古人評論的字形照錄維基文庫所據之本。</p>';
+    app.innerHTML = h;
+    app.querySelectorAll('[data-go]').forEach((a) => a.addEventListener('click', (e) => {
+      e.preventDefault();
+      document.getElementById('zt-' + a.dataset.go).scrollIntoView({ behavior: 'smooth' });
+    }));
+  }
+
   function renderNotFound() {
     setTitle('找不到頁面'); setNav('');
     app.innerHTML = '<h1>找不到頁面</h1><p><a href="#/">回首頁</a></p>';
@@ -675,6 +816,9 @@
     else if (parts[0] === 'variants') { location.hash = '#/about'; }
     else if (parts[0] === 'about') renderAbout();
     else if (parts[0] === 'progress') renderProgress();
+    else if (parts[0] === 'yixiang' && parts[1]) renderYixiangItem(decodeURIComponent(parts[1]));
+    else if (parts[0] === 'yixiang') renderYixiang();
+    else if (parts[0] === 'zhuti') renderZhuti();
     else renderNotFound();
     if (typeof gtag === 'function') gtag('event', 'page_view', { page_path: '/' + path });
   }
