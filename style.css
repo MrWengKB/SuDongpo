@@ -48,7 +48,8 @@ a:hover { text-decoration: underline; }
   max-width: var(--max); margin: 0 auto; padding: 1.6rem 1.2rem .8rem;
   border-bottom: 1px solid var(--line);
 }
-.brand { font-size: 1.45rem; font-weight: 700; letter-spacing: .25em; color: var(--ink); }
+.brand { font-size: 1.45rem; font-weight: 700; letter-spacing: .25em; color: var(--ink); align-self: center; }
+.brand img { display: block; height: 48px; width: auto; }
 .site-header nav { display: flex; gap: 1.3rem; }
 .site-header nav a { color: var(--muted); letter-spacing: .1em; }
 .site-header nav a.active { color: #000; font-weight: 700; }
@@ -174,6 +175,7 @@ th { color: var(--muted); font-weight: 400; }
   body { line-height: 1.7; }
   h1 { font-size: 1.2rem; } h2 { font-size: 1.05rem; }
   .brand { font-size: 1.05rem; letter-spacing: .15em; }
+  .brand img { height: 34px; }
   .hero h1 { font-size: 1.3rem; }
   .site-header { padding: .8rem .6rem .5rem; gap: .2rem .8rem; }
   .site-header nav { flex-wrap: wrap; gap: .1rem .7rem; }
