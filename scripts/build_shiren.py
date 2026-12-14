@@ -108,7 +108,7 @@ PIECES = [
     dict(id='htj-mushan', g='tiba', book='sgj', vol='卷26', title='跋子瞻木山詩', genre='題跋'),
     dict(id='htj-erzhi', g='tiba', book='sgj', vol='卷26', title='跋子瞻送二姪歸眉詩', genre='題跋'),
     dict(id='htj-zuiweng', g='tiba', book='sgj', vol='卷26', title='跋子瞻醉翁操', genre='題跋'),
-    dict(id='htj-yuefu', g='tiba', book='sgj', vol='卷26', title='跋東坡樂府', genre='題跋'),
+    dict(id='htj-yuefu', g='tiba', book='sgj', vol='卷26', title='跋東坡樂府', genre='題跋', split='書王元之竹樓記後'),
     dict(id='htj-huashi', g='tiba', book='sgj', vol='卷27', title='跋東坡畫石', genre='題跋'),
     dict(id='htj-lunhua', g='tiba', book='sgj', vol='卷27', title='跋東坡論畫', genre='題跋'),
     dict(id='htj-zizhou', g='tiba', book='sgj', vol='卷29', title='題東坡字後', genre='題跋'),
@@ -255,6 +255,7 @@ def clean(line):
     line = re.sub(r'\{\{SK anchor\|([^{}]*)\}\}', r'\1', line)
     line = re.sub(r'\{\{[^{}]*\}\}', '', line)
     line = re.sub(r'<[^>]+>', '', line)
+    line = re.sub(r'cq=\d+', '', line)  # 四庫本頁碼標記
     return line.replace('　', '').replace('﻿', '').strip()
 
 
@@ -307,6 +308,9 @@ def extract(p):
         start = i - 1 if p.get('start') else i
         body = []
         for x in lines[start + 1:]:
+            if p.get('split') and x.rstrip().endswith(p['split']):  # 下一篇篇題連在本行末
+                body.append(x.split(p['split'])[0])
+                break
             if 'SK anchor' in x or clean(x) in others or (p.get('end') and clean(x) == p['end']) or re.search(r'[巻卷][一二三四五六七八九十百]+\s*$', clean(x)):
                 break
             body.append(x)
@@ -333,6 +337,24 @@ def punctuate(paras, punct_title):
     out = ''.join(c + ins.get(i, '') for i, c in enumerate(text))
     out = re.sub(r'¶+', '\n', out.replace('\n', '¶'))
     return [x for x in out.split('\n') if x], ratio, seg_inserts.last_diffs
+
+
+def site_punct():
+    """scripts/shiren_punct.txt：本站所加標點。去掉標點與分段後須與四庫本原文逐字相同。"""
+    out, cur = {}, None
+    for line in open(os.path.join(ROOT, 'scripts', 'shiren_punct.txt'), encoding='utf-8'):
+        line = line.strip()
+        if not line or line.startswith('# '):
+            continue
+        if line.startswith('## '):
+            cur = line[3:].strip()
+            out[cur] = []
+        else:
+            out[cur].append(line)
+    return out
+
+
+SITE_PUN = set('，。、；：？！「」『』〈〉《》')
 
 
 PUNCT = re.compile(r'[\s，。、；：？！「」『』《》〈〉（）()—…·]')
@@ -364,7 +386,23 @@ def main():
             rec['punct'] = dict(source=p['punct'][1], url=WS + urllib.parse.quote(p['punct'][0]), ratio=round(ratio, 3))
             rec['jiaoji'] = [dict(context=d['context'], base=d['siku'], other=d['other'], src=p['punct'][1]) for d in diffs]
         pieces.append(rec)
-    remarks, bad = [], 0
+    sp, bad = site_punct(), 0
+    for rec in pieces:
+        if rec['text_punct'] or rec['id'] not in sp:
+            continue
+        mine = sp[rec['id']]
+        plain = ''.join(c for c in ''.join(mine) if c not in SITE_PUN)
+        orig = ''.join(rec['text'])
+        if plain != orig:
+            k = next((i for i, (a, b) in enumerate(zip(plain, orig)) if a != b), min(len(plain), len(orig)))
+            print('標點本與原文不合：', rec['id'], '本站…' + plain[max(0, k - 8):k + 8], '原文…' + orig[max(0, k - 8):k + 8])
+            bad += 1
+            continue
+        rec['text_punct'] = mine
+        rec['punct'] = dict(source='本站', url=None, ratio=1)
+    if bad:
+        sys.exit('有 %d 篇標點本與原文不合，未寫出' % bad)
+    remarks = []
     for r in REMARKS:
         name, title, f = REMARK_SRC[r['src']]
         raw = open(os.path.join(RAW, f), encoding='utf-8').read()

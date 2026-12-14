@@ -761,14 +761,14 @@
     const D = await needShiren();
     const n = D.pieces.length;
     let h = '<h1>時人</h1><p>蘇軾同時人紀念、評價他的文字：墓誌、祭文、挽詞、像贊、書信，以及論他書畫詩詞的題跋。「時人」指與蘇軾同時、與他有交往的人，如蘇轍、歐陽修和蘇門諸人；後世之作（宋孝宗的贊與贈官制、《宋史》本傳等）不收。</p>' +
-      '<p class="muted small">全文由腳本自維基文庫所收四庫全書本截取，照錄底本字形，不改字、不補字。四庫本原無標點：維基文庫另有有標點本的（蘇轍〈亡兄子瞻端明墓誌銘〉〈子瞻和陶淵明詩集引〉），按字對齊移入標點，兩本異文出校記；其餘照錄無標點原文，本站不自行斷句。篇中紀年換算為公元，在年表範圍內者連到年表。蘇軾與他們的唱和詩、往來書信數以百計，屬往來而非紀念評價，不收。</p>' +
+      '<p class="muted small">全文由腳本自維基文庫所收四庫全書本截取，照錄底本字形，不改字、不補字。四庫本原無標點：維基文庫另有有標點本的（蘇轍〈亡兄子瞻端明墓誌銘〉〈子瞻和陶淵明詩集引〉），按字對齊移入標點，兩本異文出校記；其餘各篇網上未見可據的標點本，由本站加標點，不改一字，經腳本逐字核對。每篇都可切換回四庫原式。篇中紀年換算為公元，在年表範圍內者連到年表。蘇軾與他們的唱和詩、往來書信數以百計，屬往來而非紀念評價，不收。</p>' +
       '<ul class="zt-toc small">' + D.groups.map((g) => '<li><a href="#/shiren" data-go="' + g.id + '">' + esc(g.title) + '</a></li>').join('') +
       '<li><a href="#/shiren" data-go="remarks">短評</a></li></ul>';
     D.groups.forEach((g) => {
       const ps = D.pieces.filter((p) => p.group === g.id);
       h += '<section class="zt" id="sr-' + g.id + '"><h2>' + esc(g.title) + '（' + ps.length + '）</h2><ul class="sr-list">' + ps.map((p) =>
         '<li><a href="#/shiren/' + p.id + '">〈' + esc(p.title) + '〉</a> <span class="muted small">' + esc(p.author) + ' · ' + esc(p.genre) + ' · ' + p.text.join('').length + ' 字</span>' +
-        (p.text_punct ? '<span class="tag">有標點</span>' : '') +
+        (p.punct && p.punct.source !== '本站' ? '<span class="tag">據標點本</span>' : '') +
         p.years.map((y) => ' ' + srYear(y.year, y.in_timeline)).join('') + '</li>').join('') + '</ul></section>';
     });
     h += '<section class="zt" id="sr-remarks"><h2>短評</h2><p class="muted small">原文已佚或只見於史傳的時人言行，照錄所據之書，引文由腳本自原頁截取。《宋史》為元人所修，屬後世記載。</p><ul class="zt-q">' +
@@ -793,10 +793,12 @@
     const para = (ls) => ls.map((l) => '<p>' + esc(l) + '</p>').join('');
     let body;
     if (p.text_punct) {
-      body = '<div class="view-toggle small"><a href="#" data-v="p" class="on">標點本</a> · <a href="#" data-v="o">四庫原式（無標點）</a></div>' +
+      body = '<div class="view-toggle small"><a href="#" data-v="p" class="on">' + (p.punct.source === '本站' ? '加標點' : '標點本') + '</a> · <a href="#" data-v="o">四庫原式（無標點）</a></div>' +
         '<div class="text prose-text" data-view="p">' + para(p.text_punct) + '</div>' +
         '<div class="text prose-text" data-view="o" hidden>' + para(p.text) + '</div>' +
-        '<p class="small muted">標點據<a href="' + esc(p.punct.url) + '">' + esc(p.punct.source) + '</a>逐字對齊移入（兩本相合 ' + Math.round(p.punct.ratio * 100) + '%）；正文用字照四庫本。</p>';
+        (p.punct.source === '本站'
+          ? '<p class="small muted"><span class="tag warn">本站標點</span> 網上未見此篇可據的標點本（維基文庫、殆知閣所收皆四庫本系統的無標點文字），標點、分段為本站所加；只加標點，不改一字，經腳本與四庫本逐字核對。斷句或有不當，可切換「四庫原式」看原文。</p>'
+          : '<p class="small muted">標點據<a href="' + esc(p.punct.url) + '">' + esc(p.punct.source) + '</a>逐字對齊移入（兩本相合 ' + Math.round(p.punct.ratio * 100) + '%）；正文用字照四庫本。</p>');
     } else {
       body = '<div class="text prose-text">' + para(p.text) + '</div><p class="small muted"><span class="tag warn">無標點</span> 維基文庫未見此篇的有標點本，照四庫本原式不加標點。</p>';
     }
