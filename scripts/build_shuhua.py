@@ -355,6 +355,13 @@ def main():
         w['id'] = 'hh-%02d' % i
     for w in items + paints:
         w['notes'] = [{'text': t, 'src': s} for t, s in w['notes']]
+    import sys
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from shuhua_images import meta
+    imgs = meta()
+    for w in items + paints:
+        if w['id'] in imgs:
+            w['image'] = imgs[w['id']]
     data = {
         'generated': '2026-12-14',
         'sources': SOURCES,
@@ -368,7 +375,8 @@ def main():
     with open(os.path.join(ROOT, 'data', 'shuhua.json'), 'w', encoding='utf-8') as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
     print('墨跡', len(items), '畫', len(paints), '著錄', len(data['zhulu']),
-          '已繫年', sum(1 for w in items + paints if w['year']))
+          '已繫年', sum(1 for w in items + paints if w['year']),
+          '有圖', sum(1 for w in items + paints if w.get('image')))
 
 
 if __name__ == '__main__':

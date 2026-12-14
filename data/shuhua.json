@@ -81,7 +81,16 @@
    "src": [
     "npm"
    ],
-   "id": "sf-001"
+   "id": "sf-001",
+   "image": {
+    "file": "img/shuhua/sf-001.jpg",
+    "w": 9000,
+    "h": 464,
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%AF%92%E9%A3%9F%E5%B8%96.jpg",
+    "source_name": "Wikimedia Commons：寒食帖.jpg",
+    "via": "國立故宮博物院展覽圖檔拼接"
+   }
   },
   {
    "kind": "書",
@@ -105,7 +114,16 @@
    "src": [
     "npm"
    ],
-   "id": "sf-002"
+   "id": "sf-002",
+   "image": {
+    "file": "img/shuhua/sf-002.jpg",
+    "w": 6451,
+    "h": 480,
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Su_Shi-Former_Ode_on_the_Red_Cliff.jpg",
+    "source_name": "Wikimedia Commons：Su Shi-Former Ode on the Red Cliff.jpg",
+    "via": "國立故宮博物院"
+   }
   },
   {
    "kind": "書",
@@ -129,7 +147,16 @@
    "src": [
     "npm"
    ],
-   "id": "sf-003"
+   "id": "sf-003",
+   "image": {
+    "file": "img/shuhua/sf-003.jpg",
+    "w": 1040,
+    "h": 1442,
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%8B%E8%98%87%E8%BB%BE%E5%B0%BA%E7%89%98_%E8%BB%B8.jpg",
+    "source_name": "Wikimedia Commons：宋蘇軾尺牘 軸.jpg",
+    "via": "國立故宮博物院 Open Data（Commons 轉載）"
+   }
   },
   {
    "kind": "書",
@@ -148,7 +175,16 @@
    "src": [
     "npm"
    ],
-   "id": "sf-004"
+   "id": "sf-004",
+   "image": {
+    "file": "img/shuhua/sf-004.jpg",
+    "w": 1416,
+    "h": 1060,
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%8B%E5%9B%9B%E5%AE%B6%E6%B3%95%E6%9B%B8_%E5%8D%B7_%E5%AE%8B%E8%98%87%E8%BB%BE%E6%9B%B8%E6%AC%A1%E9%9F%BB%E4%B8%89%E8%88%8D%E4%BA%BA%E7%9C%81%E4%B8%8A%E8%A9%A9.jpg",
+    "source_name": "Wikimedia Commons：宋四家法書 卷 宋蘇軾書次韻三舍人省上詩.jpg",
+    "via": "國立故宮博物院 Open Data（Commons 轉載）"
+   }
   },
   {
    "kind": "書",
@@ -323,7 +359,16 @@
    "src": [
     "npm"
    ],
-   "id": "sf-012"
+   "id": "sf-012",
+   "image": {
+    "file": "img/shuhua/sf-012.jpg",
+    "w": 1416,
+    "h": 1060,
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%8B%E7%9C%89%E5%B1%B1%E8%98%87%E6%B0%8F%E4%B8%89%E4%B8%96%E9%81%BA%E7%BF%B0_%E5%86%8A_%E5%AE%8B%E8%98%87%E8%BB%BE%E5%B0%BA%E7%89%98.jpg",
+    "source_name": "Wikimedia Commons：宋眉山蘇氏三世遺翰 冊 宋蘇軾尺牘.jpg",
+    "via": "國立故宮博物院 Open Data（Commons 轉載）；此開右幅、左幅各一札"
+   }
   },
   {
    "kind": "書",
@@ -345,7 +390,16 @@
    "src": [
     "npm"
    ],
-   "id": "sf-013"
+   "id": "sf-013",
+   "image": {
+    "file": "img/shuhua/sf-012.jpg",
+    "w": 1416,
+    "h": 1060,
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%8B%E7%9C%89%E5%B1%B1%E8%98%87%E6%B0%8F%E4%B8%89%E4%B8%96%E9%81%BA%E7%BF%B0_%E5%86%8A_%E5%AE%8B%E8%98%87%E8%BB%BE%E5%B0%BA%E7%89%98.jpg",
+    "source_name": "Wikimedia Commons：宋眉山蘇氏三世遺翰 冊 宋蘇軾尺牘.jpg",
+    "via": "國立故宮博物院 Open Data（Commons 轉載）；此開右幅、左幅各一札"
+   }
   },
   {
    "kind": "書",
@@ -418,7 +472,16 @@
    "src": [
     "npm"
    ],
-   "id": "sf-016"
+   "id": "sf-016",
+   "image": {
+    "file": "img/shuhua/sf-016.jpg",
+    "w": 1000,
+    "h": 749,
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%8B%E5%9B%9B%E5%AE%B6%E7%9C%9F%E8%B9%9F_%E5%86%8A_%E5%AE%8B%E8%98%87%E8%BB%BE%E8%87%B4%E7%9F%A5%E7%B8%A3%E6%9C%9D%E5%A5%89%E5%B0%BA%E7%89%98.jpg",
+    "source_name": "Wikimedia Commons：宋四家真蹟 冊 宋蘇軾致知縣朝奉尺牘.jpg",
+    "via": "國立故宮博物院 Open Data（Commons 轉載）"
+   }
   },
   {
    "kind": "書",
@@ -437,7 +500,16 @@
    "src": [
     "npm"
    ],
-   "id": "sf-017"
+   "id": "sf-017",
+   "image": {
+    "file": "img/shuhua/sf-017.jpg",
+    "w": 985,
+    "h": 575,
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:%E6%AC%A1%E8%BE%AF%E6%89%8D%E9%9F%BB%E8%A9%A9.jpg",
+    "source_name": "Wikimedia Commons：次辯才韻詩.jpg",
+    "via": "國立故宮博物院"
+   }
   },
   {
    "kind": "書",
@@ -590,7 +662,16 @@
    "src": [
     "npm"
    ],
-   "id": "sf-024"
+   "id": "sf-024",
+   "image": {
+    "file": "img/shuhua/sf-024.jpg",
+    "w": 1600,
+    "h": 1126,
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Letter_to_Filial_Gentleman_Guo_Tingping%2C_by_Su_Shi.jpg",
+    "source_name": "Wikimedia Commons：Letter to Filial Gentleman Guo Tingping, by Su Shi.jpg",
+    "via": "國立故宮博物院"
+   }
   },
   {
    "kind": "書",
@@ -706,7 +787,16 @@
    "src": [
     "npm"
    ],
-   "id": "sf-029"
+   "id": "sf-029",
+   "image": {
+    "file": "img/shuhua/sf-029.jpg",
+    "w": 1280,
+    "h": 871,
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:NPM-%E6%95%85%E6%9B%B8000067_%E5%AE%8B%E8%98%87%E8%BB%BE%E6%9B%B8%E6%AD%B8%E5%8E%BB%E4%BE%86%E8%BE%AD_%E5%8D%B7.pdf",
+    "source_name": "Wikimedia Commons：NPM-故書000067 宋蘇軾書歸去來辭 卷.pdf（PDF 第 5 頁）",
+    "via": "國立故宮博物院 Open Data（Commons 轉載）；已裁去拍攝色卡"
+   }
   },
   {
    "kind": "書",
@@ -727,7 +817,16 @@
    "src": [
     "npm"
    ],
-   "id": "sf-030"
+   "id": "sf-030",
+   "image": {
+    "file": "img/shuhua/sf-030.jpg",
+    "w": 1280,
+    "h": 839,
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:NPM-%E6%95%85%E6%9B%B8000384_%E5%AE%8B%E8%98%87%E8%BB%BE%E8%87%AA%E6%9B%B8%E5%BE%8C%E6%9D%9E%E8%8F%8A%E8%B3%A6_%E5%8D%B7.pdf",
+    "source_name": "Wikimedia Commons：NPM-故書000384 宋蘇軾自書後杞菊賦 卷.pdf（PDF 第 5 頁）",
+    "via": "國立故宮博物院 Open Data（Commons 轉載）；已裁去拍攝色卡"
+   }
   },
   {
    "kind": "書",
@@ -748,7 +847,16 @@
    "src": [
     "npm"
    ],
-   "id": "sf-031"
+   "id": "sf-031",
+   "image": {
+    "file": "img/shuhua/sf-031.jpg",
+    "w": 1280,
+    "h": 803,
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:NPM-%E6%95%85%E6%9B%B8000385_%E5%AE%8B%E8%98%87%E8%BB%BE%E8%87%AA%E6%9B%B8%E6%BC%81%E7%88%B6%E8%A9%9E_%E5%8D%B7.pdf",
+    "source_name": "Wikimedia Commons：NPM-故書000385 宋蘇軾自書漁父詞 卷.pdf（PDF 第 1 頁）",
+    "via": "國立故宮博物院 Open Data（Commons 轉載）；已裁去拍攝色卡"
+   }
   },
   {
    "kind": "書",
@@ -772,7 +880,16 @@
    "src": [
     "npm"
    ],
-   "id": "sf-032"
+   "id": "sf-032",
+   "image": {
+    "file": "img/shuhua/sf-032.jpg",
+    "w": 1280,
+    "h": 840,
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:NPM-%E6%95%85%E6%9B%B8000386_%E5%AE%8B%E8%98%87%E8%BB%BE%E7%8D%A8%E6%A8%82%E5%9C%92%E8%A9%A9_%E5%8D%B7.pdf",
+    "source_name": "Wikimedia Commons：NPM-故書000386 宋蘇軾獨樂園詩 卷.pdf（PDF 第 1 頁）",
+    "via": "國立故宮博物院 Open Data（Commons 轉載）；已裁去拍攝色卡"
+   }
   },
   {
    "kind": "書",
@@ -791,7 +908,16 @@
    "src": [
     "npm"
    ],
-   "id": "sf-033"
+   "id": "sf-033",
+   "image": {
+    "file": "img/shuhua/sf-033.jpg",
+    "w": 874,
+    "h": 960,
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:NPM-%E6%95%85%E6%9B%B8000600_%E5%AE%8B%E8%98%87%E8%BB%BE%E6%9B%B8%E9%A4%8A%E7%94%9F%E8%AB%96%E7%9C%9F%E8%B9%9F_%E5%86%8A.pdf",
+    "source_name": "Wikimedia Commons：NPM-故書000600 宋蘇軾書養生論真蹟 冊.pdf（PDF 第 2 頁）",
+    "via": "國立故宮博物院 Open Data（Commons 轉載）；已裁去拍攝色卡"
+   }
   },
   {
    "kind": "書",
@@ -810,7 +936,16 @@
    "src": [
     "npm"
    ],
-   "id": "sf-034"
+   "id": "sf-034",
+   "image": {
+    "file": "img/shuhua/sf-034.jpg",
+    "w": 913,
+    "h": 960,
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:NPM-%E6%95%85%E6%9B%B8000601_%E5%AE%8B%E8%98%87%E8%BB%BE%E5%87%8C%E8%99%9B%E8%87%BA%E8%A8%98_%E5%86%8A.pdf",
+    "source_name": "Wikimedia Commons：NPM-故書000601 宋蘇軾凌虛臺記 冊.pdf（PDF 第 1 頁）",
+    "via": "國立故宮博物院 Open Data（Commons 轉載）；已裁去拍攝色卡"
+   }
   },
   {
    "kind": "書",
@@ -850,7 +985,16 @@
    "src": [
     "npm"
    ],
-   "id": "sf-036"
+   "id": "sf-036",
+   "image": {
+    "file": "img/shuhua/sf-036.jpg",
+    "w": 1280,
+    "h": 824,
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:NPM-%E4%B8%AD%E6%9B%B8000033_%E5%AE%8B%E8%98%87%E8%BB%BE%E6%9B%B8%E7%95%AB%E8%A8%98_%E5%8D%B7.pdf",
+    "source_name": "Wikimedia Commons：NPM-中書000033 宋蘇軾書畫記 卷.pdf（PDF 第 4 頁）",
+    "via": "國立故宮博物院 Open Data（Commons 轉載）；已裁去拍攝色卡"
+   }
   },
   {
    "kind": "書",
@@ -876,7 +1020,16 @@
    "src": [
     "npm"
    ],
-   "id": "sf-037"
+   "id": "sf-037",
+   "image": {
+    "file": "img/shuhua/sf-037.jpg",
+    "w": 1280,
+    "h": 820,
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:NPM-%E4%B8%AD%E6%9B%B8000019_%E5%AE%8B%E8%98%87%E8%BB%BE%E8%A5%BF%E6%B9%96%E8%A9%A9_%E5%8D%B7.pdf",
+    "source_name": "Wikimedia Commons：NPM-中書000019 宋蘇軾西湖詩 卷.pdf（PDF 第 3 頁）",
+    "via": "國立故宮博物院 Open Data（Commons 轉載）；已裁去拍攝色卡"
+   }
   },
   {
    "kind": "書",
@@ -902,7 +1055,16 @@
    "src": [
     "npm"
    ],
-   "id": "sf-038"
+   "id": "sf-038",
+   "image": {
+    "file": "img/shuhua/sf-038.jpg",
+    "w": 1280,
+    "h": 788,
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:NPM-%E4%B8%AD%E6%9B%B8000045_%E5%AE%8B%E8%98%87%E8%BB%BE%E4%B8%AD%E5%B1%B1%E6%9D%BE%E9%86%AA%E8%B3%A6_%E5%8D%B7.pdf",
+    "source_name": "Wikimedia Commons：NPM-中書000045 宋蘇軾中山松醪賦 卷.pdf（PDF 第 2 頁）",
+    "via": "國立故宮博物院 Open Data（Commons 轉載）；已裁去拍攝色卡"
+   }
   },
   {
    "kind": "書",
@@ -1009,7 +1171,16 @@
    "src": [
     "dpm"
    ],
-   "id": "sf-042"
+   "id": "sf-042",
+   "image": {
+    "file": "img/shuhua/sf-042.jpg",
+    "w": 3578,
+    "h": 560,
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:%E8%8B%8F%E8%BD%BC%E8%A1%8C%E4%B9%A6%E6%B2%BB%E5%B9%B3%E5%B8%96%E5%8D%B7.png",
+    "source_name": "Wikimedia Commons：苏轼行书治平帖卷.png",
+    "via": "故宮博物院（北京）數字文物庫"
+   }
   },
   {
    "kind": "書",
@@ -1036,7 +1207,16 @@
    "src": [
     "dpm"
    ],
-   "id": "sf-043"
+   "id": "sf-043",
+   "image": {
+    "file": "img/shuhua/sf-043.jpg",
+    "w": 2536,
+    "h": 560,
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:%E8%8B%8F%E8%BD%BC%E6%96%B0%E5%B2%81%E5%B1%95%E5%BA%86%EF%BC%8C%E4%BA%BA%E6%9D%A5%E5%BE%97%E4%B9%A6%E5%8D%B7.png",
+    "source_name": "Wikimedia Commons：苏轼新岁展庆，人来得书卷.png",
+    "via": "故宮博物院（北京）數字文物庫"
+   }
   },
   {
    "kind": "書",
@@ -1140,7 +1320,16 @@
    "src": [
     "dpm"
    ],
-   "id": "sf-048"
+   "id": "sf-048",
+   "image": {
+    "file": "img/shuhua/sf-048.jpg",
+    "w": 3799,
+    "h": 560,
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:%E8%8B%8F%E8%BD%BC%E8%A1%8C%E4%B9%A6%E4%B8%89%E9%A9%AC%E5%9B%BE%E8%B5%9E%E6%AE%8B%E5%8D%B7.png",
+    "source_name": "Wikimedia Commons：苏轼行书三马图赞残卷.png",
+    "via": "故宮博物院（北京）數字文物庫"
+   }
   },
   {
    "kind": "書",
@@ -1245,7 +1434,16 @@
    "src": [
     "paper2018"
    ],
-   "id": "sf-052"
+   "id": "sf-052",
+   "image": {
+    "file": "img/shuhua/sf-052.jpg",
+    "w": 2146,
+    "h": 560,
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:%E8%8B%8F%E8%BD%BC_%E6%A5%B7%E4%B9%A6%E7%A5%AD%E9%BB%84%E5%B9%BE%E9%81%93%E6%96%87%E5%8D%B7.jpg",
+    "source_name": "Wikimedia Commons：苏轼 楷书祭黄幾道文卷.jpg",
+    "via": "上海博物館"
+   }
   },
   {
    "kind": "書",
@@ -1269,7 +1467,16 @@
    "src": [
     "paper2020"
    ],
-   "id": "sf-053"
+   "id": "sf-053",
+   "image": {
+    "file": "img/shuhua/sf-053.jpg",
+    "w": 6093,
+    "h": 560,
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:%E8%8B%8F%E8%BD%BC_%E8%A1%8C%E4%B9%A6%E7%AD%94%E8%B0%A2%E6%B0%91%E5%B8%88%E8%AE%BA%E6%96%87%E5%B8%96%E5%8D%B7.jpg",
+    "source_name": "Wikimedia Commons：苏轼 行书答谢民师论文帖卷.jpg",
+    "via": "上海博物館"
+   }
   },
   {
    "kind": "書",
@@ -1313,7 +1520,16 @@
     "osaka",
     "zhang2021"
    ],
-   "id": "sf-055"
+   "id": "sf-055",
+   "image": {
+    "file": "img/shuhua/sf-055.jpg",
+    "w": 2072,
+    "h": 560,
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Su_Shi_-_Li_Bai%27s_Poem_-_Google_Art_Project.jpg",
+    "source_name": "Wikimedia Commons：Su Shi - Li Bai's Poem - Google Art Project.jpg",
+    "via": "Google Arts & Culture"
+   }
   },
   {
    "kind": "書",
@@ -1433,7 +1649,16 @@
    "src": [
     "zhang2021"
    ],
-   "id": "sf-060"
+   "id": "sf-060",
+   "image": {
+    "file": "img/shuhua/sf-060.jpg",
+    "w": 228,
+    "h": 310,
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:%E8%8B%8F%E8%BD%BC%E9%86%89%E7%BF%81%E4%BA%AD%E8%AE%B0.jpg",
+    "source_name": "Wikimedia Commons：苏轼醉翁亭记.jpg",
+    "via": "上傳者提供（局部，解析度低）"
+   }
   },
   {
    "kind": "書",
@@ -1548,7 +1773,16 @@
    "src": [
     "zhang2021"
    ],
-   "id": "sf-065"
+   "id": "sf-065",
+   "image": {
+    "file": "img/shuhua/sf-065.jpg",
+    "w": 1037,
+    "h": 1600,
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:%E8%8B%8F%E8%BD%BC%E3%80%8A%E9%A2%8D%E5%B7%9E%E7%A5%88%E9%9B%A8%E5%B8%96%E3%80%8B.jpg",
+    "source_name": "Wikimedia Commons：苏轼《颍州祈雨帖》.jpg",
+    "via": "上傳者提供"
+   }
   },
   {
    "kind": "書",
@@ -1670,7 +1904,16 @@
     "gu2018",
     "wiki"
    ],
-   "id": "hh-03"
+   "id": "hh-03",
+   "image": {
+    "file": "img/shuhua/hh-03.jpg",
+    "w": 1600,
+    "h": 749,
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:%E8%98%87%E8%BB%BE_%E6%9C%A8%E7%9F%B3%E5%9C%96.jpg",
+    "source_name": "Wikimedia Commons：蘇軾 木石圖.jpg",
+    "via": "佳士得 2018 年拍賣圖錄"
+   }
   },
   {
    "kind": "畫",

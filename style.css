@@ -230,3 +230,15 @@ th { color: var(--muted); font-weight: 400; }
 .sh-body > div { margin-top: .15rem; }
 .sh-notes { margin: .25rem 0; padding-left: 1.1em; }
 .sh-list > li.hl { background: rgba(180, 83, 9, .08); }
+
+/* 書畫獨立頁 */
+.sh-fig { margin: 1rem 0 1.25rem; }
+.sh-fig .sh-scroll { overflow-x: auto; background: var(--soft); border: 1px solid var(--line); border-radius: 4px; text-align: center; }
+.sh-fig img { display: block; max-width: 100%; height: auto; margin: 0 auto; }
+.sh-fig.wide img { max-width: none; height: 420px; width: auto; }
+@media (max-width: 600px) { .sh-fig.wide img { height: 300px; } }
+.sh-fig figcaption { margin-top: .4rem; }
+.sh-noimg { padding: .8rem 1rem; background: var(--soft); border-radius: 4px; }
+.sh-dl dt { font-weight: bold; margin-top: .4rem; }
+.sh-dl dd { margin: 0 0 0 1.5em; }
+.sh-links li { margin: .2rem 0; }

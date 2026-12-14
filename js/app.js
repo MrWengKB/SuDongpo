@@ -351,8 +351,9 @@
 
   function shItem(w) {
     const yr = w.year && DATA.yearMap[w.year] ? '<a class="tag" href="#/year/' + w.year + '">' + w.year + '</a>' : '';
-    const title = w.url ? '<a href="' + esc(w.url) + '">' + esc(w.title) + '</a>' : esc(w.title);
+    const title = '<a href="#/shuhua/' + w.id + '">' + esc(w.title) + '</a>';
     let h = '<li id="' + w.id + '"><span class="wid">' + w.id + '</span><div class="sh-body"><b>' + title + '</b>' + yr +
+      (w.image ? '<span class="tag">有圖</span>' : '') +
       (w.status ? '<span class="tag warn">' + esc(w.status) + '</span>' : '') +
       '<div class="small">' + esc(w.holder) + (w.no ? ' · ' + esc(w.no) : '') + (w.script ? ' · ' + esc(w.script) : '') +
       (w.formal && w.formal !== w.title ? ' · <span class="muted">館方定名：' + esc(w.formal) + '</span>' : '') + '</div>';
@@ -361,6 +362,56 @@
     if (w.notes && w.notes.length) h += '<ul class="small sh-notes">' + w.notes.map((n) => '<li>' + esc(n.text) + ' <span class="src">——' + shSrc(n.src) + '</span></li>').join('') + '</ul>';
     h += '<div class="src">所據：' + w.src.map(shSrc).join('；') + '</div></div></li>';
     return h;
+  }
+
+  function shAll() { return DATA.shuhua.calligraphy.concat(DATA.shuhua.paintings); }
+
+  function shLicense(l) {
+    const u = { 'CC0': 'https://creativecommons.org/publicdomain/zero/1.0/deed.zh-hant', 'Public domain': 'https://commons.wikimedia.org/wiki/Commons:Licensing/zh-hant' }[l];
+    const n = { 'CC0': 'CC0（公眾領域貢獻）', 'Public domain': '公有領域' }[l] || l;
+    return u ? '<a href="' + u + '">' + esc(n) + '</a>' : esc(n);
+  }
+
+  async function renderShuhuaItem(id) {
+    app.innerHTML = '<p class="loading">載入中……</p>';
+    await needShuhua();
+    const all = shAll();
+    const i = all.findIndex((w) => w.id === id);
+    if (i < 0) return renderNotFound();
+    const w = all[i];
+    setTitle(w.title); setNav('shuhua');
+    const yr = w.year && DATA.yearMap[w.year] ? '<a class="tag" href="#/year/' + w.year + '">' + w.year + '</a>' : '';
+    let h = '<p class="small muted"><a href="#/shuhua?id=' + w.id + '">← 書畫目錄</a> · ' + w.id + ' · ' + (w.id.startsWith('hh') ? '繪畫' : '書法') + '</p>' +
+      '<h1>' + esc(w.title) + '</h1>' +
+      '<p class="muted">' + esc(w.holder) + (w.no ? ' · ' + esc(w.no) : '') + (w.script ? ' · ' + esc(w.script) : '') + yr +
+      (w.status ? '<span class="tag warn">' + esc(w.status) + '</span>' : '') + '</p>';
+    if (w.image) {
+      const im = w.image, wide = im.w / im.h > 2.2;
+      h += '<figure class="sh-fig' + (wide ? ' wide' : '') + '"><div class="sh-scroll"><a href="' + im.file + '"><img src="' + im.file + '" width="' + im.w + '" height="' + im.h + '" alt="' + esc(w.title) + '"></a></div>' +
+        '<figcaption class="src">' + (wide ? '長卷自右向左展讀，可左右捲動；' : '') + '圖：<a href="' + esc(im.source) + '">' + esc(im.source_name) + '</a>（' + esc(im.via) + '），授權：' + shLicense(im.license) + '</figcaption></figure>';
+    } else {
+      h += '<p class="sh-noimg small muted">本站未存圖：未找到明確可自由使用的圖檔。請由下方館藏頁或出處連結觀看。</p>';
+    }
+    h += '<dl class="sh-dl small">';
+    if (w.formal && w.formal !== w.title) h += '<dt>館方定名</dt><dd>' + esc(w.formal) + '</dd>';
+    if (w.date) h += '<dt>年代</dt><dd>' + esc(w.date) + (w.year_basis ? ' <span class="src">' + esc(w.year_basis) + '</span>' : '') + '</dd>';
+    if (w.refs && w.refs.length) h += '<dt>著錄、參考</dt><dd>' + w.refs.map(esc).join('；') + '</dd>';
+    h += '</dl>';
+    if (w.notes && w.notes.length) h += '<h2 class="small">說明</h2><ul class="small sh-notes">' + w.notes.map((n) => '<li>' + esc(n.text) + ' <span class="src">——' + shSrc(n.src) + '</span></li>').join('') + '</ul>';
+    h += '<h2 class="small">外部連結</h2><ul class="small sh-links">';
+    if (w.url) h += '<li>館藏頁：<a href="' + esc(w.url) + '">' + esc(w.holder) + (w.no ? ' ' + esc(w.no) : '') + '</a></li>';
+    h += w.src.map((k) => '<li>所據：' + shSrc(k) + '</li>').join('');
+    if (w.image) h += '<li>圖檔頁：<a href="' + esc(w.image.source) + '">' + esc(w.image.source_name) + '</a></li>';
+    h += '</ul>';
+    const prev = all[i - 1], next = all[i + 1];
+    h += '<nav class="pager"><span>' + (prev ? '<a href="#/shuhua/' + prev.id + '">← ' + esc(prev.title) + '</a>' : '') + '</span>' +
+      '<span><a href="#/shuhua">目錄</a></span><span>' + (next ? '<a href="#/shuhua/' + next.id + '">' + esc(next.title) + ' →</a>' : '') + '</span></nav>';
+    app.innerHTML = h;
+    const sc = app.querySelector('.sh-fig.wide .sh-scroll');
+    if (sc) {
+      const toStart = () => { sc.scrollLeft = sc.scrollWidth; };
+      toStart(); sc.querySelector('img').addEventListener('load', toStart);
+    }
   }
 
   async function renderShuhua(params) {
@@ -373,7 +424,7 @@
       ['其他公私收藏', (w) => w.holder !== '國立故宮博物院（臺北）' && w.holder !== '故宮博物院（北京）']];
     const dated = D.calligraphy.concat(D.paintings).filter((w) => w.year).length;
     let h = '<h1>書畫</h1><div class="prose small">' +
-      '<p>蘇軾書法、繪畫目錄（第一版，只列目錄，圖版與詳細說明待補）。每條注明所據：收藏機構的館藏資料為先，其次為學術文章與報導；真偽、年代有異說者照錄說者與出處，本站不下判斷。書寫年代據款署紀年或館方考訂者，連到<a href="#/timeline">年表</a>該年（' + dated + ' 件）。</p>' +
+      '<p>蘇軾書法、繪畫目錄。點帖名開該件的獨立頁面：有可自由使用圖檔者（標「有圖」）顯示圖版並注明圖源與授權，其餘只列資料與館藏連結。每條注明所據：收藏機構的館藏資料為先，其次為學術文章與報導；真偽、年代有異說者照錄說者與出處，本站不下判斷。書寫年代據款署紀年或館方考訂者，連到<a href="#/timeline">年表</a>該年（' + dated + ' 件）。</p>' +
       '<p>目錄：<a href="#/shuhua?id=sec-mo">一、存世墨跡</a>（' + D.calligraphy.length + '）· <a href="#/shuhua?id=sec-hua">二、繪畫</a>（' + D.paintings.length + '）· <a href="#/shuhua?id=sec-ke">三、刻帖、碑刻</a> · <a href="#/shuhua?id=sec-zl">四、歷代著錄</a>（' + D.zhulu.length + '）</p></div>';
     h += '<h2 id="sec-mo">一、存世墨跡</h2><p class="small muted">臺北故宮部分據該院「典藏資料檢索」作者篩選「蘇軾」所得法書全部列出（含館方疑為倣作者、同文異本者）；帖名括號內為館方參考書目《故宮法書新編》所用名稱。其他收藏以張家偉、曹建〈蘇軾書法的公私收藏〉（2021）所列為綱，逐條另找館方資料或報導。</p>';
     groups.forEach(([g, f]) => {
@@ -391,7 +442,8 @@
     h += '<h3>碑刻</h3><ul class="small">' + D.beike.map((b) => '<li>' + esc(b.name) + '：' + esc(b.note) + '</li>').join('') + '</ul><p class="src">——' + shSrc('zhang2021') + '</p>';
     h += '<h2 id="sec-zl">四、歷代著錄</h2><p class="small">清卞永譽《式古堂書畫彙考》書卷十所錄蘇軾書跡篇題，照錄原題（含同卷「蘇氏一門諸帖」「二蘇諸帖」中的蘇軾各帖）。右欄為今存對應，只在篇題與內容明確相合時標出；空白者本目錄未見墨跡，或已佚，或待查。《石渠寶笈》《珊瑚網》等著錄待補。 <span class="src">——' + shSrc('sgt') + '</span></p>' +
       '<table class="small"><tr><th>著錄篇題</th><th>今存對應</th></tr>' + D.zhulu.map((z) => '<tr><td>' + esc(z.title) + '</td><td>' +
-      (z.extant ? (z.extant_url ? '<a href="' + esc(z.extant_url) + '">' + esc(z.extant) + '</a>' : esc(z.extant)) : '') + '</td></tr>').join('') + '</table>';
+      (z.extant ? (() => { const m = z.extant_url && shAll().find((w) => w.url === z.extant_url);
+        return m ? '<a href="#/shuhua/' + m.id + '">' + esc(z.extant) + '</a>' : z.extant_url ? '<a href="' + esc(z.extant_url) + '">' + esc(z.extant) + '</a>' : esc(z.extant); })() : '') + '</td></tr>').join('') + '</table>';
     h += '<h2>參考來源</h2><ul class="small">' + Object.keys(D.sources).map((k) => '<li>' + shSrc(k) + '</li>').join('') + '</ul>';
     app.innerHTML = h;
     const id = params.get('id');
@@ -418,7 +470,7 @@
     if (DATA.shuhua) {
       const sh = DATA.shuhua.calligraphy.concat(DATA.shuhua.paintings).filter((w) => w.year === y);
       if (sh.length) html += '<div class="refs year-works"><b>書畫（' + sh.length + '）</b><ul>' + sh.map((w) =>
-        '<li><a href="#/shuhua?id=' + w.id + '">' + esc(w.title) + '</a> <span class="muted small">' + esc(w.holder) + '</span>' +
+        '<li><a href="#/shuhua/' + w.id + '">' + esc(w.title) + '</a> <span class="muted small">' + esc(w.holder) + '</span>' +
         (w.status ? '<span class="tag warn">' + esc(w.status) + '</span>' : '') +
         ' <span class="src">' + esc([w.date, w.year_basis].filter(Boolean).join('；')) + '</span></li>').join('') + '</ul></div>';
     }
@@ -592,6 +644,7 @@
     else if (parts[0] === 'ci') renderCiList(params);
     else if (KINDS[parts[0]] && parts[1]) renderWork(parts[0], parts[1]);
     else if (KINDS[parts[0]]) renderWorkList(parts[0], params);
+    else if (parts[0] === 'shuhua' && parts[1]) renderShuhuaItem(parts[1]);
     else if (parts[0] === 'shuhua') renderShuhua(params);
     else if (parts[0] === 'timeline') renderTimeline();
     else if (parts[0] === 'year') renderYear(parseInt(parts[1], 10));
