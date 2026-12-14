@@ -1,8 +1,8 @@
-const VERSION = 'v442-2026-12-14';
+const VERSION = 'v443-2026-12-14';
 const SHELL = [
   './', 'index.html', 'style.css', 'js/app.js', 'favicon.svg', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'img/bamboo-bg.jpg', 'img/bamboo-bg-portrait.jpg', 'img/title-jizi.png', 'img/title-jizi@2x.png', 'img/su-shi-zhao-mengfu.jpg', 'img/su-shi-xingji-li-changsheng.jpg',
-  'data/ci.json', 'data/timeline.json', 'data/places.json', 'data/people.json', 'data/basemap.json'
+  'data/ci.json', 'data/timeline.json', 'data/places.json', 'data/people.json'
 ];
 
 self.addEventListener('install', (e) => {

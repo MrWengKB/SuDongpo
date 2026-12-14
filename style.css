@@ -328,3 +328,13 @@ h1, h2, .wt, .yx-list li, .yx-excl li, .zt-q blockquote, .preface, .title-attach
 .xingji-list i { display: inline-block; width: .8em; height: .8em; border-radius: 2px; margin-right: .4em; vertical-align: -.05em; }
 .placetable .sw { display: inline-block; width: .8em; height: .8em; border-radius: 2px; margin-right: .4em; vertical-align: -.05em; }
 .placetable td:nth-child(-n+2) { white-space: nowrap; }
+.xj-inner { position: relative; width: 100%; max-width: 900px; margin: 0 auto; }
+.xj-inner img { max-width: 100% !important; width: 100% !important; cursor: zoom-in; }
+.xj-inner.zoomed { width: 200%; max-width: none; }
+.xj-inner.zoomed img { cursor: zoom-out; }
+.xj-inner .hs { position: absolute; width: 22px; height: 22px; margin: -11px 0 0 -11px; border-radius: 50%; border: 2px solid var(--c); box-shadow: 0 0 0 1px #fff; background: transparent; opacity: .75; text-decoration: none; }
+.xj-inner .hs span { display: none; position: absolute; left: 50%; bottom: 120%; transform: translateX(-50%); white-space: nowrap; font-size: .75rem; background: #fff; border: 1px solid var(--line); padding: 0 .3em; color: #000; }
+.xj-inner .hs:hover, .xj-inner .hs.sel { opacity: 1; background: color-mix(in srgb, var(--c) 25%, transparent); border-width: 3px; }
+.xj-inner .hs:hover span, .xj-inner .hs.sel span { display: block; }
+.map-panel:empty { display: none; }
+@media (max-width: 640px) { .xj-inner .hs { width: 13px; height: 13px; margin: -6.5px 0 0 -6.5px; border-width: 1.5px; } }

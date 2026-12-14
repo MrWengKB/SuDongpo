@@ -93,9 +93,6 @@
     };
     return { order, spans: (p) => spans(yrs[p] || []) };
   }
-  const XINGJI_FIG = '<figure class="xingji"><div class="xingji-box"><img id="xjimg" src="img/su-shi-xingji-li-changsheng.jpg" width="1269" height="1524" alt="蘇軾一生行跡圖（李常生參考譚其驤《中國歷史地圖集》繪製）"></div>' +
-    '<figcaption class="src">李常生參考譚其驤《中國歷史地圖集》繪製（2018），見《蘇軾行蹤考》第一篇〈緒論〉頁 12 圖 01004「蘇軾一生概略行走路線及為官、居住參考圖」（電子書，2019）；出處：<a href="https://book.douban.com/subject/34810992/discussion/616414384/">豆瓣〈李常生：《蘇軾行蹤考》自序〉</a>。作者說明此書電子檔供研究者下載參考使用。點圖放大，再點還原。</figcaption></figure>';
-
   function renderProgress() {
     setTitle('建設進度'); setNav('');
     const n = (k, f) => (DATA[k] || []).filter(f).length;
@@ -110,7 +107,7 @@
       '<li><b>年表</b>：1037–1101 逐年，事件 ' + DATA.timeline.reduce((m, t) => m + t.events.length, 0) + ' 條，已核 ' + tlCount('已核') + '、有出入 ' + tlCount('有出入') + '。依據《宋史》本傳與本紀、《續資治通鑑長編》、王宗稷《東坡先生年譜》及蘇軾表狀詩文的紀年與署銜；二手資料只作參照。</li>' +
       '<li><b>時人</b>（2026-12-14）：<a href="#/shiren">時人紀念、評價蘇軾之文</a>，蘇轍墓誌銘與祭文、門人祭文像贊、歐陽修等書信、黃庭堅等題跋，全文自維基文庫四庫全書本截取；另有短評一頁。</li>' +
       '<li><b>書畫</b>：<a href="#/shuhua">書畫目錄</a>列存世墨跡、傳世畫作、刻帖碑刻及《式古堂書畫彙考》著錄篇題，各條注明出處；有紀年者連到年表。</li>' +
-      '<li><b>行跡與人物</b>：<a href="#/map">行跡</a>（李常生〈蘇軾一生行跡圖〉及本站年表地點圖）' + DATA.places.length + ' 處地點；<a href="#/people">人物</a> ' + DATA.people.length + ' 人，簡介引維基百科（繁體版）。</li>' +
+      '<li><b>行跡與人物</b>：<a href="#/map">行跡</a>（李常生〈蘇軾一生行跡圖〉，圖上可點各地）' + DATA.places.length + ' 處地點；<a href="#/people">人物</a> ' + DATA.people.length + ' 人，簡介引維基百科（繁體版）。</li>' +
       '<li><b>待做</b>：意象與主題；依孔凡禮《蘇軾年譜》等補繫未繫年作品。</li></ul>';
   }
 
@@ -859,39 +856,48 @@
 
 
   /* ---------- 行跡地圖 ---------- */
-  async function renderMap(sel) {
+  // 李常生圖上各地圓點位置（原圖 1269×1524 像素，據圖中地名標記逐一量取）
+  const XJ_W = 1269, XJ_H = 1524;
+  const XJ_PTS = {
+    meishan: [193, 714], bianjing: [736, 369], fengxiang: [380, 407], hangzhou: [1091, 599],
+    mizhou: [991, 247], xuzhou: [884, 380], huzhou: [1081, 573], huangzhou: [805, 628],
+    jinling: [1001, 502], changzhou: [1062, 516], dengzhou: [1025, 130], yingzhou: [803, 457],
+    yangzhou: [1035, 481], dingzhou: [741, 91], huizhou: [841, 1118], danzhou: [552, 1357],
+  };
+  function placeDetail(id) {
+    const p = DATA.placeById[id];
+    if (!p) return '';
+    let h = '<h2>' + esc(p.song_name) + '</h2><p class="small muted">今' + esc(p.modern_name) + '</p>' +
+      '<p>在此年份（據本站年表）：' + p.years.map((y) => '<a href="#/year/' + y + '">' + y + '</a>').join('、') + '</p>';
+    const works = DATA.ci.filter((w) => w.place === p.id);
+    if (works.length) h += '<p class="small">繫於此地之詞：' + works.map((w) => '<a href="#/ci/' + w.id + '">' + esc(w.title) + '</a>').join('、') + '</p>';
+    return h;
+  }
+  function renderMap(sel) {
     setTitle('行跡'); setNav('map');
-    if (!DATA.basemap) DATA.basemap = await fetch('data/basemap.json').then((r) => r.json());
-    const bm = DATA.basemap;
-    const pts = bm.route.map((r) => DATA.placeById[r.place]);
-    const line = 'M' + pts.map((p) => p.x + ',' + p.y).join('L');
-    const dots = DATA.places.map((p) => {
-      const r = 4 + Math.sqrt(p.years.length) * 2.2;
-      return '<a href="#/map/' + p.id + '"><g class="pt' + (sel === p.id ? ' sel' : '') + '"><circle cx="' + p.x + '" cy="' + p.y + '" r="' + r.toFixed(1) + '" fill="' + (PLACE_COLORS[p.id] || '#666') + '"/>' +
-        '<text x="' + (p.x + r + 3) + '" y="' + (p.y + 4) + '">' + esc(p.song_name.replace(/（.*）/, '')) + '</text></g></a>';
+    const ps = placeSpans();
+    const hs = ps.order.filter((id) => XJ_PTS[id]).map((id) => {
+      const [x, y] = XJ_PTS[id];
+      return '<a class="hs' + (sel === id ? ' sel' : '') + '" data-id="' + id + '" href="#/map/' + id + '" title="' + esc(placeName(id)) + '" style="left:' + (x / XJ_W * 100).toFixed(2) + '%;top:' + (y / XJ_H * 100).toFixed(2) + '%;--c:' + (PLACE_COLORS[id] || '#666') + '"><span>' + esc(placeName(id).replace(/（.*）/, '')) + '</span></a>';
     }).join('');
-    const svg = '<svg class="map" viewBox="0 0 ' + bm.width + ' ' + bm.height + '" role="img" aria-label="蘇軾行跡圖">' +
-      '<rect width="100%" height="100%" class="sea"/><path class="land" d="' + bm.land + '"/><path class="lake" d="' + bm.lakes + '"/><path class="river" d="' + bm.rivers + '"/>' +
-      '<path class="route" d="' + line + '"/>' + dots + '</svg>';
-    let panel;
-    const p = DATA.placeById[sel];
-    if (p) {
-      panel = '<h2>' + esc(p.song_name) + '</h2><p class="small muted">今' + esc(p.modern_name) + '；座標據' + esc(p.coord_source) + (p.coord_note ? '（' + esc(p.coord_note) + '）' : '') + '</p>' +
-        '<p>在此年份（據本站年表）：' + p.years.map((y) => '<a href="#/year/' + y + '">' + y + '</a>').join('、') + '</p>';
-      const works = DATA.ci.filter((w) => w.place === p.id);
-      if (works.length) panel += '<p class="small">繫於此地之詞：' + works.map((w) => '<a href="#/ci/' + w.id + '">' + esc(w.title) + '</a>').join('、') + '</p>';
-    } else {
-      const ps = placeSpans();
-      panel = '<p class="small muted">點地名查看所在年份與繫於此地之詞。路線按本站年表逐年地點先後連綫，僅示次序，非實際行程。</p>' +
-        '<table class="small placetable"><tr><th>地名（按初到之年）</th><th>今地</th><th>所在年份</th></tr>' + ps.order.map((id) => { const q = DATA.placeById[id]; return '<tr><td><i class="sw" style="background:' + (PLACE_COLORS[id] || '#ccc') + '"></i><a href="#/map/' + id + '">' + esc(q.song_name) + '</a></td><td>' + esc(q.modern_name) + '</td><td>' + ps.spans(id) + '</td></tr>'; }).join('') + '</table>';
-    }
+    const table = '<table class="small placetable"><tr><th>地名（按初到之年）</th><th>今地</th><th>所在年份</th></tr>' + ps.order.map((id) => { const q = DATA.placeById[id]; return '<tr><td><i class="sw" style="background:' + (PLACE_COLORS[id] || '#ccc') + '"></i><a href="#/map/' + id + '" data-id="' + id + '">' + esc(q.song_name) + '</a></td><td>' + esc(q.modern_name) + '</td><td>' + ps.spans(id) + '</td></tr>'; }).join('') + '</table>';
     app.innerHTML = '<h1>行跡</h1>' +
-      '<h2>蘇軾一生行跡圖（李常生）</h2>' + XINGJI_FIG +
-      '<h2 id="sitemap">本站年表地點圖</h2>' + svg + '<div class="map-panel">' + panel + '</div>' +
-      '<p class="small muted">底圖：' + esc(bm.source) + '。今地座標取維基百科各條目（CC BY-SA 4.0）。居留年份由<a href="#/timeline">年表</a>計算；年表各條核查狀態見年表頁。李常生原圖的路線、地點以原圖為準。</p>';
-    const img = document.getElementById('xjimg');
-    img.addEventListener('click', () => img.classList.toggle('zoomed'));
-    if (sel) document.getElementById('sitemap').scrollIntoView();
+      '<figure class="xingji"><div class="xingji-box"><div class="xj-inner" id="xjinner"><img id="xjimg" src="img/su-shi-xingji-li-changsheng.jpg" width="1269" height="1524" alt="蘇軾一生行跡圖（李常生參考譚其驤《中國歷史地圖集》繪製）">' + hs + '</div></div>' +
+      '<figcaption class="src">〈蘇軾一生行跡圖〉，李常生參考譚其驤《中國歷史地圖集》繪製（2018），見《蘇軾行蹤考》第一篇〈緒論〉頁 12 圖 01004「蘇軾一生概略行走路線及為官、居住參考圖」（電子書，2019）；出處：<a href="https://book.douban.com/subject/34810992/discussion/616414384/">豆瓣〈李常生：《蘇軾行蹤考》自序〉</a>。作者說明此書電子檔供研究者下載參考使用。圖上加圈之 16 處為本站年表所列居留之地，點圈查看年份與詞作；點圖空白處放大，再點還原。</figcaption></figure>' +
+      '<div class="map-panel" id="mappanel">' + placeDetail(sel) + '</div>' + table +
+      '<p class="small muted">居留年份由<a href="#/timeline">年表</a>計算；年表各條核查狀態見年表頁。圖中路線、地點以李常生原圖為準。</p>';
+    const inner = document.getElementById('xjinner');
+    document.getElementById('xjimg').addEventListener('click', () => inner.classList.toggle('zoomed'));
+    const show = (id, scroll) => {
+      inner.querySelectorAll('.hs').forEach((a) => a.classList.toggle('sel', a.dataset.id === id));
+      const panel = document.getElementById('mappanel');
+      panel.innerHTML = placeDetail(id);
+      history.replaceState(null, '', '#/map/' + id);
+      if (scroll) panel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    };
+    app.querySelectorAll('a[data-id]').forEach((a) => a.addEventListener('click', (e) => {
+      e.preventDefault(); show(a.dataset.id, true);
+    }));
   }
 
   /* ---------- 人物 ---------- */
