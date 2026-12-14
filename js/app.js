@@ -150,8 +150,8 @@
     const prev = DATA.ci[idx - 1], next = DATA.ci[idx + 1];
     const yearInfo = (w.year
       ? '<a href="#/year/' + w.year + '">' + w.year + '（' + esc(DATA.yearMap[w.year].era) + '）</a>' + (w.year_disputed ? '<span class="tag warn">存疑</span>' : '') +
-        '<br><span class="src">' + esc(w.year_note || '') + '</span>'
-      : '<span class="muted">待繫年</span>' + (w.year_note ? '<br><span class="src">' + esc(w.year_note) + '</span>' : '')) +
+        '<br><span class="src">' + linkYears(esc(w.year_note || '')) + '</span>'
+      : '<span class="muted">待繫年</span>' + (w.year_note ? '<br><span class="src">' + linkYears(esc(w.year_note)) + '</span>' : '')) +
       (w.year_alt && w.year_alt.length ? '<br><span class="muted small">另說：' + w.year_alt.map((a) => '<a href="#/year/' + a.year + '">' + a.year + '</a>（' + esc(a.note) + '）').join('；') + '</span>' : '');
     const placeInfo = w.place
       ? esc(placeName(w.place)) + ' <span class="muted">' + esc(w.place_note || '') + '</span>'
@@ -269,8 +269,8 @@
     const yearInfo = (w.year
       ? '<a href="#/year/' + w.year + '">' + w.year + '（' + esc(DATA.yearMap[w.year].era) + '）</a>' + (w.year_disputed ? '<span class="tag warn">存疑</span>' : '') +
         (w.year_basis ? ' <span class="src">據' + esc(w.year_basis) + '</span>' : '')
-      : '<span class="muted">' + (w.year_range ? '約 ' + w.year_range.join('–') + ' 年間（未定）' : '待繫年') + '</span>') +
-      (w.year_note ? '<br><span class="src">' + esc(w.year_note) + '</span>' : '') +
+      : '<span class="muted">' + (w.year_range ? '約 ' + linkYears(w.year_range.join('–')) + ' 年間（未定）' : '待繫年') + '</span>') +
+      (w.year_note ? '<br><span class="src">' + linkYears(esc(w.year_note)) + '</span>' : '') +
       (w.year_alt && w.year_alt.length ? '<br><span class="muted small">另說：' + w.year_alt.map((a) => '<a href="#/year/' + a.year + '">' + a.year + '</a>（' + esc(a.note) + '）').join('；') + '</span>' : '');
     let variants = '';
     if (false) {
@@ -329,6 +329,11 @@
     }));
   }
 
+  // 文字中的公元年份（1037–1101）連到年表該年頁面
+  function linkYears(html) {
+    return html.replace(/(^|[^\d#\/])(10[3-9]\d|110[01])(?!\d)/g, (m, pre, y) =>
+      DATA.yearMap && DATA.yearMap[+y] ? pre + '<a href="#/year/' + y + '">' + y + '</a>' : m);
+  }
   const JJ_NAME = { '《全宋詩》（chinese-poetry 數據）': '《全宋詩》', '《全宋詞》（chinese-poetry 數據）': '《全宋詞》',
     '《東坡全集》補遺（維基文庫）': '《東坡全集》補遺', 'Werneror/Poetry 本': 'Werneror/Poetry 本', '《東坡全集》維基文庫標點本': '維基文庫標點本《東坡全集》' };
   function jjName(s) { return JJ_NAME[s] || s.replace(/^維基文庫〈(.*)〉$/, '維基文庫本〈$1〉'); }
@@ -357,9 +362,9 @@
       (w.status ? '<span class="tag warn">' + esc(w.status) + '</span>' : '') +
       '<div class="small">' + esc(w.holder) + (w.no ? ' · ' + esc(w.no) : '') + (w.script ? ' · ' + esc(w.script) : '') +
       (w.formal && w.formal !== w.title ? ' · <span class="muted">館方定名：' + esc(w.formal) + '</span>' : '') + '</div>';
-    if (w.date) h += '<div class="small">年代：' + esc(w.date) + (w.year_basis ? ' <span class="src">' + esc(w.year_basis) + '</span>' : '') + '</div>';
+    if (w.date) h += '<div class="small">年代：' + linkYears(esc(w.date)) + (w.year_basis ? ' <span class="src">' + linkYears(esc(w.year_basis)) + '</span>' : '') + '</div>';
     if (w.refs && w.refs.length) h += '<div class="small muted">著錄、參考：' + w.refs.map(esc).join('；') + '</div>';
-    if (w.notes && w.notes.length) h += '<ul class="small sh-notes">' + w.notes.map((n) => '<li>' + esc(n.text) + ' <span class="src">——' + shSrc(n.src) + '</span></li>').join('') + '</ul>';
+    if (w.notes && w.notes.length) h += '<ul class="small sh-notes">' + w.notes.map((n) => '<li>' + linkYears(esc(n.text)) + ' <span class="src">——' + shSrc(n.src) + '</span></li>').join('') + '</ul>';
     h += '<div class="src">所據：' + w.src.map(shSrc).join('；') + '</div></div></li>';
     return h;
   }
@@ -394,10 +399,10 @@
     }
     h += '<dl class="sh-dl small">';
     if (w.formal && w.formal !== w.title) h += '<dt>館方定名</dt><dd>' + esc(w.formal) + '</dd>';
-    if (w.date) h += '<dt>年代</dt><dd>' + esc(w.date) + (w.year_basis ? ' <span class="src">' + esc(w.year_basis) + '</span>' : '') + '</dd>';
+    if (w.date) h += '<dt>年代</dt><dd>' + linkYears(esc(w.date)) + (w.year_basis ? ' <span class="src">' + linkYears(esc(w.year_basis)) + '</span>' : '') + '</dd>';
     if (w.refs && w.refs.length) h += '<dt>著錄、參考</dt><dd>' + w.refs.map(esc).join('；') + '</dd>';
     h += '</dl>';
-    if (w.notes && w.notes.length) h += '<h2 class="small">說明</h2><ul class="small sh-notes">' + w.notes.map((n) => '<li>' + esc(n.text) + ' <span class="src">——' + shSrc(n.src) + '</span></li>').join('') + '</ul>';
+    if (w.notes && w.notes.length) h += '<h2 class="small">說明</h2><ul class="small sh-notes">' + w.notes.map((n) => '<li>' + linkYears(esc(n.text)) + ' <span class="src">——' + shSrc(n.src) + '</span></li>').join('') + '</ul>';
     h += '<h2 class="small">外部連結</h2><ul class="small sh-links">';
     if (w.url) h += '<li>館藏頁：<a href="' + esc(w.url) + '">' + esc(w.holder) + (w.no ? ' ' + esc(w.no) : '') + '</a></li>';
     h += w.src.map((k) => '<li>所據：' + shSrc(k) + '</li>').join('');
