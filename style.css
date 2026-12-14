@@ -302,3 +302,5 @@ th { color: var(--muted); font-weight: 400; }
 .zt-q li { margin: 0 0 1.1rem; }
 .zt-q blockquote { margin: 0; padding: .1rem 0 .1rem .9rem; border-left: 3px solid var(--line); }
 .zt-q .src { margin-left: .9rem; }
+.yx-grid b { position: relative; }
+.yx-grid sup { position: absolute; left: 100%; top: -.2em; font-size: .6em; }

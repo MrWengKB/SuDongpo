@@ -619,7 +619,7 @@
     Object.keys(YX_GROUPS).forEach((g) => {
       const items = d.items.filter((s) => s.group === g);
       h += '<h2>' + g + '、' + YX_GROUPS[g][0] + '（' + items.length + '）</h2><p class="muted small">' + YX_GROUPS[g][1] + (g === '甲' ? '帶 * 者同時合乎特色意象的標準。' : '') + '</p>' +
-        '<ul class="yx-grid">' + items.map((s) => '<li><a href="#/yixiang/' + encodeURIComponent(s.term) + '"><b>' + esc(s.term) + '</b>' + (g === '甲' && s.distinct ? '*' : '') +
+        '<ul class="yx-grid">' + items.map((s) => '<li><a href="#/yixiang/' + encodeURIComponent(s.term) + '"><b>' + esc(s.term) + (g === '甲' && s.distinct ? '<sup>*</sup>' : '') + '</b>' +
           '<span>' + s.total + '</span></a></li>').join('') + '</ul>';
     });
     h += '<h2>選取方法</h2><ol class="small prose">' +
