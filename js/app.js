@@ -186,7 +186,9 @@
         .map((v, i) => '<button class="link' + (i ? '' : ' on') + '" data-view="' + v[0] + '">' + v[1] + '</button>').join(' · ') +
       '<br><span class="src">' + (w.source_main ? '底本：' + esc(w.source_main.name) + (w.source_main.note ? '（' + esc(w.source_main.note) + '）' : '') + '。' : '') + esc(w.glyph_note || '') + '</span>' +
       (w.punct_by_cipai ? '<br><span class="src">' + esc(w.punct_by_cipai) + '。</span>' : '') +
+      (w.punct_by_stanza ? '<br><span class="src">' + esc(w.punct_by_stanza) + '。</span>' : '') +
       (w.punct_note ? '<br><span class="tag warn">標點待補</span> <span class="src">' + esc(w.punct_note) + '</span>' : '') + '</p>') +
+      (w.jiju ? '<p class="src">集句出處（朱本句下小字注）：' + w.jiju.map((j) => esc(j[0]) + '（' + esc(j[1]) + '）').join('；') + '。</p>' : '') +
       jiaojiHtml(w) +
       (w.zhu_jiao ? '<p class="src">朱本原校語、案語（照錄，無標點）：' + esc(w.zhu_jiao) + '</p>' : '') +
       (function () {
@@ -354,7 +356,7 @@
   function jjName(s) { return JJ_NAME[s] || s.replace(/^維基文庫〈(.*)〉$/, '維基文庫本〈$1〉'); }
   function jiaojiHtml(w) {
     if (!w.jiaoji || !w.jiaoji.length) return '';
-    return '<h2 class="small">校記</h2><ol class="jiaoji">' + w.jiaoji.map((j) => '<li>' + esc(j.context) + '：' +
+    return '<h2 class="small">校記</h2><ol class="jiaoji">' + w.jiaoji.map((j) => j.whole ? '<li>' + esc(j.context) + '：' + j.sources.map((x) => esc(jjName(x))).join('、') + '整段作「' + esc(j.other) + '」</li>' : '<li>' + esc(j.context) + '：' +
       j.sources.map((x) => esc(jjName(x))).join('、') + (j.other ? '又作「' + esc(j.other) + '」' : '無「' + esc(j.siku) + '」') + (j.siku ? '' : '（底本無此字）') + '。</li>').join('') +
       '</ol><p class="src">以底本為準；〔〕內為底本文字，他本異文列出備考（同字異體不出校）。</p>';
   }

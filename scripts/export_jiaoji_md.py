@@ -19,6 +19,8 @@ def src(ss): return '、'.join(SHORT.get(s, re.sub(r'^維基文庫〈(.*)〉$', 
 def clip(t, n=24):
     return t if len(t) <= n else t[:12] + '……' + t[-6:] + f'（共 {len(t)} 字）'
 def line(j):
+    if j.get('whole'):
+        return '- ' + j['context'] + '：' + src(j['sources']) + '整段作「' + j['other'] + '」'
     ctx = j['context']
     m = re.search(r'〔(.*?)〕', ctx)
     pre, post = (ctx[:m.start()], ctx[m.end():]) if m else (ctx, '')

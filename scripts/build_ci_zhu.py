@@ -30,8 +30,49 @@ def zhu_bodies():
         parts = re.split(r'\n\s*\n', e, maxsplit=1)
         head = parts[0].split('\n')
         body = parts[1] if len(parts) == 2 else '\n'.join(head[1:])
-        out.append(body.replace('\n', '').replace('　', ''))
+        # Gutenberg 本以「？」標原書無法錄入之字，改作 □；半形空格（校語前）去掉
+        out.append(body.replace('\n', '').replace('　', '').replace(' ', '').replace('？', '□'))
     return out
+
+
+MARK = r'元本|毛本|傅本|曾本|宋本|紀年錄|紀年綠|王案|總案|詩集|右[一二三四五六七八九十]+首'
+# 朱本集句詞於每句下以小字注出處詩人；Gutenberg 本排成正文同行，須分出
+JIJU_POETS = ['劉禹錫', '李商隱', '白居易', '杜牧', '杜甫', '許渾', '吳融', '鄭谷', '韓偓', '韓愈', '崔塗', '李白', '王維', '溫庭筠', '杜荀鶴', '羅隱', '元稹', '劉長卿']
+
+
+def split_jiju(flat):
+    """朱本集句詞：正文每句後緊接出處詩人名。回傳（去掉詩人名的正文＋其後校語, [(句, 詩人)]）；非集句回傳 (flat, None)。"""
+    m = re.search(MARK, flat)
+    body, tail = (flat[:m.start()], flat[m.start():]) if m else (flat, '')
+    pat = '|'.join(JIJU_POETS)
+    hits = list(re.finditer(pat, body))
+    if len(hits) < 4 or hits[-1].end() != len(body):  # 集句詞句句有注，且末句之後即為注
+        return flat, None
+    out, pairs, k = [], [], 0
+    for h in hits:
+        seg = body[k:h.start()]
+        if seg:
+            pairs.append([seg[2:] if len(seg) == 9 else seg, h.group(0)])  # 「二字句＋七字句」，二字為東坡自作
+            out.append(seg)
+        k = h.end()
+    return ''.join(out) + tail, pairs
+
+
+def stanza_punct(body, ins):
+    """雙調詞下闋整段對不上全宋詞（如全宋詞所收為毛本異文），沒有標點：上下闋字數相同時，按上闋的斷句補上。"""
+    n = len(body)
+    S = n // 2
+    if n % 2 or S < 10:
+        return ins, False
+    first = {i: v for i, v in ins.items() if i < S - 1}
+    if len(first) < 3 or any(i >= S for i in ins):
+        return ins, False
+    ins = {i: v for i, v in ins.items() if i < S}
+    ins.setdefault(S - 1, '。\n')
+    for i in range(S):
+        if i in ins:
+            ins[i + S] = ins[i]
+    return ins, True
 
 
 def chars(t):
@@ -107,28 +148,42 @@ def main():
     for w in ci:
         if w.get('buyi'):
             continue
-        for k in ('jiaoji', 'zhu_jiao', 'source_main', 'text_cur', 'punct_note'):
+        for k in ('jiaoji', 'zhu_jiao', 'source_main', 'text_cur', 'punct_note', 'punct_by_cipai', 'punct_by_stanza'):
             w.pop(k, None)
-        qsc = '\n'.join(w.get('text_base') or w['text'])           # 全宋詞（底本 chinese-poetry 轉繁）
-        wer = '\n'.join(w['text']) if w.get('source2') else None     # 原定本＝校本讀法
+        # 全宋詞原文只在第一次執行時取（build_ci 剛產出時），之後存於 text_qsc_src，重跑不受已改正文污染
+        if 'text_qsc_src' not in w:
+            w['text_qsc_src'] = w.get('text_base') or w['text']
+            w['text_wer_src'] = w['text'] if w.get('source2') else None
+        qsc = '\n'.join(w['text_qsc_src'])                          # 全宋詞（底本 chinese-poetry 轉繁）
+        wer = '\n'.join(w['text_wer_src']) if w.get('text_wer_src') else None  # 原定本＝校本讀法
         bp = buyi_page.get(w['id'])
-        w['text_qsc'] = w.get('text_base') or w['text']
+        w['text_qsc'] = w['text_qsc_src']
+        w.pop('jiju', None)
         base_name = None
         if w.get('zhu'):
             flat = bodies[w['zhu']['order'] - 1]
+            flat, jiju = split_jiju(flat)
+            if jiju:
+                w['jiju'] = jiju
             ins, cov, last = rebase(flat, qsc)
             if cov >= 0.6:
                 nq = len(chars(qsc))
-                mk = [m.start() for m in re.finditer(r'元本|毛本|傅本|曾本|宋本|紀年錄|紀年綠|王案|總案|詩集', flat) if m.start() >= 0.8 * nq]
+                mk = [m.start() for m in re.finditer(MARK, flat) if m.start() >= 0.8 * nq]
                 if mk and mk[0] <= last:  # 對齊誤入校語，截在第一個校語標記前
                     last = mk[0] - 1
                     ins = {i: v for i, v in ins.items() if i <= last}
                 body = flat[:last + 1]
                 tail = flat[last + 1:]
-                m = re.search(r'元本|毛本|傅本|曾本|宋本|詩集|一作|王案|紀年錄|紀年綠|總案|案|編|題', tail)
+                m = re.search(r'元本|毛本|傅本|曾本|宋本|詩集|一作|王案|紀年錄|紀年綠|總案|右[一二三四五六七八九十]+首|案|編|題', tail)
                 if m and 0 < m.start() <= 3:  # 正文末幾字全宋詞無，仍屬正文
                     body, tail = body + tail[:m.start()], tail[m.start():]
                 lost = rebase.lost
+                ins, filled_by_stanza = stanza_punct(body, ins)
+                if filled_by_stanza:
+                    w['punct_by_stanza'] = '下闋與全宋詞整段不同（全宋詞所收為他本異文），朱本下闋標點按本詞上闋句式補定'
+                    lost = 0
+                else:
+                    w.pop('punct_by_stanza', None)
                 if lost and bp:  # 全宋詞標點有移不進的（多因用字不同），以補遺本的標點補在全宋詞未覆蓋的字後
                     ins_b, _, _ = rebase(flat, bp[1])
                     filled = 0
@@ -180,13 +235,24 @@ def main():
             base_name, base = QSC, [c for _, c in chars(qsc)]
             stats['全宋詞'] += 1
         wit = [(QSC, qsc), (WER, wer), (BUYI, bp[1] if bp else None)]
-        w['jiaoji'] = notes_against(list(base), [x for x in wit if x[0] != base_name])
+        wit = [x for x in wit if x[0] != base_name]
+        if w.get('punct_by_stanza'):  # 下闋他本整段不同：上闋逐字出校，下闋整段出一條
+            S = len(base) // 2
+            w['jiaoji'] = notes_against(list(base[:S]), wit)
+            qc = chars(qsc)
+            alt = ''.join(c for _, c in qc[S:])
+            alt_p = qsc[qc[S][0]:].replace('\n', '') if len(qc) > S else alt  # 帶全宋詞標點
+            srcs = [nm for nm, t in wit if t and alt[:4] in ''.join(c for _, c in chars(t))]
+            if srcs:
+                w['jiaoji'].append({'siku': ''.join(base[S:]), 'other': alt_p, 'sources': srcs, 'context': '下闋', 'whole': True})
+        else:
+            w['jiaoji'] = notes_against(list(base), wit)
         w['variants_qsc'] = w.get('variants')  # 舊的兩本對校記錄（全宋詞 vs Werneror），保留備查
         w['variants'] = []
         w['variants_status'] = '以朱本為準，他本異文列為校記（主人 2026-12-13 決定）'
         w.pop('buyi_jiao', None)
     stats['標點有缺'] = sum(1 for w in ci if w.get('punct_note'))
-    json.dump(ci, open(p, 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
+    json.dump(ci, open(p, 'w', encoding='utf8'), ensure_ascii=False, indent=1)
     from collections import Counter
     c = Counter(s for w in ci for j in (w.get('jiaoji') or []) for s in j['sources'])
     n = sum(len(w.get('jiaoji') or []) for w in ci)
