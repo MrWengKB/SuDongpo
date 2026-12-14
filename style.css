@@ -326,3 +326,5 @@ h1, h2, .wt, .yx-list li, .yx-excl li, .zt-q blockquote, .preface, .title-attach
 .xingji-list { list-style: none; padding: 0; columns: 2 18rem; }
 .xingji-list li { margin: 0 0 .4rem; break-inside: avoid; }
 .xingji-list i { display: inline-block; width: .8em; height: .8em; border-radius: 2px; margin-right: .4em; vertical-align: -.05em; }
+.placetable .sw { display: inline-block; width: .8em; height: .8em; border-radius: 2px; margin-right: .4em; vertical-align: -.05em; }
+.placetable td:nth-child(-n+2) { white-space: nowrap; }

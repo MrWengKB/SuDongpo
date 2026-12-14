@@ -70,15 +70,15 @@
       '<div class="home">' +
       '<figure class="portrait"><img src="img/su-shi-zhao-mengfu.jpg" width="750" height="1766" alt="趙孟頫繪蘇軾像">' +
       '<figcaption class="src">元·趙孟頫繪蘇軾像（〈赤壁二賦〉冊前）。圖：<a href="https://commons.wikimedia.org/wiki/File:Su_shi.jpg">Wikimedia Commons</a>，公有領域。</figcaption></figure>' +
-      '<section class="lifecol"><h2>一生行跡 <a class="small" href="#/xingji">行跡圖</a></h2><p class="muted small">每格一年（1037–1101），顏色為該年所在之地；地名按初到之年排列。點擊進入該年。</p>' +
+      '<section class="lifecol"><h2>一生行跡 <a class="small" href="#/map">行跡圖</a></h2><p class="muted small">每格一年（1037–1101），顏色為該年所在之地；地名按初到之年排列。點擊進入該年。</p>' +
       '<div class="vlife"><div class="vbar">' + cells + '</div><ol class="vlegend">' + legend + '</ol></div>' +
       epigraph + '</section></div>' +
       '<p class="home-foot small"><a href="#/progress">建設進度</a> · <a href="#/about">凡例</a></p>';
   }
 
   /* ---------- 建設進度 ---------- */
-  /* ---------- 一生行跡圖（李常生製作） ---------- */
-  function renderXingji() {
+  /* ---------- 一生行跡圖（李常生製作），併入行跡頁 ---------- */
+  function placeSpans() {
     const first = {}, yrs = {};
     DATA.timeline.forEach((t) => t.place.forEach((p) => {
       if (!(p in first)) first[p] = t.year;
@@ -91,15 +91,10 @@
       ys.forEach((y) => { const l = out[out.length - 1]; if (l && y === l[1] + 1) l[1] = y; else out.push([y, y]); });
       return out.map(([a, b]) => '<a href="#/year/' + a + '">' + a + '</a>' + (b > a ? '–<a href="#/year/' + b + '">' + b + '</a>' : '')).join('、');
     };
-    document.title = '一生行跡圖 · 吟嘯且徐行';
-    app.innerHTML = '<article><h1>蘇軾一生行跡圖</h1>' +
-      '<figure class="xingji"><div class="xingji-box"><img id="xjimg" src="img/su-shi-xingji-li-changsheng.jpg" width="1269" height="1524" alt="蘇軾一生行跡圖（李常生參考譚其驤《中國歷史地圖集》繪製）"></div>' +
-      '<figcaption class="src">李常生參考譚其驤《中國歷史地圖集》繪製（2018），見《蘇軾行蹤考》第一篇〈緒論〉頁 12 圖 01004「蘇軾一生概略行走路線及為官、居住參考圖」（電子書，2019）；出處：<a href="https://book.douban.com/subject/34810992/discussion/616414384/">豆瓣〈李常生：《蘇軾行蹤考》自序〉</a>。作者說明此書電子檔供研究者下載參考使用。點圖放大，再點還原。</figcaption></figure>' +
-      '<h2>所到之地（按初到之年）</h2><ol class="xingji-list">' + order.map((p) => '<li><i style="background:' + (PLACE_COLORS[p] || '#ccc') + '"></i><a href="#/map/' + p + '">' + esc(placeName(p)) + '</a>：' + spans(yrs[p]) + '</li>').join('') + '</ol>' +
-      '<p class="small muted">地名與年份據本站<a href="#/timeline">年表</a>（每年列所在之地）；圖中路線、地點以李常生原圖為準。</p></article>';
-    const img = document.getElementById('xjimg');
-    img.addEventListener('click', () => img.classList.toggle('zoomed'));
+    return { order, spans: (p) => spans(yrs[p] || []) };
   }
+  const XINGJI_FIG = '<figure class="xingji"><div class="xingji-box"><img id="xjimg" src="img/su-shi-xingji-li-changsheng.jpg" width="1269" height="1524" alt="蘇軾一生行跡圖（李常生參考譚其驤《中國歷史地圖集》繪製）"></div>' +
+    '<figcaption class="src">李常生參考譚其驤《中國歷史地圖集》繪製（2018），見《蘇軾行蹤考》第一篇〈緒論〉頁 12 圖 01004「蘇軾一生概略行走路線及為官、居住參考圖」（電子書，2019）；出處：<a href="https://book.douban.com/subject/34810992/discussion/616414384/">豆瓣〈李常生：《蘇軾行蹤考》自序〉</a>。作者說明此書電子檔供研究者下載參考使用。點圖放大，再點還原。</figcaption></figure>';
 
   function renderProgress() {
     setTitle('建設進度'); setNav('');
@@ -115,7 +110,7 @@
       '<li><b>年表</b>：1037–1101 逐年，事件 ' + DATA.timeline.reduce((m, t) => m + t.events.length, 0) + ' 條，已核 ' + tlCount('已核') + '、有出入 ' + tlCount('有出入') + '。依據《宋史》本傳與本紀、《續資治通鑑長編》、王宗稷《東坡先生年譜》及蘇軾表狀詩文的紀年與署銜；二手資料只作參照。</li>' +
       '<li><b>時人</b>（2026-12-14）：<a href="#/shiren">時人紀念、評價蘇軾之文</a>，蘇轍墓誌銘與祭文、門人祭文像贊、歐陽修等書信、黃庭堅等題跋，全文自維基文庫四庫全書本截取；另有短評一頁。</li>' +
       '<li><b>書畫</b>：<a href="#/shuhua">書畫目錄</a>列存世墨跡、傳世畫作、刻帖碑刻及《式古堂書畫彙考》著錄篇題，各條注明出處；有紀年者連到年表。</li>' +
-      '<li><b>行跡與人物</b>：<a href="#/map">行跡地圖</a> ' + DATA.places.length + ' 處地點；<a href="#/people">人物</a> ' + DATA.people.length + ' 人，簡介引維基百科（繁體版）。</li>' +
+      '<li><b>行跡與人物</b>：<a href="#/map">行跡</a>（李常生〈蘇軾一生行跡圖〉及本站年表地點圖）' + DATA.places.length + ' 處地點；<a href="#/people">人物</a> ' + DATA.people.length + ' 人，簡介引維基百科（繁體版）。</li>' +
       '<li><b>待做</b>：意象與主題；依孔凡禮《蘇軾年譜》等補繫未繫年作品。</li></ul>';
   }
 
@@ -886,11 +881,17 @@
       const works = DATA.ci.filter((w) => w.place === p.id);
       if (works.length) panel += '<p class="small">繫於此地之詞：' + works.map((w) => '<a href="#/ci/' + w.id + '">' + esc(w.title) + '</a>').join('、') + '</p>';
     } else {
-      panel = '<p class="small muted">點地名查看所在年份。路線按本站年表逐年地點先後連綫，僅示次序，非實際行程。</p>' +
-        '<table class="small placetable"><tr><th>地名</th><th>今地</th><th>年數</th></tr>' + DATA.places.map((q) => '<tr><td><a href="#/map/' + q.id + '">' + esc(q.song_name) + '</a></td><td>' + esc(q.modern_name) + '</td><td>' + q.years.length + '</td></tr>').join('') + '</table>';
+      const ps = placeSpans();
+      panel = '<p class="small muted">點地名查看所在年份與繫於此地之詞。路線按本站年表逐年地點先後連綫，僅示次序，非實際行程。</p>' +
+        '<table class="small placetable"><tr><th>地名（按初到之年）</th><th>今地</th><th>所在年份</th></tr>' + ps.order.map((id) => { const q = DATA.placeById[id]; return '<tr><td><i class="sw" style="background:' + (PLACE_COLORS[id] || '#ccc') + '"></i><a href="#/map/' + id + '">' + esc(q.song_name) + '</a></td><td>' + esc(q.modern_name) + '</td><td>' + ps.spans(id) + '</td></tr>'; }).join('') + '</table>';
     }
-    app.innerHTML = '<h1>行跡</h1>' + svg + '<div class="map-panel">' + panel + '</div>' +
-      '<p class="small muted">底圖：' + esc(bm.source) + '。今地座標取維基百科各條目（CC BY-SA 4.0）。居留年份由年表計算；年表各條核查狀態見年表頁。</p>';
+    app.innerHTML = '<h1>行跡</h1>' +
+      '<h2>蘇軾一生行跡圖（李常生）</h2>' + XINGJI_FIG +
+      '<h2 id="sitemap">本站年表地點圖</h2>' + svg + '<div class="map-panel">' + panel + '</div>' +
+      '<p class="small muted">底圖：' + esc(bm.source) + '。今地座標取維基百科各條目（CC BY-SA 4.0）。居留年份由<a href="#/timeline">年表</a>計算；年表各條核查狀態見年表頁。李常生原圖的路線、地點以原圖為準。</p>';
+    const img = document.getElementById('xjimg');
+    img.addEventListener('click', () => img.classList.toggle('zoomed'));
+    if (sel) document.getElementById('sitemap').scrollIntoView();
   }
 
   /* ---------- 人物 ---------- */
@@ -942,7 +943,7 @@
     else if (parts[0] === 'variants') { location.hash = '#/about'; }
     else if (parts[0] === 'about') renderAbout();
     else if (parts[0] === 'progress') renderProgress();
-    else if (parts[0] === 'xingji') renderXingji();
+    else if (parts[0] === 'xingji') location.replace('#/map');
     else if (parts[0] === 'yixiang' && parts[1]) renderYixiangItem(decodeURIComponent(parts[1]));
     else if (parts[0] === 'yixiang') renderYixiang();
     else if (parts[0] === 'zhuti') renderZhuti();
