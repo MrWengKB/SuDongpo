@@ -1,0 +1,37 @@
+# 詞、詩、文正文一有改動，就重新生成意象數據（data/yixiang*），使意象頁與正文一致（主人 2026-12-14）。
+# 《全宋詩》《全宋詞》基線數字存在 scripts/yixiang_baseline.json，不需下載 chinese-poetry。
+name: 重新生成意象數據
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'data/ci.json'
+      - 'data/shi.json'
+      - 'data/wen.json'
+      - 'scripts/build_yixiang.py'
+      - 'scripts/yixiang_baseline.json'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: yixiang
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install opencc-python-reimplemented
+      - run: python3 scripts/build_yixiang.py
+      - name: 提交變動
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data/yixiang.json data/yixiang "reports/意象候選統計.csv"
+          if git diff --cached --quiet; then echo "意象數據無變動"; exit 0; fi
+          git commit -m "意象數據隨正文重新生成（GitHub Actions）"
+          git pull --rebase origin main
+          git push origin HEAD:main

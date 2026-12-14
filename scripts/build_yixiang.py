@@ -157,11 +157,26 @@ def g2(a, b, n1, n2):
     return (g if lr > 0 else -g), lr
 
 
+NOTE = re.compile(r'（一作[^）]*）')
+
+
+def lines_of(w, key):
+    """作品正文各行；標點本中夾注的「（一作某）」校語不算正文，去掉。"""
+    return [NOTE.sub('', l) for l in (w.get(key) or w['text'])]
+
+
 def han_len(s):
     return len(HAN.findall(s))
 
 
-def main():
+BASELINE = os.path.join(ROOT, 'scripts', 'yixiang_baseline.json')
+
+
+def baseline_stats():
+    """《全宋詩》《全宋詞》基線數字。有 raw/chinese-poetry 時重新計算並存入 scripts/yixiang_baseline.json；
+    沒有時（如 GitHub Actions）直接讀該檔。本站正文改動不影響基線。"""
+    if not os.path.isdir(os.path.join(CP, '全唐诗')):
+        return json.load(open(BASELINE, encoding='utf-8'))
     t2s = opencc.OpenCC('t2s')
     qs, qo, cs, co = [], [], [], []
     for f in glob.glob(os.path.join(CP, '全唐诗', 'poet.song.*.json')):
@@ -174,6 +189,26 @@ def main():
     m1, m2 = sum(map(han_len, cs)), sum(map(han_len, co))
     cs_t, co_t = '\n'.join(cs), '\n'.join(co)
     qs_t, qo_t = '\n'.join(qs), '\n'.join(qo)
+    terms = {}
+    for ts in CANDIDATES.values():
+        for term in ts.split():
+            t = N(term)
+            a = len(hits_in(qs_t, t)[0])
+            b = len(hits_in(qo_t, t)[0])
+            g, lr = g2(a, b, n1, n2)
+            ts_ = t2s.convert(term)
+            ac, bc = cs_t.count(ts_), co_t.count(ts_)
+            gc, lrc = g2(ac, bc, m1, m2)
+            terms[term] = dict(qss=[a, round(a / n1 * 1e4, 2), round(b / n2 * 1e4, 2)], g2=round(g, 1), lr=round(lr, 2),
+                               qsc=[ac, round(ac / m1 * 1e4, 2), round(bc / m2 * 1e4, 2)], ci_g2=round(gc, 1), ci_lr=round(lrc, 2))
+    out = dict(chars=dict(qss_su=n1, qss_other=n2, qsc_su=m1, qsc_other=m2), terms=terms)
+    json.dump(out, open(BASELINE, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+    return out
+
+
+def main():
+    bl = baseline_stats()
+    n1, n2, m1, m2 = bl['chars']['qss_su'], bl['chars']['qss_other'], bl['chars']['qsc_su'], bl['chars']['qsc_other']
 
     shi = json.load(open(os.path.join(DATA, 'shi.json'), encoding='utf-8'))
     ci = json.load(open(os.path.join(DATA, 'ci.json'), encoding='utf-8'))
@@ -185,24 +220,17 @@ def main():
     for cat, terms in CANDIDATES.items():
         for term in terms.split():
             t = N(term)
-            a = len(hits_in(qs_t, t)[0])
-            b = len(hits_in(qo_t, t)[0])
-            g, lr = g2(a, b, n1, n2)
-            ts_ = t2s.convert(term)
-            ac, bc = cs_t.count(ts_), co_t.count(ts_)
-            gc, lrc = g2(ac, bc, m1, m2)
+            bt = bl['terms'][term]
             site = {}
             for kind, works, key in corpora:
                 n = 0
                 wk = 0
                 for w in works:
-                    h = sum(len(hits_in(N(l), t)[0]) for l in (w.get(key) or w['text']))
+                    h = sum(len(hits_in(N(l), t)[0]) for l in lines_of(w, key))
                     n += h
                     wk += 1 if h else 0
                 site[kind] = [n, wk]
-            stats[term] = dict(term=term, cat=cat, qss=[a, round(a / n1 * 1e4, 2), round(b / n2 * 1e4, 2)], g2=round(g, 1), lr=round(lr, 2),
-                               qsc=[ac, round(ac / m1 * 1e4, 2), round(bc / m2 * 1e4, 2)], ci_g2=round(gc, 1), ci_lr=round(lrc, 2), site=site,
-                               total=site['shi'][0] + site['ci'][0])
+            stats[term] = dict(term=term, cat=cat, site=site, total=site['shi'][0] + site['ci'][0], **bt)
 
     def key(s, thr):
         return (s['g2'] >= thr and s['lr'] > 0) or (s['ci_g2'] >= thr and s['ci_lr'] > 0)
@@ -234,12 +262,11 @@ def main():
     chosen = [s for s in stats.values() if s['group']]
     for s in chosen:
         t = N(s['term'])
-        sub = [N(k) for k, v in MERGE.items() if v == s['term']]
         out = {'ci': [], 'shi': [], 'fu': []}
         excl = []
         for kind, works, key_ in corpora:
             for w in works:
-                for li, line in enumerate(w.get(key_) or w['text']):
+                for li, line in enumerate(lines_of(w, key_)):
                     nl = N(line)
                     good, bad = hits_in(nl, t)
                     if kind == 'fu' and (good or bad):
