@@ -1,20 +1,20 @@
 # 吟嘯且徐行
 
-蘇軾（蘇東坡，1037–1101）作品全集與年表網站。目標是收錄他存世的全部作品，並把每篇作品掛在一份詳細、可瀏覽的年表上，按年份、地點、人物、事件互相關聯。網站全部使用繁體字。
+蘇軾（蘇東坡，1037–1101）作品全集與年表網站。收錄他存世的詩、詞、文，並把每篇作品掛在一份逐條核查的年表上，按年份、地點、人物互相關聯。網站全部使用繁體字。網址：https://mrwengkb.github.io/SuDongpo/
 
-## 目前進度（第一版：東坡詞 + 年表骨架）
+## 現況（2026-12-14）
 
-- 東坡詞 362 首（含殘篇 16 首），由腳本自 chinese-poetry 導入，與 Werneror/Poetry 逐字比對，得異文 313 條（`reports/ci_variants.csv`）；2026-12-13 主人審定全部從校本，已寫入定本；簡繁字形初步核查無誤；正文後附校記（「《全宋詞》作……，此處從校本」）
-- 逐首繫年：以朱祖謀《東坡樂府》編年本（彊村叢書本，Project Gutenberg #24028，公有領域）為依據，已繫年 204 首，其中存疑 23 首；朱本卷三不編年者 129 首暫不繫年
-- 年表 1037–1101 逐年骨架：年號、干支、虛歲、地點、官職、事件（事件為 AI 初稿，待與孔凡禮《蘇軾年譜》逐條核對）
-- 主要地點 16 處（宋代地名／今地名／座標／居留時段），人物 12 位（基本資料）
-- 頁面：首頁、詞作列表（搜尋、詞牌篩選）、單篇頁（可切換底本原字形）、年表、逐年頁、異文表、凡例
+| 部分 | 數量 | 底本 | 校記 | 繫年 |
+| --- | --- | --- | --- | --- |
+| 詞 | 370 首 | 朱本《東坡樂府》333、補遺 23、《全宋詞》14 | 596 條（246 首） | 205 首 |
+| 詩 | 2,825 首 | 四庫本《東坡全集》2,519、補遺 160、《全宋詩》146（其中存目 89） | 3,309 條 | 419 首 |
+| 文 | 3,606 篇 | 四庫本《東坡全集》2,583、補遺 1,023 | 6,168 條 | 465 篇 |
 
-## 第二批（2026-12-13 晚）
-
-- **東坡詩 2,824 首**：底本 chinese-poetry `全唐诗/poet.song.*.json`（作者「蘇軾」，繁體），校本 Werneror/Poetry（匹配 2,596 首），異文 1,208 條待審（`reports/shi_variants.csv`）
-- **東坡文 2,583 篇**：維基文庫《東坡全集》四庫全書本卷三十三至一百十五，含賦、序、記、論、策、奏議、表狀、啓、書、尺牘、碑、祭文、題跋、贊銘頌、志林、制誥等；照錄原文（無標點），程式推斷的篇題 217 個標「篇題待審」；單源，待校
-- **年表史料摘句**：《宋史》卷三百三十八〈蘇軾傳〉5 句、維基百科〈蘇軾〉46 句，逐條附出處，掛在逐年頁
+- **底本次序**（主人 2026-12-13 定）：朱祖謀《東坡樂府》→ 四庫本《東坡全集》→ 維基文庫《東坡全集》補遺 →《全宋詞》→《全宋詩》。每篇作品都有所本，五者皆無者 0 篇（`reports/底本統計.md`）。
+- **校記**：正文照錄底本；他本文字不同處於篇末出校記，一律作「《某集》又作……」，同字異體不出校。Markdown 版見 `reports/` 下的異文檔（由 `scripts/export_jiaoji_md.py` 生成）。舊的「異文表」頁已撤下。
+- **標點**：詩的標點據《全宋詩》對齊移入四庫本；詞以《全宋詞》標點對齊移入朱本，缺者據同詞牌同字數之詞補；文據維基文庫有標點本逐字對齊（2,415 篇有標點）；補遺照錄原頁標點。
+- **年表**：1037–1101 逐年，事件 96 條全部「已核」：以《宋史》本傳與本紀、李燾《續資治通鑑長編》、王宗稷《東坡先生年譜》、蘇軾本人表狀詩文的紀年與署銜為據，維基百科（繁體版）及網友年譜、學位論文等二手資料只作參照，不合原典者列為另說。AI 問答所提線索只作查找方向，以原典覆核後才採用。年表總表只列事件；點入年份可見該年已繫年的詞、詩、文及繫年依據，並附王譜原文與史料摘句。
+- **行跡與人物**：地點 16 處、人物 12 位，簡介引維基百科（繁體版）。
 
 ## 書畫目錄（2026-12-14）
 
@@ -25,19 +25,34 @@
 ## 原則
 
 1. **原文零生成**：所有原文經腳本自數據源導入，不由 AI 手打、補字或修正。疑誤只標記。
-2. **雙源校對**：與第二來源逐字比對，異文逐條記錄，交主人判斷，不自動取捨。
-3. **來源可追溯**：每篇作品記錄數據集、檔案、條目；每條繫年記錄依據。
-4. **存疑從寬**：有爭議者標注存疑。
+2. **定底本、出校記**：按上述底本次序取底本，他本異文逐條記錄為校記，不改底本。
+3. **來源可追溯**：每篇作品記錄底本與他本的出處；每條繫年、每條年表事件記錄依據。
+4. **存疑從寬**：有爭議者標注存疑，另說並列。
+5. **版權**：現代注本與孔凡禮等今人著作不抄錄、不憑記憶重構。
+
+## 字形
+
+詩、文、詞照錄底本字形（四庫本、朱本、補遺原頁，含舊字形、異體），不經簡繁轉換。四庫本以 SKchar 模板標示的罕用字，依維基文庫 Module:SKchar 對照表還原為本字，無本字者作「□」。
+
+只有以下兩處用到轉換：
+- 《全宋詞》數據（chinese-poetry 宋詞）為簡體。朱本、補遺皆未收而以《全宋詞》為底本的 14 首詞，以及詞頁「全宋詞本」的對照文字，以 OpenCC `s2tw` 轉為繁體並經上下文規則校正；原簡體字保存在數據中，頁面可切換查看。
+- 年表摘句與人物簡介取維基百科繁體版（zh-tw），即維基百科自身繁簡轉換系統所呈現的文字（轉換表由編者維護），非本站轉換。
+
+正文只換「曰」一字的字型為 Shippori Mincho，以免與「日」混淆；其餘用 Noto Serif TC。
 
 ## 數據來源
 
-| 來源 | 版本 | 許可 | 用途 |
-| --- | --- | --- | --- |
-| [chinese-poetry](https://github.com/chinese-poetry/chinese-poetry) `宋词/ci.song.*.json`（author = 苏轼） | commit `b8594f8` | MIT | 詞的底本 |
-| [朱祖謀《東坡樂府》編年本](https://www.gutenberg.org/ebooks/24028) | Gutenberg #24028 | 公有領域 | 繫年依據 |
-| [Werneror/Poetry](https://github.com/Werneror/Poetry) `宋_*.csv`（作者 = 苏轼） | commit `4cfe49c` | MIT | 第二來源；小序取自其「題目」欄 |
+| 來源 | 許可 | 用途 |
+| --- | --- | --- |
+| [維基文庫《東坡全集》四庫全書本](https://zh.wikisource.org/wiki/東坡全集_(四庫全書本)) 及其有標點本、補遺 | 公有領域 | 詩、文底本；補遺；文的標點 |
+| [朱祖謀《東坡樂府》編年本](https://www.gutenberg.org/ebooks/24028)（Gutenberg #24028） | 公有領域 | 詞底本與繫年 |
+| [chinese-poetry](https://github.com/chinese-poetry/chinese-poetry)「宋词」「全唐诗」下宋詩 | MIT | 《全宋詞》《全宋詩》：底本次序末二位、校本、標點 |
+| [Werneror/Poetry](https://github.com/Werneror/Poetry)「宋」 | MIT | 校本 |
+| 維基文庫《宋史》本傳、本紀，《續資治通鑑長編》（四庫全書本） | 公有領域 | 年表核查 |
+| 維基百科（繁體版） | CC BY-SA 4.0 | 年表摘句、人物簡介、今地座標 |
+| Natural Earth 1:50m | 公有領域 | 行跡地圖底圖 |
 
-兩個來源皆為簡體。繁體由 OpenCC `s2tw`（臺灣通行字形，不轉換詞彙）機械轉換，並以上下文規則處理「云／雲」「余／餘」「里／裡」等一字多形；原字形保存在 `text_original`，含一對多字的位置列於 `reports/ci_glyph_review.csv` 供覆核。
+維基文庫頁面經 Wikimedia 資料庫轉儲（dump）取得，避免 API 限流。
 
 ## 網站圖標
 
@@ -46,12 +61,12 @@
 ## 目錄
 
 ```
-index.html  style.css  favicon.svg  js/app.js   靜態網站（GitHub Pages）
-data/ci.json         詞作
+index.html  style.css  favicon.svg  js/app.js  sw.js   靜態網站（GitHub Pages，可安裝至手機）
+data/ci.json shi.json wen.json   詞、詩、文
 data/timeline.json   年表
-data/places.json     地點
-data/people.json     人物
-reports/             異文表、字形覆核表（CSV，可填 decision / ok 欄）
+data/places.json people.json basemap.json   地點、人物、地圖
+data/shuhua.json     書畫目錄
+reports/             校記 Markdown、底本統計、比對報告
 scripts/             導入與生成腳本
 raw/                 原始數據（不入庫）
 ```
@@ -61,14 +76,32 @@ raw/                 原始數據（不入庫）
 ```bash
 pip install opencc
 ./scripts/fetch_sources.sh
-python3 scripts/fetch_dongpo_quanji.py   # 維基文庫《東坡全集》115 卷
+python3 scripts/fetch_dongpo_quanji.py     # 維基文庫《東坡全集》115 卷
+python3 scripts/fetch_dpqj_punct.py        # 有標點本目錄
+python3 scripts/fetch_dump_pages.py        # 自 dump 取有標點本與補遺各頁
+python3 scripts/fetch_wiki_tw.py           # 維基百科繁體版（限流，可能需重跑）
+
 python3 scripts/build_ci.py
 python3 scripts/build_dating.py
 python3 scripts/build_shi.py
+python3 scripts/build_shi_siku.py
 python3 scripts/build_wen.py
 python3 scripts/build_timeline.py
 python3 scripts/build_timeline_refs.py
-python3 scripts/build_shuhua.py         # 書畫目錄（館藏資料為人工整理，見腳本內注）
+python3 scripts/build_wang_nianpu.py
+python3 scripts/build_map_people.py
+python3 scripts/apply_wiki_tw.py
+python3 scripts/build_dating_shiwen.py
+python3 scripts/build_punct_wen.py
+python3 scripts/build_buyi.py
+python3 scripts/compare_ci_buyi.py
+python3 scripts/build_ci_zhu.py
+python3 scripts/punct_by_cipai.py
+python3 scripts/build_shi_buyi_base.py
+python3 scripts/finalize_jiaoji.py
+python3 scripts/build_shuhua.py            # 書畫目錄（館藏資料為人工整理，見腳本內注）
+python3 scripts/export_base_report.py      # reports/底本統計.md
+python3 scripts/export_jiaoji_md.py        # reports/異文_*.md
 ```
 
-作品編號（如 `ci-0001`）按底本順序分配，上線後不再更改。
+作品編號（如 `ci-0001`、`shi-b0123`）按底本順序分配，上線後不再更改。
