@@ -75,6 +75,7 @@
       '<li><b>詩</b>（已導入，待審）：2,824 首。以四庫本《東坡全集》為準（主人 2026-12-13 決定）：2,519 首已改以四庫本為底本，篇題亦從四庫本（全宋詩題不同者注明）；標點據全宋詩對齊；全宋詩、Werneror/Poetry 的不同文字列為校記 3,195 條（1,545 首），格式「某本又作……」。四庫本未見者依主人所定次序：見於《東坡全集》補遺的 159 首改以補遺為底本（另據補遺新增 1 首），其餘 146 首以《全宋詩》為底本（其中 89 條為只存題目首句的存目）。繫年 419 首（題目紀年、王宗稷《年譜》、底本編次），另 1,766 首據編次得年份區間。</li>' +
       '<li><b>文</b>（已導入，待審）：2,583 篇，據《東坡全集》四庫本；217 篇篇題為推定，待審；繫年 285 篇（篇首、篇末紀年及王譜）。另據維基文庫《東坡全集》補遺新增 1023 篇（四庫本未收，主要是尺牘、題跋；照錄原頁標點），其中 171 篇已繫年（紀年或地名推定，各注依據）。標點：據維基文庫《東坡全集》有標點本（與四庫本同卷次）及志林等單篇，2,416 篇已逐字對齊加標點，可切換回四庫原式；該本及《東坡志林》文字與四庫本不同處列為校記 6,220 條（1,595 篇），正文從四庫本。</li>' +
       '<li><b>年表</b>（核查中）：已與《宋史》本傳、維基百科、朱本詞序、王宗稷《東坡先生年譜》及兩種網友年譜逐條核查——已核 ' + tlCount('已核') + '、有出入 ' + tlCount('有出入') + '、未見 ' + tlCount('未見於所據史料') + '；各年頁面附王譜原文與史料摘句。其餘待依孔凡禮《蘇軾年譜》核定。</li>' +
+      '<li><b>書畫</b>（第一版，目錄）：<a href="#/shuhua">書畫目錄</a>列存世墨跡、傳世畫作、刻帖碑刻及《式古堂書畫彙考》著錄篇題，各條注明館藏資料或文章出處；有紀年者連到年表。</li>' +
       '<li><b>行跡與人物</b>（第一版）：<a href="#/map">行跡地圖</a>按年表標出 ' + DATA.places.length + ' 處地點；<a href="#/people">人物頁</a> ' + DATA.people.length + ' 人，簡介引維基百科，並列出年表、王譜、詞題序中的出處。</li></ul>';
   }
 
@@ -338,6 +339,68 @@
       '</ol><p class="src">以底本為準；〔〕內為底本文字，他本異文列出備考（同字異體不出校）。</p>';
   }
 
+  /* ---------- 書畫目錄 ---------- */
+  async function needShuhua() {
+    if (!DATA.shuhua) DATA.shuhua = await fetch('data/shuhua.json').then((r) => r.json());
+  }
+
+  function shSrc(k) {
+    const s = DATA.shuhua.sources[k];
+    return s ? '<a href="' + esc(s.url) + '">' + esc(s.name) + '</a>' : esc(k);
+  }
+
+  function shItem(w) {
+    const yr = w.year && DATA.yearMap[w.year] ? '<a class="tag" href="#/year/' + w.year + '">' + w.year + '</a>' : '';
+    const title = w.url ? '<a href="' + esc(w.url) + '">' + esc(w.title) + '</a>' : esc(w.title);
+    let h = '<li id="' + w.id + '"><span class="wid">' + w.id + '</span><div class="sh-body"><b>' + title + '</b>' + yr +
+      (w.status ? '<span class="tag warn">' + esc(w.status) + '</span>' : '') +
+      '<div class="small">' + esc(w.holder) + (w.no ? ' · ' + esc(w.no) : '') + (w.script ? ' · ' + esc(w.script) : '') +
+      (w.formal && w.formal !== w.title ? ' · <span class="muted">館方定名：' + esc(w.formal) + '</span>' : '') + '</div>';
+    if (w.date) h += '<div class="small">年代：' + esc(w.date) + (w.year_basis ? ' <span class="src">' + esc(w.year_basis) + '</span>' : '') + '</div>';
+    if (w.refs && w.refs.length) h += '<div class="small muted">著錄、參考：' + w.refs.map(esc).join('；') + '</div>';
+    if (w.notes && w.notes.length) h += '<ul class="small sh-notes">' + w.notes.map((n) => '<li>' + esc(n.text) + ' <span class="src">——' + shSrc(n.src) + '</span></li>').join('') + '</ul>';
+    h += '<div class="src">所據：' + w.src.map(shSrc).join('；') + '</div></div></li>';
+    return h;
+  }
+
+  async function renderShuhua(params) {
+    setTitle('書畫'); setNav('shuhua');
+    app.innerHTML = '<p class="loading">載入中……</p>';
+    await needShuhua();
+    const D = DATA.shuhua;
+    const groups = [['國立故宮博物院（臺北）', (w) => w.holder === '國立故宮博物院（臺北）'],
+      ['故宮博物院（北京）', (w) => w.holder === '故宮博物院（北京）'],
+      ['其他公私收藏', (w) => w.holder !== '國立故宮博物院（臺北）' && w.holder !== '故宮博物院（北京）']];
+    const dated = D.calligraphy.concat(D.paintings).filter((w) => w.year).length;
+    let h = '<h1>書畫</h1><div class="prose small">' +
+      '<p>蘇軾書法、繪畫目錄（第一版，只列目錄，圖版與詳細說明待補）。每條注明所據：收藏機構的館藏資料為先，其次為學術文章與報導；真偽、年代有異說者照錄說者與出處，本站不下判斷。書寫年代據款署紀年或館方考訂者，連到<a href="#/timeline">年表</a>該年（' + dated + ' 件）。</p>' +
+      '<p>目錄：<a href="#/shuhua?id=sec-mo">一、存世墨跡</a>（' + D.calligraphy.length + '）· <a href="#/shuhua?id=sec-hua">二、繪畫</a>（' + D.paintings.length + '）· <a href="#/shuhua?id=sec-ke">三、刻帖、碑刻</a> · <a href="#/shuhua?id=sec-zl">四、歷代著錄</a>（' + D.zhulu.length + '）</p></div>';
+    h += '<h2 id="sec-mo">一、存世墨跡</h2><p class="small muted">臺北故宮部分據該院「典藏資料檢索」作者篩選「蘇軾」所得法書全部列出（含館方疑為倣作者、同文異本者）；帖名括號內為館方參考書目《故宮法書新編》所用名稱。其他收藏以張家偉、曹建〈蘇軾書法的公私收藏〉（2021）所列為綱，逐條另找館方資料或報導。</p>';
+    groups.forEach(([g, f]) => {
+      const ws = D.calligraphy.filter(f);
+      h += '<h3>' + esc(g) + '（' + ws.length + '）</h3><ul class="sh-list">' + ws.map(shItem).join('') + '</ul>';
+    });
+    h += '<h2 id="sec-hua">二、繪畫</h2><p class="small muted">傳為蘇軾的畫作皆有爭議或待核。</p><ul class="sh-list">' + D.paintings.map(shItem).join('') + '</ul>';
+    h += '<h2 id="sec-ke">三、刻帖、碑刻</h2><p class="small">墨跡已佚而僅存於刻帖者不少。下列宋拓與主要蘇帖據張家偉、曹建文；其後為臺北故宮所藏清代刻帖中、本目錄未收墨跡的蘇軾帖目。 <span class="src">——' + shSrc('zhang2021') + '</span></p>' +
+      '<table class="small"><tr><th>帖名</th><th>刻者</th><th>今存</th></tr>' + D.ketie.map((k) => '<tr><td>' + esc(k.name) + '</td><td>' + esc(k.era) + '</td><td>' + esc(k.holder) + '</td></tr>').join('') + '</table>';
+    const sets = {};
+    D.ketie_npm.forEach((k) => { (sets[k.set] = sets[k.set] || []).push(k); });
+    h += '<h3>臺北故宮藏刻帖所見</h3><ul class="small">' + Object.keys(sets).map((s) => '<li><b>' + esc(s) + '</b>：' +
+      sets[s].map((k) => '<a href="' + esc(k.url) + '">' + esc(k.title) + '</a>').join('、') + '</li>').join('') + '</ul>' +
+      '<p class="src">——' + shSrc('npm') + '（法帖類）</p>';
+    h += '<h3>碑刻</h3><ul class="small">' + D.beike.map((b) => '<li>' + esc(b.name) + '：' + esc(b.note) + '</li>').join('') + '</ul><p class="src">——' + shSrc('zhang2021') + '</p>';
+    h += '<h2 id="sec-zl">四、歷代著錄</h2><p class="small">清卞永譽《式古堂書畫彙考》書卷十所錄蘇軾書跡篇題，照錄原題（含同卷「蘇氏一門諸帖」「二蘇諸帖」中的蘇軾各帖）。右欄為今存對應，只在篇題與內容明確相合時標出；空白者本目錄未見墨跡，或已佚，或待查。《石渠寶笈》《珊瑚網》等著錄待補。 <span class="src">——' + shSrc('sgt') + '</span></p>' +
+      '<table class="small"><tr><th>著錄篇題</th><th>今存對應</th></tr>' + D.zhulu.map((z) => '<tr><td>' + esc(z.title) + '</td><td>' +
+      (z.extant ? (z.extant_url ? '<a href="' + esc(z.extant_url) + '">' + esc(z.extant) + '</a>' : esc(z.extant)) : '') + '</td></tr>').join('') + '</table>';
+    h += '<h2>參考來源</h2><ul class="small">' + Object.keys(D.sources).map((k) => '<li>' + shSrc(k) + '</li>').join('') + '</ul>';
+    app.innerHTML = h;
+    const id = params.get('id');
+    if (id) {
+      const el = document.getElementById(id);
+      if (el) { el.classList.add('hl'); el.scrollIntoView(); }
+    }
+  }
+
   /* ---------- 年表 ---------- */
   function worksOfYear(y, k) {
     return (DATA[k] || []).filter((w) => w.year === y);
@@ -352,6 +415,13 @@
         '<li><a href="#/' + k + '/' + w.id + '">' + esc(w.title) + '</a>' + (w.year_disputed ? '<span class="tag warn">存疑</span>' : '') +
         (w.year_basis || w.year_note ? ' <span class="src">' + esc([w.year_basis, w.year_note].filter(Boolean).join('：')) + '</span>' : '') + '</li>').join('') + '</ul></div>';
     });
+    if (DATA.shuhua) {
+      const sh = DATA.shuhua.calligraphy.concat(DATA.shuhua.paintings).filter((w) => w.year === y);
+      if (sh.length) html += '<div class="refs year-works"><b>書畫（' + sh.length + '）</b><ul>' + sh.map((w) =>
+        '<li><a href="#/shuhua?id=' + w.id + '">' + esc(w.title) + '</a> <span class="muted small">' + esc(w.holder) + '</span>' +
+        (w.status ? '<span class="tag warn">' + esc(w.status) + '</span>' : '') +
+        ' <span class="src">' + esc([w.date, w.year_basis].filter(Boolean).join('；')) + '</span></li>').join('') + '</ul></div>';
+    }
     return html;
   }
 
@@ -389,7 +459,7 @@
     const t = DATA.yearMap[y];
     if (!t) return renderNotFound();
     app.innerHTML = '<p class="loading">載入中……</p>';
-    await Promise.all([need('shi'), need('wen')]);
+    await Promise.all([need('shi'), need('wen'), needShuhua()]);
     setTitle(y + ' ' + t.era); setNav('timeline');
     const prev = DATA.yearMap[y - 1], next = DATA.yearMap[y + 1];
     app.innerHTML = '<h1>' + y + ' · ' + esc(t.era) + '</h1>' +
@@ -441,7 +511,8 @@
       '<li>年表核查參考：豆瓣小組帖<a href="https://www.douban.com/group/topic/1101122/">〈苏轼年谱〉</a>（網友整理，2006；同文亦見 <a href="https://www.wcai.net/poetry/sudongpo/nianpu2.htm">wcai.net〈苏轼年谱〉</a>）。此本以宋王宗稷《東坡先生年譜》為綱，屬二手資料，僅用其所引蘇軾自序、蘇轍〈墓誌銘〉、王宗稷《年譜》等原始材料核對年月，不錄其文字。</li>' +
       '<li>年表核查參考：伏牛山文化圈研究中心<a href="https://fns.pdsu.edu.cn/info/1062/1655.htm">〈苏轼年谱简编〉</a>（佚名，2010）。二手資料，僅用以核對年月。與維基百科不合處依維基，並注明「某某定為某年」，舊說列為另說。</li>' +
       '<li>年表核查參考：《東坡詩詞月意象研究》附錄一〈蘇軾生平與詩詞月意象作品對照表〉（國立政治大學學位論文，2004）。二手資料，所記月日與原典不合者列為另說，不取。</li>' +
-      '<li>網站圖標「蘇」字：蘇軾手書，取自〈祭黃幾道文〉卷（元祐二年，1087，臺北故宮博物院藏），圖源 <a href="https://commons.wikimedia.org/wiki/File:%E8%8B%8F%E8%BD%BC_%E6%A5%B7%E4%B9%A6%E7%A5%AD%E9%BB%84%E5%B9%BE%E9%81%93%E6%96%87%E5%8D%B7.jpg">Wikimedia Commons</a>，公有領域；經描摹為向量圖。</li>' +
+      '<li>書畫目錄：國立故宮博物院「典藏資料檢索」、故宮博物院（北京）藏品資料、各館網頁與報導、張家偉與曹建〈蘇軾書法的公私收藏〉（《中國書畫》2021 年第 8 期）、卞永譽《式古堂書畫彙考》（四庫全書本，維基文庫）；各條所據見<a href="#/shuhua">書畫頁</a>。</li>' +
+      '<li>網站圖標「蘇」字：蘇軾手書，取自〈祭黃幾道文〉卷（元祐二年，1087，上海博物館藏），圖源 <a href="https://commons.wikimedia.org/wiki/File:%E8%8B%8F%E8%BD%BC_%E6%A5%B7%E4%B9%A6%E7%A5%AD%E9%BB%84%E5%B9%BE%E9%81%93%E6%96%87%E5%8D%B7.jpg">Wikimedia Commons</a>，公有領域；經描摹為向量圖。</li>' +
       '<li>校勘與繫年參考：中華書局《蘇軾詩集》《蘇軾文集》、孔凡禮《蘇軾年譜》等。僅引事實與出處，不錄其注釋校記。</li></ul>' +
       '</div>';
   }
@@ -521,6 +592,7 @@
     else if (parts[0] === 'ci') renderCiList(params);
     else if (KINDS[parts[0]] && parts[1]) renderWork(parts[0], parts[1]);
     else if (KINDS[parts[0]]) renderWorkList(parts[0], params);
+    else if (parts[0] === 'shuhua') renderShuhua(params);
     else if (parts[0] === 'timeline') renderTimeline();
     else if (parts[0] === 'year') renderYear(parseInt(parts[1], 10));
     else if (parts[0] === 'map') renderMap(parts[1]);

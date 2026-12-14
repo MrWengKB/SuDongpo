@@ -16,6 +16,12 @@
 - **東坡文 2,583 篇**：維基文庫《東坡全集》四庫全書本卷三十三至一百十五，含賦、序、記、論、策、奏議、表狀、啓、書、尺牘、碑、祭文、題跋、贊銘頌、志林、制誥等；照錄原文（無標點），程式推斷的篇題 217 個標「篇題待審」；單源，待校
 - **年表史料摘句**：《宋史》卷三百三十八〈蘇軾傳〉5 句、維基百科〈蘇軾〉46 句，逐條附出處，掛在逐年頁
 
+## 書畫目錄（2026-12-14）
+
+- `data/shuhua.json`（`scripts/build_shuhua.py` 生成）：存世墨跡 67 條（臺北故宮 41、北京故宮 10、其他公私收藏 16）、畫 5 條、刻帖碑刻、卞永譽《式古堂書畫彙考》書卷十蘇軾篇題 56 條及今存對應
+- 每條注明所據（館藏頁面、學術文章、報導），真偽與年代異說照錄出處；款署紀年或館方考訂年份者 19 件連到年表
+- 只列目錄，圖版與詳細說明待補
+
 ## 原則
 
 1. **原文零生成**：所有原文經腳本自數據源導入，不由 AI 手打、補字或修正。疑誤只標記。
@@ -35,7 +41,7 @@
 
 ## 網站圖標
 
-`favicon.svg` 的「蘇」字為蘇軾手書，取自〈祭黃幾道文〉卷（元祐二年，1087）中「蘇軾」之「蘇」，圖源 [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E8%8B%8F%E8%BD%BC_%E6%A5%B7%E4%B9%A6%E7%A5%AD%E9%BB%84%E5%B9%BE%E9%81%93%E6%96%87%E5%8D%B7.jpg)（公有領域），以 potrace 描摹為向量。
+`favicon.svg` 的「蘇」字為蘇軾手書，取自〈祭黃幾道文〉卷（元祐二年，1087，上海博物館藏）中「蘇軾」之「蘇」，圖源 [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E8%8B%8F%E8%BD%BC_%E6%A5%B7%E4%B9%A6%E7%A5%AD%E9%BB%84%E5%B9%BE%E9%81%93%E6%96%87%E5%8D%B7.jpg)（公有領域），以 potrace 描摹為向量。
 
 ## 目錄
 
@@ -62,6 +68,7 @@ python3 scripts/build_shi.py
 python3 scripts/build_wen.py
 python3 scripts/build_timeline.py
 python3 scripts/build_timeline_refs.py
+python3 scripts/build_shuhua.py         # 書畫目錄（館藏資料為人工整理，見腳本內注）
 ```
 
 作品編號（如 `ci-0001`）按底本順序分配，上線後不再更改。

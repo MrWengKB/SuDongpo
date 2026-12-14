@@ -221,3 +221,12 @@ th { color: var(--muted); font-weight: 400; }
 .view-toggle { margin: .4rem 0 .8rem; } .view-toggle a.on { color: #000; font-weight: 700; }
 .year-works ul { margin: .3rem 0 .8rem; padding-left: 1.2rem; }
 .year-works li { margin: .15rem 0; }
+
+/* 書畫目錄 */
+.sh-list { list-style: none; padding: 0; margin: .4rem 0 1rem; }
+.sh-list > li { display: flex; gap: .6rem; padding: .55rem 0; border-bottom: 1px solid var(--line); }
+.sh-list .wid { color: var(--muted); font-size: .75rem; font-family: ui-monospace, monospace; min-width: 4.6em; padding-top: .2rem; }
+.sh-body { flex: 1; min-width: 0; }
+.sh-body > div { margin-top: .15rem; }
+.sh-notes { margin: .25rem 0; padding-left: 1.1em; }
+.sh-list > li.hl { background: rgba(180, 83, 9, .08); }

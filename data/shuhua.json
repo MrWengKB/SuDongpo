@@ -1,0 +1,2381 @@
+{
+ "generated": "2026-12-14",
+ "sources": {
+  "npm": {
+   "name": "國立故宮博物院「典藏資料檢索」",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Search"
+  },
+  "dpm": {
+   "name": "故宮博物院（北京）藏品資料",
+   "url": "https://www.dpm.org.cn/"
+  },
+  "zhang2021": {
+   "name": "張家偉、曹建〈蘇軾書法的公私收藏〉，《中國書畫》2021 年第 8 期（中國書畫收藏家協會網站轉載）",
+   "url": "https://www.zgshscjxh.com/nd.jsp?id=1960"
+  },
+  "paper2020": {
+   "name": "黃松〈史上第一次以東坡為名的故宮大展，何以不見《寒食帖》等名跡〉，澎湃新聞 2020-08-25",
+   "url": "https://www.thepaper.cn/newsDetail_forward_8861789"
+  },
+  "paper2018": {
+   "name": "肖永軍〈董其昌「仿米」換下「晝錦堂」，王獻之《鴨頭丸》將換顏真卿〉，澎湃新聞 2018-12-20",
+   "url": "https://www.thepaper.cn/newsDetail_forward_2751850"
+  },
+  "paper2019": {
+   "name": "澎湃新聞 2019 年吉林省博物院「長白遺珠」展報導",
+   "url": "https://www.thepaper.cn/newsDetail_forward_4141564"
+  },
+  "paper_naito": {
+   "name": "澎湃新聞〈內藤湖南所見蘇軾墨跡〉相關報導（藤井有鄰館《董侯官帖》）",
+   "url": "https://www.thepaper.cn/newsDetail_forward_10167418"
+  },
+  "osaka": {
+   "name": "大阪市立美術館〈行書李白仙詩〉（Google Arts & Culture 館方條目）",
+   "url": "https://artsandculture.google.com/asset/li-bai-s-poem/LQEwv42_DqvKtw"
+  },
+  "gu2018": {
+   "name": "顧村言〈難掩失望——讀蘇軾《枯木怪石圖》札記〉，澎湃新聞 2018-08-03",
+   "url": "https://www.thepaper.cn/newsDetail_forward_2172427"
+  },
+  "christies2018": {
+   "name": "佳士得〈Su Shi scroll painting sells for almost $60 million in Hong Kong〉，2018-11-26",
+   "url": "https://www.christies.com.cn/en/stories/su-shi-scroll-painting-sells-for-almost-60-million-dollars-021f396966e24a229b63187945cebf62"
+  },
+  "rmzx2014": {
+   "name": "〈蘇軾《功甫帖》真偽之爭再升級〉，人民政協報 2014-02-19（人民政協網）",
+   "url": "https://www.rmzxw.com.cn/c/2014-02-19/278261.shtml"
+  },
+  "xu_dinghui": {
+   "name": "徐邦達〈蘇軾《黃州定惠院月夜偶書二詩草稿》卷〉（故宮博物院網站 PDF）",
+   "url": "https://www.dpm.org.cn/Uploads/pdf/1572/T00036_00.pdf"
+  },
+  "sgt": {
+   "name": "卞永譽《式古堂書畫彙考》書卷十（四庫全書本，維基文庫）",
+   "url": "https://zh.wikisource.org/wiki/%E6%9B%B8%E7%95%AB%E5%BD%9A%E8%80%83_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B710"
+  },
+  "wiki": {
+   "name": "維基百科〈蘇軾〉",
+   "url": "https://zh.wikipedia.org/zh-tw/%E8%98%87%E8%BB%BE"
+  }
+ },
+ "calligraphy": [
+  {
+   "kind": "書",
+   "title": "黃州寒食詩帖（寒食帖）",
+   "formal": "北宋蘇東坡書黃州寒食詩　卷",
+   "holder": "國立故宮博物院（臺北）",
+   "no": "購書001001",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/14714?dep=P",
+   "script": "行書",
+   "date": "詩作於元豐五年（1082），書在其後",
+   "year": 1082,
+   "year_basis": "館方說明：「《黃州寒食詩》作於1082年，書當在此後」",
+   "status": null,
+   "refs": [],
+   "notes": [
+    {
+     "text": "卷後有黃庭堅跋；董其昌跋稱「余生平見東坡先生真蹟。不下三十餘卷。必以此為甲觀」",
+     "src": "npm"
+    }
+   ],
+   "src": [
+    "npm"
+   ],
+   "id": "sf-001"
+  },
+  {
+   "kind": "書",
+   "title": "前赤壁賦",
+   "formal": "宋蘇軾書前赤壁賦　卷",
+   "holder": "國立故宮博物院（臺北）",
+   "no": "故書000068",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/882?dep=P",
+   "script": "行楷書",
+   "date": "元豐六年（1083）",
+   "year": 1083,
+   "year_basis": "款云「軾去歲作此賦」，賦作於元豐五年；館方定為元豐六年書",
+   "status": null,
+   "refs": [],
+   "notes": [
+    {
+     "text": "卷首三十六字為文徵明所補（館方釋文）",
+     "src": "npm"
+    }
+   ],
+   "src": [
+    "npm"
+   ],
+   "id": "sf-002"
+  },
+  {
+   "kind": "書",
+   "title": "致夢得祕校尺牘（渡海帖）",
+   "formal": "宋蘇軾尺牘　軸",
+   "holder": "國立故宮博物院（臺北）",
+   "no": "故書000001",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/40?dep=P",
+   "script": "行書",
+   "date": "元符三年（1100）",
+   "year": 1100,
+   "year_basis": "館方說明：元符三年五月詔徙廉州，途經澄邁未遇趙夢得而留此札",
+   "status": null,
+   "refs": [],
+   "notes": [
+    {
+     "text": "張家偉、曹建文：臺北故宮所藏《與董君獲見帖》《與友人東武帖》《與趙夢得渡海帖》《次韻秦太虛見戲耳聾詩帖》均存有兩種墨跡本",
+     "src": "zhang2021"
+    }
+   ],
+   "src": [
+    "npm"
+   ],
+   "id": "sf-003"
+  },
+  {
+   "kind": "書",
+   "title": "次韻三舍人省上詩",
+   "formal": "宋四家法書　卷　宋蘇軾書次韻三舍人省上詩",
+   "holder": "國立故宮博物院（臺北）",
+   "no": "故書000132",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/944?dep=P",
+   "script": "行書",
+   "date": "元祐二年（1087）三月晦日",
+   "year": 1087,
+   "year_basis": "款署「元祐二年三月晦日」",
+   "status": null,
+   "refs": [],
+   "notes": [],
+   "src": [
+    "npm"
+   ],
+   "id": "sf-004"
+  },
+  {
+   "kind": "書",
+   "title": "南軒夢語",
+   "formal": "宋四家書　卷　蘇軾書南軒夢語",
+   "holder": "國立故宮博物院（臺北）",
+   "no": "故書000133",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/17605?dep=P",
+   "script": "行書",
+   "date": "元祐八年（1093）八月十一日",
+   "year": 1093,
+   "year_basis": "文首「元祐八年八月十一日」",
+   "status": null,
+   "refs": [
+    "石渠寶笈三編（延春閣）"
+   ],
+   "notes": [],
+   "src": [
+    "npm"
+   ],
+   "id": "sf-005"
+  },
+  {
+   "kind": "書",
+   "title": "致主簿曹君尺牘（職事帖）",
+   "formal": "宋四家書　卷　蘇軾致主簿曹君尺牘",
+   "holder": "國立故宮博物院（臺北）",
+   "no": "故書000133",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/17606?dep=P",
+   "script": "行書",
+   "date": "推定元豐六年（1083）",
+   "year": 1083,
+   "year_basis": "館方說明：據內容判斷書於曹、蘇定親或完婚後的元豐六年",
+   "status": null,
+   "refs": [
+    "石渠寶笈三編（延春閣）",
+    "何傳馨等編《故宮法書新編（九）宋 蘇軾墨蹟（上）》，國立故宮博物院，2011"
+   ],
+   "notes": [],
+   "src": [
+    "npm"
+   ],
+   "id": "sf-006"
+  },
+  {
+   "kind": "書",
+   "title": "書尺牘（尊丈帖）",
+   "formal": "宋蘇氏一門法書　冊　宋蘇軾書尺牘",
+   "holder": "國立故宮博物院（臺北）",
+   "no": "故書000233",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/921?dep=P",
+   "script": "行書",
+   "date": null,
+   "year": null,
+   "year_basis": null,
+   "status": null,
+   "refs": [
+    "石渠寶笈續編（乾清宮）",
+    "何傳馨等編《故宮法書新編（十）宋 蘇軾墨蹟（下）》，國立故宮博物院，2011"
+   ],
+   "notes": [],
+   "src": [
+    "npm"
+   ],
+   "id": "sf-007"
+  },
+  {
+   "kind": "書",
+   "title": "致杜道源尺牘（京酒帖）",
+   "formal": "宋蘇氏一門法書　冊　宋蘇軾致道源尺牘",
+   "holder": "國立故宮博物院（臺北）",
+   "no": "故書000233",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/922?dep=P",
+   "script": "行書",
+   "date": null,
+   "year": null,
+   "year_basis": null,
+   "status": null,
+   "refs": [
+    "石渠寶笈續編（乾清宮）",
+    "何傳馨等編《故宮法書新編（九）宋 蘇軾墨蹟（上）》，國立故宮博物院，2011"
+   ],
+   "notes": [],
+   "src": [
+    "npm"
+   ],
+   "id": "sf-008"
+  },
+  {
+   "kind": "書",
+   "title": "書尺牘（寶月帖）",
+   "formal": "宋蘇氏一門法書　冊　宋蘇軾書尺牘",
+   "holder": "國立故宮博物院（臺北）",
+   "no": "故書000233",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/924?dep=P",
+   "script": "行書",
+   "date": null,
+   "year": null,
+   "year_basis": null,
+   "status": null,
+   "refs": [
+    "石渠寶笈續編（乾清宮）",
+    "何傳馨等編《故宮法書新編（九）宋 蘇軾墨蹟（上）》，國立故宮博物院，2011"
+   ],
+   "notes": [],
+   "src": [
+    "npm"
+   ],
+   "id": "sf-009"
+  },
+  {
+   "kind": "書",
+   "title": "書尺牘（喫茶帖）",
+   "formal": "宋蘇氏一門法書　冊　宋蘇軾書尺牘",
+   "holder": "國立故宮博物院（臺北）",
+   "no": "故書000233",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/923?dep=P",
+   "script": "行書",
+   "date": null,
+   "year": null,
+   "year_basis": null,
+   "status": null,
+   "refs": [
+    "石渠寶笈續編（乾清宮）",
+    "何傳馨等編《故宮法書新編（九）宋 蘇軾墨蹟（上）》，國立故宮博物院，2011"
+   ],
+   "notes": [],
+   "src": [
+    "npm"
+   ],
+   "id": "sf-010"
+  },
+  {
+   "kind": "書",
+   "title": "書尺牘（令子帖）",
+   "formal": "宋蘇氏一門法書　冊　宋蘇軾書尺牘",
+   "holder": "國立故宮博物院（臺北）",
+   "no": "故書000233",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/925?dep=P",
+   "script": "行書",
+   "date": null,
+   "year": null,
+   "year_basis": null,
+   "status": null,
+   "refs": [
+    "石渠寶笈續編（乾清宮）",
+    "何傳馨等編《故宮法書新編（十）宋 蘇軾墨蹟（下）》，國立故宮博物院，2011"
+   ],
+   "notes": [],
+   "src": [
+    "npm"
+   ],
+   "id": "sf-011"
+  },
+  {
+   "kind": "書",
+   "title": "書尺牘（久留帖）",
+   "formal": "宋眉山蘇氏三世遺翰　冊　宋蘇軾尺牘",
+   "holder": "國立故宮博物院（臺北）",
+   "no": "故書000234",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/62?dep=P",
+   "script": "行書",
+   "date": null,
+   "year": null,
+   "year_basis": null,
+   "status": null,
+   "refs": [
+    "石渠寶笈續編（寧壽宮）",
+    "何傳馨等編《故宮法書新編（九）宋 蘇軾墨蹟（上）》，國立故宮博物院，2011"
+   ],
+   "notes": [],
+   "src": [
+    "npm"
+   ],
+   "id": "sf-012"
+  },
+  {
+   "kind": "書",
+   "title": "書尺牘（屏事帖）",
+   "formal": "宋眉山蘇氏三世遺翰　冊　宋蘇軾尺牘",
+   "holder": "國立故宮博物院（臺北）",
+   "no": "故書000234",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/63?dep=P",
+   "script": "行書",
+   "date": "或為元豐八年（1085）",
+   "year": null,
+   "year_basis": "館方說明：「或為其元豐八年第二次至常州之作」",
+   "status": null,
+   "refs": [
+    "石渠寶笈續編（寧壽宮）",
+    "何傳馨等編《故宮法書新編（九）宋 蘇軾墨蹟（上）》，國立故宮博物院，2011"
+   ],
+   "notes": [],
+   "src": [
+    "npm"
+   ],
+   "id": "sf-013"
+  },
+  {
+   "kind": "書",
+   "title": "次韻秦太虛見戲耳聾詩",
+   "formal": "宋四家墨寶　冊　宋蘇軾書次韻秦太虛見戲耳聾詩",
+   "holder": "國立故宮博物院（臺北）",
+   "no": "故書000235",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/896?dep=P",
+   "script": "行書",
+   "date": "約元豐二年（1079）",
+   "year": 1079,
+   "year_basis": "館方說明：此詩約作於元豐二年，從徐州赴湖州途中",
+   "status": null,
+   "refs": [],
+   "notes": [
+    {
+     "text": "張家偉、曹建文：臺北故宮所藏《與董君獲見帖》《與友人東武帖》《與趙夢得渡海帖》《次韻秦太虛見戲耳聾詩帖》均存有兩種墨跡本",
+     "src": "zhang2021"
+    }
+   ],
+   "src": [
+    "npm"
+   ],
+   "id": "sf-014"
+  },
+  {
+   "kind": "書",
+   "title": "書尺牘（東武帖）",
+   "formal": "宋四家墨寶　冊　宋蘇軾書尺牘",
+   "holder": "國立故宮博物院（臺北）",
+   "no": "故書000235",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/897?dep=P",
+   "script": "行書",
+   "date": null,
+   "year": null,
+   "year_basis": null,
+   "status": null,
+   "refs": [
+    "石渠寶笈續編（養心殿）",
+    "何傳馨等編《故宮法書新編（十）宋 蘇軾墨蹟（下）》，國立故宮博物院，2011"
+   ],
+   "notes": [
+    {
+     "text": "張家偉、曹建文：臺北故宮所藏《與董君獲見帖》《與友人東武帖》《與趙夢得渡海帖》《次韻秦太虛見戲耳聾詩帖》均存有兩種墨跡本",
+     "src": "zhang2021"
+    }
+   ],
+   "src": [
+    "npm"
+   ],
+   "id": "sf-015"
+  },
+  {
+   "kind": "書",
+   "title": "致知縣朝奉尺牘（江上帖）",
+   "formal": "宋四家真蹟　冊　宋蘇軾致知縣朝奉尺牘",
+   "holder": "國立故宮博物院（臺北）",
+   "no": "故書000236",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/980?dep=P",
+   "script": "行書",
+   "date": null,
+   "year": null,
+   "year_basis": null,
+   "status": null,
+   "refs": [
+    "石渠寶笈續編（重華宮）",
+    "何傳馨等編《故宮法書新編（十）宋 蘇軾墨蹟（下）》，國立故宮博物院，2011"
+   ],
+   "notes": [],
+   "src": [
+    "npm"
+   ],
+   "id": "sf-016"
+  },
+  {
+   "kind": "書",
+   "title": "次辯才韻詩",
+   "formal": "宋四家真蹟　冊　宋蘇軾次辯才韻詩",
+   "holder": "國立故宮博物院（臺北）",
+   "no": "故書000236",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/981?dep=P",
+   "script": "行書",
+   "date": "元祐五年（1090）十二月十九日",
+   "year": 1090,
+   "year_basis": "款署「元祐五年十二月十九日」",
+   "status": null,
+   "refs": [],
+   "notes": [],
+   "src": [
+    "npm"
+   ],
+   "id": "sf-017"
+  },
+  {
+   "kind": "書",
+   "title": "書跋語（跋陳公詩）",
+   "formal": "宋四家集冊　冊　宋蘇軾書跋語",
+   "holder": "國立故宮博物院（臺北）",
+   "no": "故書000237",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/958?dep=P",
+   "script": "行楷書",
+   "date": "元豐四年（1081）十一月廿二日",
+   "year": 1081,
+   "year_basis": "款署「元豐四年十一月廿二日眉陽蘇軾書」",
+   "status": null,
+   "refs": [],
+   "notes": [],
+   "src": [
+    "npm"
+   ],
+   "id": "sf-018"
+  },
+  {
+   "kind": "書",
+   "title": "致子厚宮使正議尺牘（歸安丘園帖）",
+   "formal": "宋四家集冊　冊　宋蘇軾致子厚宮使正議尺牘",
+   "holder": "國立故宮博物院（臺北）",
+   "no": "故書000237",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/959?dep=P",
+   "script": "行書",
+   "date": null,
+   "year": null,
+   "year_basis": null,
+   "status": null,
+   "refs": [
+    "石渠寶笈初編（重華宮）",
+    "何傳馨等編《故宮法書新編（十）宋 蘇軾墨蹟（下）》，國立故宮博物院，2011"
+   ],
+   "notes": [],
+   "src": [
+    "npm"
+   ],
+   "id": "sf-019"
+  },
+  {
+   "kind": "書",
+   "title": "致季常尺牘（一夜帖）",
+   "formal": "宋十二名家法書　冊　蘇軾致季常尺牘",
+   "holder": "國立故宮博物院（臺北）",
+   "no": "故書000238",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/14904?dep=P",
+   "script": "行書",
+   "date": null,
+   "year": null,
+   "year_basis": null,
+   "status": null,
+   "refs": [],
+   "notes": [],
+   "src": [
+    "npm"
+   ],
+   "id": "sf-020"
+  },
+  {
+   "kind": "書",
+   "title": "致坐主久上人尺牘（北遊帖）",
+   "formal": "宋諸名家墨寶　冊　宋蘇軾尺牘（北遊帖）",
+   "holder": "國立故宮博物院（臺北）",
+   "no": "故書000239",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/1023?dep=P",
+   "script": "行書",
+   "date": "元豐二年（1079）五月廿二日",
+   "year": 1079,
+   "year_basis": "館方說明：離杭北上第五年，時任湖州太守",
+   "status": null,
+   "refs": [
+    "石渠寶笈初編（養心殿）",
+    "何傳馨等編《故宮法書新編（九）宋 蘇軾墨蹟（上）》，國立故宮博物院，2011"
+   ],
+   "notes": [],
+   "src": [
+    "npm"
+   ],
+   "id": "sf-021"
+  },
+  {
+   "kind": "書",
+   "title": "致長官董侯尺牘（獲見帖）",
+   "formal": "宋諸名家墨寶　冊　宋蘇軾書尺牘",
+   "holder": "國立故宮博物院（臺北）",
+   "no": "故書000239",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/1024?dep=P",
+   "script": "行書",
+   "date": null,
+   "year": null,
+   "year_basis": null,
+   "status": null,
+   "refs": [
+    "石渠寶笈初編（養心殿）",
+    "何傳馨等編《故宮法書新編（九）宋 蘇軾墨蹟（上）》，國立故宮博物院，2011"
+   ],
+   "notes": [
+    {
+     "text": "張家偉、曹建文：臺北故宮所藏《與董君獲見帖》《與友人東武帖》《與趙夢得渡海帖》《次韻秦太虛見戲耳聾詩帖》均存有兩種墨跡本",
+     "src": "zhang2021"
+    }
+   ],
+   "src": [
+    "npm"
+   ],
+   "id": "sf-022"
+  },
+  {
+   "kind": "書",
+   "title": "書尺牘（覆盆子帖）",
+   "formal": "宋賢書翰　冊　宋蘇軾尺牘",
+   "holder": "國立故宮博物院（臺北）",
+   "no": "故書000240",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/1042?dep=P",
+   "script": "草書",
+   "date": null,
+   "year": null,
+   "year_basis": null,
+   "status": null,
+   "refs": [
+    "石渠寶笈三編（延春閣）",
+    "何傳馨等編《故宮法書新編（九）宋 蘇軾墨蹟（上）》，國立故宮博物院，2011"
+   ],
+   "notes": [],
+   "src": [
+    "npm"
+   ],
+   "id": "sf-023"
+  },
+  {
+   "kind": "書",
+   "title": "致至孝廷平郭君尺牘",
+   "formal": "宋賢牋牘　冊　宋蘇軾致至孝廷平郭君尺牘",
+   "holder": "國立故宮博物院（臺北）",
+   "no": "故書000241",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/969?dep=P",
+   "script": "行書",
+   "date": null,
+   "year": null,
+   "year_basis": null,
+   "status": null,
+   "refs": [
+    "石渠寶笈續編（寧壽宮）",
+    "何傳馨等編《故宮法書新編（九）宋 蘇軾墨蹟（上）》，國立故宮博物院，2011"
+   ],
+   "notes": [],
+   "src": [
+    "npm"
+   ],
+   "id": "sf-024"
+  },
+  {
+   "kind": "書",
+   "title": "遺過子尺牘（書子由夢中詩）",
+   "formal": "宋人法書（二）　冊 　宋蘇軾書遺過子尺牘",
+   "holder": "國立故宮博物院（臺北）",
+   "no": "故書000244",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/14293?dep=P",
+   "script": "行書",
+   "date": null,
+   "year": null,
+   "year_basis": null,
+   "status": null,
+   "refs": [
+    "石渠寶笈續編（乾清宮）",
+    "何傳馨等編《故宮法書新編（九）宋 蘇軾墨蹟（上）》，國立故宮博物院，2011"
+   ],
+   "notes": [
+    {
+     "text": "文云「元豐八年正月旦日，子由夢李士寧……明年閏二月六日為予道之，書以遺過子」（館方釋文）",
+     "src": "npm"
+    }
+   ],
+   "src": [
+    "npm"
+   ],
+   "id": "sf-025"
+  },
+  {
+   "kind": "書",
+   "title": "致運句太博尺牘",
+   "formal": "宋人牋牘　冊　宋蘇軾致運句太博尺牘",
+   "holder": "國立故宮博物院（臺北）",
+   "no": "故書000248",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/1140?dep=P",
+   "script": "行書",
+   "date": null,
+   "year": null,
+   "year_basis": null,
+   "status": null,
+   "refs": [
+    "石渠寶笈初編（養心殿）",
+    "何傳馨等編《故宮法書新編（九）宋 蘇軾墨蹟（上）》，國立故宮博物院，2011"
+   ],
+   "notes": [],
+   "src": [
+    "npm"
+   ],
+   "id": "sf-026"
+  },
+  {
+   "kind": "書",
+   "title": "致南圭使君尺牘",
+   "formal": "宋人牋牘　冊　宋蘇軾致南圭使君尺牘",
+   "holder": "國立故宮博物院（臺北）",
+   "no": "故書000248",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/1141?dep=P",
+   "script": "行書",
+   "date": null,
+   "year": null,
+   "year_basis": null,
+   "status": null,
+   "refs": [
+    "石渠寶笈初編（養心殿）",
+    "何傳馨等編《故宮法書新編（十）宋 蘇軾墨蹟（下）》，國立故宮博物院，2011"
+   ],
+   "notes": [],
+   "src": [
+    "npm"
+   ],
+   "id": "sf-027"
+  },
+  {
+   "kind": "書",
+   "title": "致若虛總管尺牘",
+   "formal": "宋人牋牘　冊　宋蘇軾致若虛總管尺牘",
+   "holder": "國立故宮博物院（臺北）",
+   "no": "故書000248",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/1142?dep=P",
+   "script": "行書",
+   "date": null,
+   "year": null,
+   "year_basis": null,
+   "status": null,
+   "refs": [
+    "石渠寶笈初編（養心殿）"
+   ],
+   "notes": [],
+   "src": [
+    "npm"
+   ],
+   "id": "sf-028"
+  },
+  {
+   "kind": "書",
+   "title": "書歸去來辭",
+   "formal": "宋蘇軾書歸去來辭　卷",
+   "holder": "國立故宮博物院（臺北）",
+   "no": "故書000067",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/877?dep=P",
+   "script": "行楷書",
+   "date": null,
+   "year": null,
+   "year_basis": null,
+   "status": "館方疑為倣作",
+   "refs": [],
+   "notes": [
+    {
+     "text": "館方說明：「章法整齊，筆力不足，疑為後世倣作」",
+     "src": "npm"
+    }
+   ],
+   "src": [
+    "npm"
+   ],
+   "id": "sf-029"
+  },
+  {
+   "kind": "書",
+   "title": "自書後杞菊賦",
+   "formal": "宋蘇軾自書後杞菊賦　卷",
+   "holder": "國立故宮博物院（臺北）",
+   "no": "故書000384",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/13907?dep=P",
+   "script": "行書",
+   "date": null,
+   "year": null,
+   "year_basis": null,
+   "status": null,
+   "refs": [
+    "石渠寶笈續編（御書房）"
+   ],
+   "notes": [],
+   "src": [
+    "npm"
+   ],
+   "id": "sf-030"
+  },
+  {
+   "kind": "書",
+   "title": "自書漁父詞",
+   "formal": "宋蘇軾自書漁父詞　卷",
+   "holder": "國立故宮博物院（臺北）",
+   "no": "故書000385",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/13908?dep=P",
+   "script": "行書",
+   "date": null,
+   "year": null,
+   "year_basis": null,
+   "status": null,
+   "refs": [
+    "石渠寶笈續編（御書房）"
+   ],
+   "notes": [],
+   "src": [
+    "npm"
+   ],
+   "id": "sf-031"
+  },
+  {
+   "kind": "書",
+   "title": "獨樂園詩",
+   "formal": "宋蘇軾獨樂園詩　卷",
+   "holder": "國立故宮博物院（臺北）",
+   "no": "故書000386",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/13909?dep=P",
+   "script": "行書",
+   "date": null,
+   "year": null,
+   "year_basis": null,
+   "status": null,
+   "refs": [],
+   "notes": [
+    {
+     "text": "張家偉、曹建文：《獨樂園詩》僅見於臺北故宮所藏墨跡，未見刊刻",
+     "src": "zhang2021"
+    }
+   ],
+   "src": [
+    "npm"
+   ],
+   "id": "sf-032"
+  },
+  {
+   "kind": "書",
+   "title": "書養生論",
+   "formal": "宋蘇軾書養生論真蹟　冊",
+   "holder": "國立故宮博物院（臺北）",
+   "no": "故書000600",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/13933?dep=P",
+   "script": "行書",
+   "date": "款署紹聖二年（1095）四月八日",
+   "year": 1095,
+   "year_basis": "款署「紹聖二年四月八日書」",
+   "status": null,
+   "refs": [],
+   "notes": [],
+   "src": [
+    "npm"
+   ],
+   "id": "sf-033"
+  },
+  {
+   "kind": "書",
+   "title": "凌虛臺記",
+   "formal": "宋蘇軾凌虛臺記　冊",
+   "holder": "國立故宮博物院（臺北）",
+   "no": "故書000601",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/13934?dep=P",
+   "script": "行書",
+   "date": "款署紹聖四年（1097）三月十四日",
+   "year": 1097,
+   "year_basis": "款署「紹聖四年三月十四日。軾在惠州書」",
+   "status": null,
+   "refs": [],
+   "notes": [],
+   "src": [
+    "npm"
+   ],
+   "id": "sf-034"
+  },
+  {
+   "kind": "書",
+   "title": "書石鐘山記",
+   "formal": "天下名山圖（亨）　冊　宋蘇軾書石鐘山記",
+   "holder": "國立故宮博物院（臺北）",
+   "no": "故畫003585",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/12055?dep=P",
+   "script": "行楷書",
+   "date": "款署元祐二年（1087）二月",
+   "year": 1087,
+   "year_basis": "款署「元祐二年二月哉生明。眉山蘇軾書」",
+   "status": null,
+   "refs": [],
+   "notes": [],
+   "src": [
+    "npm"
+   ],
+   "id": "sf-035"
+  },
+  {
+   "kind": "書",
+   "title": "書畫記（淨因院畫記）",
+   "formal": "宋蘇軾書畫記　卷",
+   "holder": "國立故宮博物院（臺北）",
+   "no": "中書000033",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/1552?dep=P",
+   "script": "行書",
+   "date": "款署元豐三年（1080）",
+   "year": 1080,
+   "year_basis": "款署「元豐三年。端陽月八日眉山蘇軾。于淨因方丈書之」",
+   "status": null,
+   "refs": [
+    "盛京書畫錄"
+   ],
+   "notes": [],
+   "src": [
+    "npm"
+   ],
+   "id": "sf-036"
+  },
+  {
+   "kind": "書",
+   "title": "西湖詩",
+   "formal": "宋蘇軾西湖詩　卷",
+   "holder": "國立故宮博物院（臺北）",
+   "no": "中書000019",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/1540?dep=P",
+   "script": "行書",
+   "date": null,
+   "year": null,
+   "year_basis": null,
+   "status": null,
+   "refs": [
+    "盛京故宮書畫錄"
+   ],
+   "notes": [
+    {
+     "text": "館方釋文末署「少游」",
+     "src": "npm"
+    }
+   ],
+   "src": [
+    "npm"
+   ],
+   "id": "sf-037"
+  },
+  {
+   "kind": "書",
+   "title": "中山松醪賦",
+   "formal": "宋蘇軾中山松醪賦　卷",
+   "holder": "國立故宮博物院（臺北）",
+   "no": "中書000045",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/1564?dep=P",
+   "script": "行書",
+   "date": null,
+   "year": null,
+   "year_basis": null,
+   "status": null,
+   "refs": [
+    "盛京書畫錄"
+   ],
+   "notes": [
+    {
+     "text": "與吉林省博物院藏《洞庭春色、中山松醪二賦》合卷同文；張家偉、曹建文舉《中山松醪賦卷》為「有不同版本的墨跡存世」之例",
+     "src": "zhang2021"
+    }
+   ],
+   "src": [
+    "npm"
+   ],
+   "id": "sf-038"
+  },
+  {
+   "kind": "書",
+   "title": "與長官董侯札",
+   "formal": "宋蔡蘇黃米四家書　冊　宋蘇軾與長官董侯札",
+   "holder": "國立故宮博物院（臺北）",
+   "no": "故書000904",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/24843?dep=P",
+   "script": "草書",
+   "date": null,
+   "year": null,
+   "year_basis": null,
+   "status": null,
+   "refs": [],
+   "notes": [
+    {
+     "text": "館方釋文與故書000239〈致長官董侯尺牘〉同文",
+     "src": "npm"
+    },
+    {
+     "text": "張家偉、曹建文：臺北故宮所藏《與董君獲見帖》《與友人東武帖》《與趙夢得渡海帖》《次韻秦太虛見戲耳聾詩帖》均存有兩種墨跡本",
+     "src": "zhang2021"
+    }
+   ],
+   "src": [
+    "npm"
+   ],
+   "id": "sf-039"
+  },
+  {
+   "kind": "書",
+   "title": "尺牘（東武小邦）",
+   "formal": "宋蔡蘇黃米四家書　冊　宋蘇軾尺牘",
+   "holder": "國立故宮博物院（臺北）",
+   "no": "故書000904",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/24844?dep=P",
+   "script": "草書",
+   "date": null,
+   "year": null,
+   "year_basis": null,
+   "status": null,
+   "refs": [],
+   "notes": [
+    {
+     "text": "館方釋文與故書000235〈東武帖〉同文",
+     "src": "npm"
+    },
+    {
+     "text": "張家偉、曹建文：臺北故宮所藏《與董君獲見帖》《與友人東武帖》《與趙夢得渡海帖》《次韻秦太虛見戲耳聾詩帖》均存有兩種墨跡本",
+     "src": "zhang2021"
+    }
+   ],
+   "src": [
+    "npm"
+   ],
+   "id": "sf-040"
+  },
+  {
+   "kind": "書",
+   "title": "致夢得祕校尺牘",
+   "formal": "宋蔡蘇黃米四家書　冊　宋蘇軾致夢得祕校尺牘",
+   "holder": "國立故宮博物院（臺北）",
+   "no": "故書000904",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/24845?dep=P",
+   "script": "行書",
+   "date": null,
+   "year": null,
+   "year_basis": null,
+   "status": null,
+   "refs": [],
+   "notes": [
+    {
+     "text": "館方釋文與故書000001〈渡海帖〉同文",
+     "src": "npm"
+    },
+    {
+     "text": "張家偉、曹建文：臺北故宮所藏《與董君獲見帖》《與友人東武帖》《與趙夢得渡海帖》《次韻秦太虛見戲耳聾詩帖》均存有兩種墨跡本",
+     "src": "zhang2021"
+    }
+   ],
+   "src": [
+    "npm"
+   ],
+   "id": "sf-041"
+  },
+  {
+   "kind": "書",
+   "title": "治平帖",
+   "formal": "蘇軾行書治平帖卷",
+   "holder": "故宮博物院（北京）",
+   "no": "故00002887",
+   "url": "https://www.dpm.org.cn/collection/handwriting/231008.html",
+   "script": "行書",
+   "date": "熙寧年間",
+   "year": null,
+   "year_basis": "館方據卷後趙孟頫、文徵明、王穉登跋，定為熙寧年間在京師所作",
+   "status": null,
+   "refs": [
+    "《平生壯觀》",
+    "《裝餘偶記》",
+    "《盛京書畫錄》"
+   ],
+   "notes": [],
+   "src": [
+    "dpm"
+   ],
+   "id": "sf-042"
+  },
+  {
+   "kind": "書",
+   "title": "新歲展慶帖、人來得書帖（合卷）",
+   "formal": "蘇軾行書新歲展慶、人來得書帖合卷",
+   "holder": "故宮博物院（北京）",
+   "no": "故00226107",
+   "url": "https://www.dpm.org.cn/collection/handwriting/231045.html",
+   "script": "行書",
+   "date": "《新歲展慶帖》元豐四年（1081）春",
+   "year": 1081,
+   "year_basis": "館方據《岐亭五首序》、傅藻《東坡紀年錄》推定，並引徐邦達《古書畫過眼要錄》",
+   "status": null,
+   "refs": [
+    "《墨緣彙觀》",
+    "《大觀錄》"
+   ],
+   "notes": [
+    {
+     "text": "張家偉、曹建文：二帖雖為合卷，實為兩件不同時期的作品",
+     "src": "zhang2021"
+    }
+   ],
+   "src": [
+    "dpm"
+   ],
+   "id": "sf-043"
+  },
+  {
+   "kind": "書",
+   "title": "春中帖",
+   "formal": "蘇軾行書春中帖頁",
+   "holder": "故宮博物院（北京）",
+   "no": "新00133451-2/10",
+   "url": "https://www.dpm.org.cn/collection/handwriting/230728.html",
+   "script": "行書",
+   "date": "元豐七、八年間（1084–1085）",
+   "year": null,
+   "year_basis": "館方據受信人范純粹官銜推定",
+   "status": null,
+   "refs": [],
+   "notes": [],
+   "src": [
+    "dpm"
+   ],
+   "id": "sf-044"
+  },
+  {
+   "kind": "書",
+   "title": "歸院帖",
+   "formal": "蘇軾行書歸院帖頁",
+   "holder": "故宮博物院（北京）",
+   "no": "新00068975",
+   "url": "https://www.dpm.org.cn/collection/handwriting/230730.html",
+   "script": "行書",
+   "date": "元祐元年至四年間（1086–1089）",
+   "year": null,
+   "year_basis": "館方：帖為任翰林學士時所書",
+   "status": null,
+   "refs": [
+    "《石渠寶笈續編》"
+   ],
+   "notes": [],
+   "src": [
+    "dpm"
+   ],
+   "id": "sf-045"
+  },
+  {
+   "kind": "書",
+   "title": "題王詵詩帖",
+   "formal": "蘇軾行書題王詵詩帖頁",
+   "holder": "故宮博物院（北京）",
+   "no": "新00145909",
+   "url": "https://www.dpm.org.cn/collection/handwriting/231006.html",
+   "script": "行書",
+   "date": "元祐元年（1086）九月八日",
+   "year": 1086,
+   "year_basis": "款署「元祐元年九月八日蘇軾書」",
+   "status": null,
+   "refs": [
+    "《石渠寶笈續編》"
+   ],
+   "notes": [],
+   "src": [
+    "dpm"
+   ],
+   "id": "sf-046"
+  },
+  {
+   "kind": "書",
+   "title": "書林逋詩後",
+   "formal": "林逋行書自書詩卷（卷後蘇軾題詩）",
+   "holder": "故宮博物院（北京）",
+   "no": "新00145246",
+   "url": "https://www.dpm.org.cn/collection/handwriting/228219.html",
+   "script": "行書",
+   "date": "約元祐四、五年間（1089–1090）",
+   "year": null,
+   "year_basis": "館方引徐邦達考證，「可能是」第二次到杭州時所書",
+   "status": null,
+   "refs": [],
+   "notes": [],
+   "src": [
+    "dpm"
+   ],
+   "id": "sf-047"
+  },
+  {
+   "kind": "書",
+   "title": "三馬圖贊殘卷",
+   "formal": "蘇軾行書三馬圖贊殘卷",
+   "holder": "故宮博物院（北京）",
+   "no": "新00155134",
+   "url": "https://digicol.dpm.org.cn/cultural/detail?id=ba0c7016482d4be1aa4f17a2afa6d9d2",
+   "script": "行書",
+   "date": null,
+   "year": null,
+   "year_basis": null,
+   "status": null,
+   "refs": [],
+   "notes": [
+    {
+     "text": "故宮博物院《八尺龍 神超遙——蘇軾〈三馬圖贊〉殘卷相關問題》（2020）有專文",
+     "src": "dpm"
+    }
+   ],
+   "src": [
+    "dpm"
+   ],
+   "id": "sf-048"
+  },
+  {
+   "kind": "書",
+   "title": "黃州定惠院月夜偶書二詩草稿",
+   "formal": null,
+   "holder": "故宮博物院（北京）",
+   "no": null,
+   "url": "https://www.dpm.org.cn/Uploads/pdf/1572/T00036_00.pdf",
+   "script": "行書",
+   "date": null,
+   "year": null,
+   "year_basis": null,
+   "status": "古摹本（徐邦達）",
+   "refs": [],
+   "notes": [
+    {
+     "text": "徐邦達：初以為真跡，多年覆核後定為「古臨寫善本」；1977 年故宮購入",
+     "src": "xu_dinghui"
+    },
+    {
+     "text": "張家偉、曹建文：故宮與重慶中國三峽博物館所藏《定惠院寓居月夜偶出詩稿》文本相同",
+     "src": "zhang2021"
+    }
+   ],
+   "src": [
+    "xu_dinghui",
+    "zhang2021"
+   ],
+   "id": "sf-049"
+  },
+  {
+   "kind": "書",
+   "title": "種橘帖卷",
+   "formal": null,
+   "holder": "故宮博物院（北京）",
+   "no": null,
+   "url": null,
+   "script": null,
+   "date": null,
+   "year": null,
+   "year_basis": null,
+   "status": null,
+   "refs": [],
+   "notes": [
+    {
+     "text": "張家偉、曹建文：未曾公開；《石渠寶笈三編》著錄《宋蘇軾種橘帖》，或即此帖",
+     "src": "zhang2021"
+    }
+   ],
+   "src": [
+    "zhang2021"
+   ],
+   "id": "sf-050"
+  },
+  {
+   "kind": "書",
+   "title": "定惠院寓居月夜偶出詩稿",
+   "formal": null,
+   "holder": "重慶中國三峽博物館",
+   "no": null,
+   "url": null,
+   "script": null,
+   "date": null,
+   "year": null,
+   "year_basis": null,
+   "status": null,
+   "refs": [],
+   "notes": [
+    {
+     "text": "與故宮博物院藏本文本相同",
+     "src": "zhang2021"
+    }
+   ],
+   "src": [
+    "zhang2021"
+   ],
+   "id": "sf-051"
+  },
+  {
+   "kind": "書",
+   "title": "祭黃幾道文（與蘇轍同祭）",
+   "formal": null,
+   "holder": "上海博物館",
+   "no": null,
+   "url": null,
+   "script": "楷書",
+   "date": "元祐二年（1087）八月四日",
+   "year": 1087,
+   "year_basis": "報導引卷中紀年",
+   "status": null,
+   "refs": [],
+   "notes": [
+    {
+     "text": "報導引徐邦達語：「書法端秀，又在《赤壁賦》之上」",
+     "src": "paper2018"
+    },
+    {
+     "text": "《式古堂書畫彙考》著錄「蘇長公兄弟祭黃幾道文」",
+     "src": "sgt"
+    }
+   ],
+   "src": [
+    "paper2018"
+   ],
+   "id": "sf-052"
+  },
+  {
+   "kind": "書",
+   "title": "答謝民師論文帖",
+   "formal": null,
+   "holder": "上海博物館",
+   "no": null,
+   "url": null,
+   "script": null,
+   "date": null,
+   "year": null,
+   "year_basis": null,
+   "status": null,
+   "refs": [],
+   "notes": [
+    {
+     "text": "維基百科〈蘇軾〉稱「其最晚的墨迹當是〈與謝民師論文帖〉（1100年）」，未注出處",
+     "src": "wiki"
+    }
+   ],
+   "src": [
+    "paper2020"
+   ],
+   "id": "sf-053"
+  },
+  {
+   "kind": "書",
+   "title": "洞庭春色賦、中山松醪賦（合卷）",
+   "formal": null,
+   "holder": "吉林省博物院",
+   "no": null,
+   "url": null,
+   "script": "行書",
+   "date": "紹聖元年（1094）",
+   "year": 1094,
+   "year_basis": "展覽報導：赴惠州途中阻雨襄邑時所書",
+   "status": null,
+   "refs": [],
+   "notes": [
+    {
+     "text": "報導稱為「蘇軾傳世墨跡中字數最多者」；1945 年散失，1982 年尋回",
+     "src": "paper2019"
+    }
+   ],
+   "src": [
+    "paper2019"
+   ],
+   "id": "sf-054"
+  },
+  {
+   "kind": "書",
+   "title": "李白仙詩卷",
+   "formal": "行書李白仙詩",
+   "holder": "大阪市立美術館（阿部房次郎舊藏）",
+   "no": null,
+   "url": null,
+   "script": "行書",
+   "date": "元祐八年（1093）",
+   "year": 1093,
+   "year_basis": "館方條目定為 1093 年；卷無款，據筆跡定為蘇軾書",
+   "status": null,
+   "refs": [],
+   "notes": [],
+   "src": [
+    "osaka",
+    "zhang2021"
+   ],
+   "id": "sf-055"
+  },
+  {
+   "kind": "書",
+   "title": "董侯官帖",
+   "formal": null,
+   "holder": "藤井有鄰館（京都）",
+   "no": null,
+   "url": null,
+   "script": null,
+   "date": null,
+   "year": null,
+   "year_basis": null,
+   "status": null,
+   "refs": [],
+   "notes": [
+    {
+     "text": "與臺北故宮《獲見帖》同文而行款、筆跡不同，二本孰真「尚有待進一步研究考證」",
+     "src": "paper_naito"
+    }
+   ],
+   "src": [
+    "paper_naito"
+   ],
+   "id": "sf-056"
+  },
+  {
+   "kind": "書",
+   "title": "尺牘一件",
+   "formal": null,
+   "holder": "旅順博物館",
+   "no": null,
+   "url": null,
+   "script": null,
+   "date": null,
+   "year": null,
+   "year_basis": null,
+   "status": null,
+   "refs": [],
+   "notes": [
+    {
+     "text": "篇名待查",
+     "src": "zhang2021"
+    }
+   ],
+   "src": [
+    "zhang2021"
+   ],
+   "id": "sf-057"
+  },
+  {
+   "kind": "書",
+   "title": "題跋一件",
+   "formal": null,
+   "holder": "東京國立博物館",
+   "no": null,
+   "url": null,
+   "script": null,
+   "date": null,
+   "year": null,
+   "year_basis": null,
+   "status": null,
+   "refs": [],
+   "notes": [
+    {
+     "text": "篇名待查",
+     "src": "zhang2021"
+    }
+   ],
+   "src": [
+    "zhang2021"
+   ],
+   "id": "sf-058"
+  },
+  {
+   "kind": "書",
+   "title": "御書頌",
+   "formal": null,
+   "holder": "中國國家圖書館",
+   "no": null,
+   "url": null,
+   "script": null,
+   "date": null,
+   "year": null,
+   "year_basis": null,
+   "status": "真偽有爭議",
+   "refs": [],
+   "notes": [
+    {
+     "text": "《石渠寶笈》著錄，列為上等；楊丹霞〈關於石渠寶笈著錄〉指為明人偽作",
+     "src": "zhang2021"
+    }
+   ],
+   "src": [
+    "zhang2021"
+   ],
+   "id": "sf-059"
+  },
+  {
+   "kind": "書",
+   "title": "醉翁亭記（草書）",
+   "formal": null,
+   "holder": "中國文物交流中心",
+   "no": null,
+   "url": null,
+   "script": "草書",
+   "date": null,
+   "year": null,
+   "year_basis": null,
+   "status": "真偽有爭議",
+   "refs": [],
+   "notes": [
+    {
+     "text": "劉九庵認為是明代白麟摹自金人趙秉文所書",
+     "src": "zhang2021"
+    }
+   ],
+   "src": [
+    "zhang2021"
+   ],
+   "id": "sf-060"
+  },
+  {
+   "kind": "書",
+   "title": "功甫帖（與郭祥正奉別帖）",
+   "formal": null,
+   "holder": "龍美術館（上海，劉益謙）",
+   "no": null,
+   "url": null,
+   "script": null,
+   "date": null,
+   "year": null,
+   "year_basis": null,
+   "status": "真偽有爭議",
+   "refs": [],
+   "notes": [
+    {
+     "text": "2013 年蘇富比紐約秋拍，劉益謙以 822.9 萬美元購得",
+     "src": "rmzx2014"
+    },
+    {
+     "text": "上海博物館鍾銀蘭、單國霖、凌利中撰文，認為是晚清「雙鉤廓填」偽本；蘇富比及龍美術館方面反駁",
+     "src": "rmzx2014"
+    }
+   ],
+   "src": [
+    "rmzx2014",
+    "zhang2021"
+   ],
+   "id": "sf-061"
+  },
+  {
+   "kind": "書",
+   "title": "質翁帖",
+   "formal": null,
+   "holder": "上海張氏涵廬（私人）",
+   "no": null,
+   "url": null,
+   "script": null,
+   "date": null,
+   "year": null,
+   "year_basis": null,
+   "status": null,
+   "refs": [],
+   "notes": [
+    {
+     "text": "《式古堂書畫彙考》著錄「蘇東坡質翁帖」",
+     "src": "sgt"
+    }
+   ],
+   "src": [
+    "zhang2021"
+   ],
+   "id": "sf-062"
+  },
+  {
+   "kind": "書",
+   "title": "遊虎跑泉詩卷",
+   "formal": null,
+   "holder": "美國私人收藏",
+   "no": null,
+   "url": null,
+   "script": null,
+   "date": null,
+   "year": null,
+   "year_basis": null,
+   "status": null,
+   "refs": [],
+   "notes": [
+    {
+     "text": "《式古堂書畫彙考》著錄「蘇東坡虎跑泉詩卷」",
+     "src": "sgt"
+    }
+   ],
+   "src": [
+    "zhang2021"
+   ],
+   "id": "sf-063"
+  },
+  {
+   "kind": "書",
+   "title": "昆陽城賦卷",
+   "formal": null,
+   "holder": "私人收藏（原程琦藏，或歸林百里）",
+   "no": null,
+   "url": null,
+   "script": null,
+   "date": null,
+   "year": null,
+   "year_basis": null,
+   "status": null,
+   "refs": [],
+   "notes": [],
+   "src": [
+    "zhang2021"
+   ],
+   "id": "sf-064"
+  },
+  {
+   "kind": "書",
+   "title": "潁州禱雨帖",
+   "formal": null,
+   "holder": "藏者不詳",
+   "no": null,
+   "url": null,
+   "script": null,
+   "date": null,
+   "year": null,
+   "year_basis": null,
+   "status": null,
+   "refs": [],
+   "notes": [],
+   "src": [
+    "zhang2021"
+   ],
+   "id": "sf-065"
+  },
+  {
+   "kind": "書",
+   "title": "春帖子詞",
+   "formal": null,
+   "holder": "藏地不詳（存民國有正書局珂羅版影印本）",
+   "no": null,
+   "url": null,
+   "script": null,
+   "date": null,
+   "year": null,
+   "year_basis": null,
+   "status": null,
+   "refs": [],
+   "notes": [
+    {
+     "text": "《式古堂書畫彙考》著錄「東坡春帖子詞卷」；《三希堂法帖》第十二冊刻入",
+     "src": "sgt"
+    }
+   ],
+   "src": [
+    "zhang2021"
+   ],
+   "id": "sf-066"
+  },
+  {
+   "kind": "書",
+   "title": "眉山遠景樓記",
+   "formal": null,
+   "holder": "藏地不詳（存民國商務印書館影印本）",
+   "no": null,
+   "url": null,
+   "script": null,
+   "date": null,
+   "year": null,
+   "year_basis": null,
+   "status": null,
+   "refs": [],
+   "notes": [],
+   "src": [
+    "zhang2021"
+   ],
+   "id": "sf-067"
+  }
+ ],
+ "paintings": [
+  {
+   "kind": "畫",
+   "title": "竹（與黃筌石榴合裝）",
+   "formal": "宋蘇軾竹黃筌石榴合裝　軸　蘇軾竹",
+   "holder": "國立故宮博物院（臺北）",
+   "no": "故畫002920",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/6572?dep=P",
+   "script": null,
+   "date": null,
+   "year": null,
+   "year_basis": null,
+   "status": null,
+   "refs": [],
+   "notes": [],
+   "src": [
+    "npm"
+   ],
+   "id": "hh-01"
+  },
+  {
+   "kind": "畫",
+   "title": "雨竹",
+   "formal": "宋蘇軾雨竹　軸",
+   "holder": "國立故宮博物院（臺北）",
+   "no": "贈畫000663",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/28263?dep=P",
+   "script": null,
+   "date": null,
+   "year": null,
+   "year_basis": null,
+   "status": null,
+   "refs": [],
+   "notes": [
+    {
+     "text": "羅家倫夫人張維楨女史捐贈",
+     "src": "npm"
+    }
+   ],
+   "src": [
+    "npm"
+   ],
+   "id": "hh-02"
+  },
+  {
+   "kind": "畫",
+   "title": "木石圖（枯木怪石圖）",
+   "formal": null,
+   "holder": "私人收藏",
+   "no": null,
+   "url": null,
+   "script": null,
+   "date": null,
+   "year": null,
+   "year_basis": null,
+   "status": "真偽有爭議",
+   "refs": [],
+   "notes": [
+    {
+     "text": "2018-11-26 香港佳士得拍賣，成交價 4.636 億港元",
+     "src": "christies2018"
+    },
+    {
+     "text": "曾藏日本阿部房次郎爽籟館；徐邦達《古書畫過眼要錄》以卷後米芾題為真跡，但只見珂羅版；顧村言認為米題可能偽，畫筆難與蘇軾、文同相合",
+     "src": "gu2018"
+    },
+    {
+     "text": "故宮博物院網站作者簡介列「《古木怪石圖》卷」",
+     "src": "dpm"
+    }
+   ],
+   "src": [
+    "christies2018",
+    "gu2018",
+    "wiki"
+   ],
+   "id": "hh-03"
+  },
+  {
+   "kind": "畫",
+   "title": "瀟湘竹石圖",
+   "formal": null,
+   "holder": "中國美術館（鄧拓捐贈）",
+   "no": null,
+   "url": null,
+   "script": null,
+   "date": null,
+   "year": null,
+   "year_basis": null,
+   "status": "真偽有爭議",
+   "refs": [],
+   "notes": [
+    {
+     "text": "曾經方雨樓、白堅夫，歸鄧拓，鄧拓捐贈中國美術館；顧村言認為「此畫當是贗品」",
+     "src": "gu2018"
+    },
+    {
+     "text": "澎湃報導稱《瀟湘竹石圖》《木石圖》「有着巨大爭議」",
+     "src": "paper2020"
+    }
+   ],
+   "src": [
+    "gu2018",
+    "paper2020",
+    "wiki"
+   ],
+   "id": "hh-04"
+  },
+  {
+   "kind": "畫",
+   "title": "枯木竹石圖（與文同墨竹圖合裝）",
+   "formal": null,
+   "holder": "上海博物館",
+   "no": null,
+   "url": null,
+   "script": null,
+   "date": null,
+   "year": null,
+   "year_basis": null,
+   "status": null,
+   "refs": [],
+   "notes": [
+    {
+     "text": "據故宮博物院網站作者簡介；未見上海博物館館方資料，待核",
+     "src": "dpm"
+    }
+   ],
+   "src": [
+    "dpm"
+   ],
+   "id": "hh-05"
+  }
+ ],
+ "ketie": [
+  {
+   "name": "西樓蘇帖",
+   "era": "南宋汪應辰輯刻",
+   "holder": "宋拓本藏天津博物館",
+   "src": "zhang2021"
+  },
+  {
+   "name": "群玉堂帖",
+   "era": "宋刻",
+   "holder": "宋拓本藏吉林省博物館",
+   "src": "zhang2021"
+  },
+  {
+   "name": "澄清堂帖",
+   "era": "宋刻",
+   "holder": "宋拓本藏中國國家博物館",
+   "src": "zhang2021"
+  },
+  {
+   "name": "郁孤臺法帖",
+   "era": "宋刻",
+   "holder": "宋拓本藏上海圖書館；《與米元章札》僅見於此帖",
+   "src": "zhang2021"
+  },
+  {
+   "name": "東坡蘇公帖",
+   "era": "宋刻",
+   "holder": "原石在重慶中國三峽博物館",
+   "src": "zhang2021"
+  },
+  {
+   "name": "晚香堂蘇帖",
+   "era": "明陳繼儒輯刻",
+   "holder": "",
+   "src": "zhang2021"
+  },
+  {
+   "name": "觀海堂蘇帖",
+   "era": "清廖甡據吳榮光藏宋拓《西樓蘇帖》刻",
+   "holder": "原石存北京南海會館；臺北故宮藏拓本（贈帖000067）",
+   "src": "zhang2021"
+  },
+  {
+   "name": "景蘇園帖",
+   "era": "清楊壽昌、楊守敬輯刻",
+   "holder": "原石在黃州赤壁碑閣",
+   "src": "zhang2021"
+  }
+ ],
+ "ketie_npm": [
+  {
+   "set": "快雪堂法帖（三）",
+   "title": "天際烏雲帖",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/16598?dep=P"
+  },
+  {
+   "set": "快雪堂法帖（三）",
+   "title": "杭州營籍帖",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/16599?dep=P"
+  },
+  {
+   "set": "快雪堂法帖（三）",
+   "title": "登臨帖",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/16600?dep=P"
+  },
+  {
+   "set": "快雪堂法帖（三）",
+   "title": "墨戲帖",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/16602?dep=P"
+  },
+  {
+   "set": "快雪堂法帖（三）",
+   "title": "苦霧七言兩句",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/16603?dep=P"
+  },
+  {
+   "set": "快雪堂法帖（三）",
+   "title": "與季常書",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/16604?dep=P"
+  },
+  {
+   "set": "快雪堂法帖（三）",
+   "title": "與季常先生書",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/16605?dep=P"
+  },
+  {
+   "set": "快雪堂帖（四）",
+   "title": "與陳季常書",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/26468?dep=P"
+  },
+  {
+   "set": "三希堂法帖（十）",
+   "title": "答錢穆父詩",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/22248?dep=P"
+  },
+  {
+   "set": "三希堂法帖（十）",
+   "title": "與陳季常二札",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/22249?dep=P"
+  },
+  {
+   "set": "三希堂法帖（十）",
+   "title": "與穎師札",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/22250?dep=P"
+  },
+  {
+   "set": "三希堂法帖（十）",
+   "title": "武昌西山贈鄧聖求詩",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/22256?dep=P"
+  },
+  {
+   "set": "三希堂法帖（十一）",
+   "title": "書安燾批答帖",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/21759?dep=P"
+  },
+  {
+   "set": "三希堂法帖（十二）",
+   "title": "書春帖子詞",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/22220?dep=P"
+  },
+  {
+   "set": "三希堂法帖（十二）",
+   "title": "書杜甫榿木詩",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/22222?dep=P"
+  },
+  {
+   "set": "三希堂法帖（十二）",
+   "title": "書次韻王晉卿送梅花一首",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/22224?dep=P"
+  },
+  {
+   "set": "三希堂法帖（十二）",
+   "title": "書石恪畫維摩贊",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/22227?dep=P"
+  },
+  {
+   "set": "三希堂法帖（十二）",
+   "title": "書魚枕冠頌",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/22228?dep=P"
+  },
+  {
+   "set": "墨妙軒法帖（三）",
+   "title": "黃州謝表",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/16979?dep=P"
+  },
+  {
+   "set": "墨妙軒法帖（三）",
+   "title": "與長官畢君書",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/16980?dep=P"
+  },
+  {
+   "set": "墨妙軒法帖（三）",
+   "title": "買田帖",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/16981?dep=P"
+  },
+  {
+   "set": "墨妙軒法帖（三）",
+   "title": "和辨才五古並序",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/16983?dep=P"
+  },
+  {
+   "set": "平遠山房法帖（二）",
+   "title": "七言詩",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/27276?dep=P"
+  },
+  {
+   "set": "平遠山房法帖（二）",
+   "title": "為真英所藏跋",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/27277?dep=P"
+  },
+  {
+   "set": "平遠山房法帖（二）",
+   "title": "書黃庭經",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/27369?dep=P"
+  },
+  {
+   "set": "停雲館法帖（第五冊）",
+   "title": "與子明通直書",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/29681?dep=P"
+  },
+  {
+   "set": "鬱岡齋墨妙帖（十）",
+   "title": "書九辯一節",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/27661?dep=P"
+  },
+  {
+   "set": "經訓堂法帖（四）",
+   "title": "楚頌帖",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/27506?dep=P"
+  },
+  {
+   "set": "經訓堂法帖（四）",
+   "title": "送安國教授詩",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/27507?dep=P"
+  },
+  {
+   "set": "垂裕閣法帖（九）",
+   "title": "書司馬溫公神道碑",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/29018?dep=P"
+  },
+  {
+   "set": "垂裕閣法帖（九）",
+   "title": "臨王羲之書",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/29020?dep=P"
+  },
+  {
+   "set": "垂裕閣法帖（九）",
+   "title": "臨懷素書",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/29021?dep=P"
+  },
+  {
+   "set": "觀海堂帖",
+   "title": "次韻蘇伯固遊蜀岡詩",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/36027?dep=P"
+  },
+  {
+   "set": "觀海堂帖",
+   "title": "為子由賀壽詩",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/36028?dep=P"
+  },
+  {
+   "set": "觀海堂帖",
+   "title": "贈賈訥詩",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/36030?dep=P"
+  },
+  {
+   "set": "觀海堂帖",
+   "title": "題郭熙秋山平遠",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/36031?dep=P"
+  },
+  {
+   "set": "觀海堂帖",
+   "title": "和王明叟喜雪一首",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/28175?dep=P"
+  },
+  {
+   "set": "觀海堂帖",
+   "title": "梅花詩",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/36032?dep=P"
+  },
+  {
+   "set": "觀海堂帖",
+   "title": "雨中一首",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/36033?dep=P"
+  },
+  {
+   "set": "觀海堂帖",
+   "title": "讀孟郊詩二首",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/36034?dep=P"
+  },
+  {
+   "set": "觀海堂帖",
+   "title": "次韻答劉涇詩",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/36035?dep=P"
+  },
+  {
+   "set": "觀海堂帖",
+   "title": "章質夫寄崔徽真一首",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/36036?dep=P"
+  },
+  {
+   "set": "觀海堂帖",
+   "title": "續麗人行一首",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/36037?dep=P"
+  },
+  {
+   "set": "觀海堂帖",
+   "title": "提刑郎中挽詩二首",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/36038?dep=P"
+  },
+  {
+   "set": "觀海堂帖",
+   "title": "次韻完夫舍人見戲一首",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/28189?dep=P"
+  },
+  {
+   "set": "觀海堂帖",
+   "title": "調巢生詩",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/28190?dep=P"
+  },
+  {
+   "set": "觀海堂帖",
+   "title": "呈淳父詩",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/28191?dep=P"
+  },
+  {
+   "set": "觀海堂帖",
+   "title": "天竺惠淨師以醜石贈行三絕",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/28192?dep=P"
+  },
+  {
+   "set": "觀海堂帖",
+   "title": "熙明張侯永康所居萬卷堂一首",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/28193?dep=P"
+  },
+  {
+   "set": "觀海堂帖",
+   "title": "次韻子由送家退翁知懷安軍",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/28194?dep=P"
+  },
+  {
+   "set": "觀海堂帖",
+   "title": "和詩呈公濟子侔二通守",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/28195?dep=P"
+  },
+  {
+   "set": "觀海堂帖",
+   "title": "次韻錢穆父還張天覺行縣詩卷",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/28196?dep=P"
+  },
+  {
+   "set": "觀海堂帖",
+   "title": "書送楊孟容詩",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/28202?dep=P"
+  },
+  {
+   "set": "觀海堂帖",
+   "title": "送楊禮先知廣安軍",
+   "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/28201?dep=P"
+  }
+ ],
+ "beike": [
+  {
+   "name": "表忠觀碑",
+   "note": "明陳柯重刻石在杭州錢王祠",
+   "src": "zhang2021"
+  },
+  {
+   "name": "醉翁亭記",
+   "note": "眉山三蘇祠博物館藏宋拓本",
+   "src": "zhang2021"
+  },
+  {
+   "name": "豐樂亭記",
+   "note": "故宮博物院、三蘇祠博物館藏宋拓本",
+   "src": "zhang2021"
+  },
+  {
+   "name": "宸奎閣碑",
+   "note": "日本宮內廳書陵部藏宋拓本",
+   "src": "zhang2021"
+  },
+  {
+   "name": "趙清獻公碑",
+   "note": "上海圖書館藏拓本",
+   "src": "zhang2021"
+  },
+  {
+   "name": "羅池廟碑",
+   "note": "宋刻原石在廣西柳州柳侯祠",
+   "src": "zhang2021"
+  },
+  {
+   "name": "真相院釋迦舍利塔銘",
+   "note": "宋刻原石在濟南市長清區博物館",
+   "src": "zhang2021"
+  },
+  {
+   "name": "上清詞",
+   "note": "後人據書跡刻石",
+   "src": "zhang2021"
+  },
+  {
+   "name": "馬券碑",
+   "note": "後人據書跡刻石",
+   "src": "zhang2021"
+  }
+ ],
+ "zhulu": [
+  {
+   "title": "蘇東坡作書帖",
+   "extant": null,
+   "extant_url": null
+  },
+  {
+   "title": "東坡京酒帖",
+   "extant": "臺北故宮 故書000233〈致杜道源尺牘（京酒帖）〉",
+   "extant_url": "https://digitalarchive.npm.gov.tw/Collection/Detail/922?dep=P"
+  },
+  {
+   "title": "東坡寶月帖",
+   "extant": "臺北故宮 故書000233〈書尺牘（寶月帖）〉",
+   "extant_url": "https://digitalarchive.npm.gov.tw/Collection/Detail/924?dep=P"
+  },
+  {
+   "title": "東坡啜茶帖",
+   "extant": "臺北故宮 故書000233〈書尺牘（喫茶帖）〉",
+   "extant_url": "https://digitalarchive.npm.gov.tw/Collection/Detail/923?dep=P"
+  },
+  {
+   "title": "東坡令子帖",
+   "extant": "臺北故宮 故書000233〈書尺牘（令子帖）〉",
+   "extant_url": "https://digitalarchive.npm.gov.tw/Collection/Detail/925?dep=P"
+  },
+  {
+   "title": "蘇文忠公書蔡詩天際烏雲卷",
+   "extant": "本目錄未收墨跡；《快雪堂法帖》刻入〈天際烏雲帖〉",
+   "extant_url": "https://digitalarchive.npm.gov.tw/Collection/Detail/16598?dep=P"
+  },
+  {
+   "title": "坡翁四詩卷",
+   "extant": null,
+   "extant_url": null
+  },
+  {
+   "title": "蘇長公寄王文父子辨兄弟二詩帖",
+   "extant": null,
+   "extant_url": null
+  },
+  {
+   "title": "蘇子瞻書武昌西山贈鄧聖求詩蹟",
+   "extant": "本目錄未收墨跡；《三希堂法帖》刻入",
+   "extant_url": "https://digitalarchive.npm.gov.tw/Collection/Detail/22256?dep=P"
+  },
+  {
+   "title": "東坡端硯詩卷",
+   "extant": null,
+   "extant_url": null
+  },
+  {
+   "title": "坡仙虛飄飄詞蹟",
+   "extant": null,
+   "extant_url": null
+  },
+  {
+   "title": "蘇玉局養老篇卷",
+   "extant": null,
+   "extant_url": null
+  },
+  {
+   "title": "蘇端明書天慶觀乳泉賦并柬",
+   "extant": null,
+   "extant_url": null
+  },
+  {
+   "title": "蘇文忠公與韓舍人勤禪師二帖",
+   "extant": null,
+   "extant_url": null
+  },
+  {
+   "title": "東坡病眼帖",
+   "extant": null,
+   "extant_url": null
+  },
+  {
+   "title": "東坡近人帖",
+   "extant": null,
+   "extant_url": null
+  },
+  {
+   "title": "蘇子瞻書離騷九辯卷",
+   "extant": "本目錄未收墨跡；《鬱岡齋墨妙帖》刻入〈書九辯一節〉",
+   "extant_url": "https://digitalarchive.npm.gov.tw/Collection/Detail/27661?dep=P"
+  },
+  {
+   "title": "坡翁書離騷九歌卷",
+   "extant": null,
+   "extant_url": null
+  },
+  {
+   "title": "東坡先生書陶靖節飲酒詩卷",
+   "extant": null,
+   "extant_url": null
+  },
+  {
+   "title": "蘇文忠公書唐方干詩卷",
+   "extant": null,
+   "extant_url": null
+  },
+  {
+   "title": "東坡書醉翁亭記卷",
+   "extant": null,
+   "extant_url": null
+  },
+  {
+   "title": "蘇東坡書楚頌並菩薩蠻滿庭芳詞卷",
+   "extant": "本目錄未收墨跡；《經訓堂法帖》刻入〈楚頌帖〉",
+   "extant_url": "https://digitalarchive.npm.gov.tw/Collection/Detail/27506?dep=P"
+  },
+  {
+   "title": "東坡惠州帖",
+   "extant": null,
+   "extant_url": null
+  },
+  {
+   "title": "東坡恕察帖",
+   "extant": null,
+   "extant_url": null
+  },
+  {
+   "title": "東坡琴操帖",
+   "extant": null,
+   "extant_url": null
+  },
+  {
+   "title": "坡翁村醪帖",
+   "extant": null,
+   "extant_url": null
+  },
+  {
+   "title": "東坡泛舟詩并簡",
+   "extant": null,
+   "extant_url": null
+  },
+  {
+   "title": "蘇雪堂千文卷",
+   "extant": null,
+   "extant_url": null
+  },
+  {
+   "title": "東坡書養生論",
+   "extant": "臺北故宮 故書000600〈書養生論〉",
+   "extant_url": "https://digitalarchive.npm.gov.tw/Collection/Detail/13933?dep=P"
+  },
+  {
+   "title": "蘇文忠公乞居常州奏狀卷",
+   "extant": null,
+   "extant_url": null
+  },
+  {
+   "title": "東坡書蓮華經",
+   "extant": null,
+   "extant_url": null
+  },
+  {
+   "title": "東坡春帖子詞卷",
+   "extant": "墨跡藏地不詳；《三希堂法帖》刻入",
+   "extant_url": "https://digitalarchive.npm.gov.tw/Collection/Detail/22220?dep=P"
+  },
+  {
+   "title": "坡翁寒食詩",
+   "extant": "臺北故宮 購書001001〈黃州寒食詩〉",
+   "extant_url": "https://digitalarchive.npm.gov.tw/Collection/Detail/14714?dep=P"
+  },
+  {
+   "title": "蘇東坡東武帖",
+   "extant": "臺北故宮 故書000235〈東武帖〉",
+   "extant_url": "https://digitalarchive.npm.gov.tw/Collection/Detail/897?dep=P"
+  },
+  {
+   "title": "坡翁自書八賦",
+   "extant": null,
+   "extant_url": null
+  },
+  {
+   "title": "東坡芙蓉城詩并序",
+   "extant": null,
+   "extant_url": null
+  },
+  {
+   "title": "蘇東坡一夜帖",
+   "extant": "臺北故宮 故書000238〈致季常尺牘〉（文云「一夜尋黃居寀龍不獲」）",
+   "extant_url": "https://digitalarchive.npm.gov.tw/Collection/Detail/14904?dep=P"
+  },
+  {
+   "title": "蘇長公耳聾詩帖",
+   "extant": "臺北故宮 故書000235〈次韻秦太虛見戲耳聾詩〉",
+   "extant_url": "https://digitalarchive.npm.gov.tw/Collection/Detail/896?dep=P"
+  },
+  {
+   "title": "蘇東坡書劉錫勅",
+   "extant": null,
+   "extant_url": null
+  },
+  {
+   "title": "坡翁畫記卷",
+   "extant": "臺北故宮 中書000033〈書畫記〉",
+   "extant_url": "https://digitalarchive.npm.gov.tw/Collection/Detail/1552?dep=P"
+  },
+  {
+   "title": "東坡與朱康叔簡",
+   "extant": null,
+   "extant_url": null
+  },
+  {
+   "title": "東坡文與可飛白贊",
+   "extant": null,
+   "extant_url": null
+  },
+  {
+   "title": "蘇長公雜書琴事卷",
+   "extant": null,
+   "extant_url": null
+  },
+  {
+   "title": "蘇文忠公書杜工部榿木詩卷",
+   "extant": "本目錄未收墨跡；《三希堂法帖》刻入〈書杜甫榿木詩〉",
+   "extant_url": "https://digitalarchive.npm.gov.tw/Collection/Detail/22222?dep=P"
+  },
+  {
+   "title": "東坡贈黎侯千文卷",
+   "extant": null,
+   "extant_url": null
+  },
+  {
+   "title": "蘇文忠公詩帖小冊",
+   "extant": null,
+   "extant_url": null
+  },
+  {
+   "title": "蘇東坡虎跑泉詩卷",
+   "extant": "美國私人藏《遊虎跑泉詩卷》（張家偉、曹建文）",
+   "extant_url": "https://www.zgshscjxh.com/nd.jsp?id=1960"
+  },
+  {
+   "title": "蘇東坡書子由夢中詩蹟",
+   "extant": "臺北故宮 故書000244〈遺過子尺牘〉（文為子由夢中所得絕句）",
+   "extant_url": "https://digitalarchive.npm.gov.tw/Collection/Detail/14293?dep=P"
+  },
+  {
+   "title": "蘇子瞻獨鶴南飛詩蹟",
+   "extant": null,
+   "extant_url": null
+  },
+  {
+   "title": "蘇文忠公書李太白詩卷",
+   "extant": null,
+   "extant_url": null
+  },
+  {
+   "title": "蘇文忠公後赤壁賦卷",
+   "extant": null,
+   "extant_url": null
+  },
+  {
+   "title": "蘇東坡質翁帖",
+   "extant": "上海張氏涵廬藏《質翁帖》（張家偉、曹建文）",
+   "extant_url": "https://www.zgshscjxh.com/nd.jsp?id=1960"
+  },
+  {
+   "title": "蘇子瞻南至帖",
+   "extant": null,
+   "extant_url": null
+  },
+  {
+   "title": "東坡寄米帖",
+   "extant": null,
+   "extant_url": null
+  },
+  {
+   "title": "蘇長公書陶靖節清晨叩門詩一首",
+   "extant": null,
+   "extant_url": null
+  },
+  {
+   "title": "蘇長公兄弟祭黄㡬道文",
+   "extant": "上海博物館藏《祭黃幾道文》",
+   "extant_url": "https://www.thepaper.cn/newsDetail_forward_2751850"
+  }
+ ]
+}
