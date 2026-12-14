@@ -40,7 +40,7 @@ IMAGES = {
   'sf-048': ('苏轼行书三马图赞残卷.png', 'w3840', 'Public domain', '故宮博物院（北京）數字文物庫'),
   'sf-052': ('苏轼 楷书祭黄幾道文卷.jpg', 'orig', 'Public domain', '上海博物館'),
   'sf-053': ('苏轼 行书答谢民师论文帖卷.jpg', 'orig', 'Public domain', '上海博物館'),
-  'sf-055': ("Su Shi - Li Bai's Poem - Google Art Project.jpg", 'w3840', 'Public domain', 'Google Arts & Culture'),
+  'sf-055': ("Su Shi - Li Bai's Poem - Google Art Project.jpg", 'w3840', 'Public domain', 'Google Arts & Culture；此圖只是卷後金代蔡松年等人的題跋，不是蘇軾所書正文'),
   'sf-060': ('苏轼醉翁亭记.jpg', 'orig', 'Public domain', '上傳者提供（局部，解析度低）'),
   'sf-065': ('苏轼《颍州祈雨帖》.jpg', 'orig', 'Public domain', '上傳者提供'),
   'hh-03': ('蘇軾 木石圖.jpg', 'orig', 'Public domain', '佳士得 2018 年拍賣圖錄'),
