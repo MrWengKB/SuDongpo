@@ -2610,10 +2610,11 @@
   "n": 401,
   "title": "西江月（題蘄水溪橋柱）",
   "kind": "ci",
-  "status": "新增",
+  "status": "重出",
   "match": "ci-0038",
   "overlap_best": 0.33,
-  "overlap_union": 0.33
+  "overlap_union": 0.33,
+  "note": "題序混入正文，即〈西江月〉照野瀰瀰淺浪（ci-0038），主人 2026-12-14 核定刪去"
  },
  {
   "n": 402,

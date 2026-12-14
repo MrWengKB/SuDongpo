@@ -21,6 +21,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 START, CI_START, WEN_START = 108, 257, 602
 DUP_UNION = 0.5   # 詩、詞：三字組有五成以上見於本站已有作品，視為重出
 DUP_BEST = 0.5    # 文：單篇三字組重合五成以上，視為重出
+# 人工核定的重出（三字組比對漏判者）
+MANUAL_DUP = {401: 'ci-0038'}  # 〈西江月（題蘄水溪橋柱）〉題序混入正文，即照野瀰瀰淺浪；主人 2026-12-14 核定
 WS = 'https://zh.wikisource.org/wiki/'
 SRC_NAME = '維基文庫《東坡全集》補遺'
 
@@ -196,6 +198,8 @@ def main():
         # 詩、詞另查「本站某首幾乎全見於此頁」（此頁多出小序、題記時）
         contain = max((c / max(1, len(grams(ex[i]))) for i, c in cnt.items()), default=0)
         dup = (union >= DUP_UNION or contain >= 0.7) if sec != 'wen' else (best[1] / len(G) >= DUP_BEST)
+        if n in MANUAL_DUP:
+            dup, best = True, (MANUAL_DUP[n], best[1])
         it = {'n': n, 'title': clean_title(t), 'page': page, 'kind': sec, 'body': body, 'notes': notes,
               'dup_of': best[0] if dup else None, 'dup_year': ytab.get(best[0]) if dup else None}
         items.append(it)
