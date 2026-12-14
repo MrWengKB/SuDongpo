@@ -93,8 +93,8 @@
     };
     document.title = '一生行跡圖 · 吟嘯且徐行';
     app.innerHTML = '<article><h1>蘇軾一生行跡圖</h1>' +
-      '<figure class="xingji"><div class="xingji-box"><img id="xjimg" src="img/su-shi-xingji-li-changsheng.png" width="502" height="585" alt="蘇軾一生行跡圖（李常生製作）"></div>' +
-      '<figcaption class="src">李常生製作，見《蘇軾行蹤考》（電子書，2019）；出處：<a href="https://book.douban.com/subject/34810992/discussion/616414384/">豆瓣〈李常生：《蘇軾行蹤考》自序〉</a>。作者說明此書電子檔供研究者下載參考使用。點圖放大，再點還原。</figcaption></figure>' +
+      '<figure class="xingji"><div class="xingji-box"><img id="xjimg" src="img/su-shi-xingji-li-changsheng.jpg" width="1269" height="1524" alt="蘇軾一生行跡圖（李常生參考譚其驤《中國歷史地圖集》繪製）"></div>' +
+      '<figcaption class="src">李常生參考譚其驤《中國歷史地圖集》繪製（2018），見《蘇軾行蹤考》第一篇〈緒論〉頁 12 圖 01004「蘇軾一生概略行走路線及為官、居住參考圖」（電子書，2019）；出處：<a href="https://book.douban.com/subject/34810992/discussion/616414384/">豆瓣〈李常生：《蘇軾行蹤考》自序〉</a>。作者說明此書電子檔供研究者下載參考使用。點圖放大，再點還原。</figcaption></figure>' +
       '<h2>所到之地（按初到之年）</h2><ol class="xingji-list">' + order.map((p) => '<li><i style="background:' + (PLACE_COLORS[p] || '#ccc') + '"></i><a href="#/map/' + p + '">' + esc(placeName(p)) + '</a>：' + spans(yrs[p]) + '</li>').join('') + '</ol>' +
       '<p class="small muted">地名與年份據本站<a href="#/timeline">年表</a>（每年列所在之地）；圖中路線、地點以李常生原圖為準。</p></article>';
     const img = document.getElementById('xjimg');

@@ -321,7 +321,7 @@ h1, h2, .wt, .yx-list li, .yx-excl li, .zt-q blockquote, .preface, .title-attach
 /* 一生行跡圖 */
 .xingji { margin: 1rem 0; }
 .xingji-box { overflow: auto; max-width: 100%; border: 1px solid var(--line); background: #fff; }
-.xingji-box img { display: block; width: 100%; max-width: 760px; height: auto; margin: 0 auto; cursor: zoom-in; }
+.xingji-box img { display: block; width: 100%; max-width: 900px; height: auto; margin: 0 auto; cursor: zoom-in; }
 .xingji-box img.zoomed { width: 200%; max-width: none; cursor: zoom-out; }
 .xingji-list { list-style: none; padding: 0; columns: 2 18rem; }
 .xingji-list li { margin: 0 0 .4rem; break-inside: avoid; }
