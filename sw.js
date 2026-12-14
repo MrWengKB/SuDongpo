@@ -1,4 +1,4 @@
-const VERSION = 'v439-2026-12-14';
+const VERSION = 'v440-2026-12-14';
 const SHELL = [
   './', 'index.html', 'style.css', 'js/app.js', 'favicon.svg', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'img/bamboo-bg.jpg', 'img/bamboo-bg-portrait.jpg', 'img/title-jizi.png', 'img/title-jizi@2x.png', 'img/su-shi-zhao-mengfu.jpg', 'img/su-shi-xingji-li-changsheng.png',
